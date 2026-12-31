@@ -71,6 +71,7 @@ As cópias ficam em `~/secrets.env`.
 - Config que o jogador muda no jogo entra em `tools/preservar.py`, para não ser sobrescrita.
 - Uma instalação 0.3.0 ou 0.7.0 vai direto para a atual [observed: teste].
 - Importar o `Engrenagem.zip` em um Prism 12.0.0 zerado baixa o Java e os mods e abre o jogo [observed: Linux, modo demo].
+- Um cliente instalado só pelo atualizador entra em um servidor instalado só pelo `deploy-servidor.py` [observed: 0.7.0, cliente Linux, painel de mentira, 31/12/2026].
 - Windows: [unknown], ainda não testado.
 
 ## Testes
