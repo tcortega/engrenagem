@@ -1,0 +1,47 @@
+{
+  "id": "tiered:rare_melee_3",
+  "verifiers": [
+    {
+      "tag": "c:swords"
+    }
+  ],
+  "weight": 15,
+  "style": {
+    "color": "blue"
+  },
+  "attributes": [
+    {
+      "type": "generic.luck",
+      "modifier": {
+        "name": "tiered:rare_melee_3",
+        "operation": "ADDITION",
+        "amount": 1
+      },
+      "optional_equipment_slots": [
+        "MAINHAND"
+      ]
+    },
+    {
+      "type": "zenith_attributes:crit_chance",
+      "modifier": {
+        "name": "tiered:rare_melee_3",
+        "operation": "ADDITION",
+        "amount": 0.02
+      },
+      "optional_equipment_slots": [
+        "MAINHAND"
+      ]
+    },
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "name": "tiered:rare_melee_3",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.15
+      },
+      "optional_equipment_slots": [
+        "MAINHAND"
+      ]
+    }
+  ]
+}

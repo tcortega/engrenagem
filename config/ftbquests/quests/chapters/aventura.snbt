@@ -1,0 +1,197 @@
+{
+default_quest_shape: ""
+filename: "aventura"
+group: ""
+icon: "minecraft:filled_map"
+id: "0EC4CC78A4940545"
+order_index: 6
+quest_links: [ ]
+quests: [
+{
+id: "0F72EA91369FA631"
+title: "Baú de cada um"
+x: 0.0d
+y: 0.0d
+description: ["Baús de estrutura são individuais. Os dois podem abrir o mesmo baú e pegar o próprio loot."]
+tasks: [
+{ id: "27E53839C3CEF786", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "10133349EB38729C", type: "xp", xp: 30 }
+]
+}
+{
+id: "405FE09EC68BBFD1"
+title: "Dungeon de zumbi"
+x: 2.0d
+y: -1.0d
+description: ["As dungeons foram refeitas e estão bem maiores."]
+dependencies: ["0F72EA91369FA631"]
+tasks: [
+{ id: "7B27B424AD19CDF4", type: "structure", structure: "betterdungeons:zombie_dungeon" }
+]
+rewards: [
+{ id: "72F7746D6E22F690", type: "item", item: "minecraft:golden_apple" }
+{ id: "224CB6D91956695C", type: "xp", xp: 150 }
+]
+}
+{
+id: "621C016822CFE220"
+title: "Donjon"
+x: 6.0d
+y: 1.0d
+description: ["Fica no Nether, em florestas carmesim. Vá em dupla."]
+dependencies: ["1F5CE8281B1160A4"]
+tasks: [
+{ id: "5A5FB7AF33A1A052", type: "structure", structure: "nova_structures:donjon" }
+]
+rewards: [
+{ id: "6CE83C1828D72E55", type: "item", item: "minecraft:golden_apple" }
+{ id: "17A36C95D9513582", type: "xp", xp: 300 }
+]
+}
+{
+id: "7D929CB93714D1C1"
+title: "Mansão dos illagers"
+x: 2.0d
+y: 1.0d
+description: ["Aparece em florestas escuras. Leve arco e escudo."]
+dependencies: ["0F72EA91369FA631"]
+tasks: [
+{ id: "7AF65F005A7418E8", type: "structure", structure: "nova_structures:illager_manor" }
+]
+rewards: [
+{ id: "1C0B0C7031AC4A48", type: "item", item: "minecraft:emerald", count: 8 }
+{ id: "4A809AD4277029E4", type: "xp", xp: 300 }
+]
+}
+{
+id: "25509D33541EBD3B"
+title: "Estruturas gigantes"
+x: 0.0d
+y: 1.0d
+description: ["Castelos, navios, fortes e torres enormes, cheios de mobs e de baús.", "Leve comida, blocos e uma cama. Vá em dupla."]
+dependencies: ["0F72EA91369FA631"]
+tasks: [
+{ id: "6617E3354D10CEDB", type: "checkmark", title: "Conquistei uma" }
+]
+rewards: [
+{ id: "0C40819ECF4B1C74", type: "item", item: "minecraft:golden_apple" }
+{ id: "19C4A6A926FE5319", type: "xp", xp: 300 }
+]
+}
+{
+id: "19C112976E81AFDC"
+title: "Artefatos"
+x: 8.0d
+y: 0.0d
+description: ["Itens raros de vestir, cada um com um poder. Estão em baús e em acampamentos embaixo da terra.", "Cuidado: alguns baús são mimics.", "As Digging Claws mineram mais rápido e o Golden Hook dá mais XP. Clique com o direito para vestir."]
+tasks: [
+{ id: "519434A717991841", type: "checkmark", title: "Achei um artefato" }
+]
+rewards: [
+{ id: "56606B22DC94A00B", type: "xp", xp: 200 }
+]
+}
+{
+id: "60D3C3C496F8BD07"
+title: "Itens com afixo"
+x: 0.0d
+y: 3.0d
+description: ["Alguns mobs e baús dão equipamento com raridade e bônus.", "O que não servir vai para a Salvaging Table e vira material."]
+tasks: [
+{ id: "172030A365384D16", type: "item", item: "zenith:gem_dust" }
+{ id: "539F734CB4D894FB", type: "item", item: "zenith:salvaging_table" }
+]
+rewards: [
+{ id: "4FCFE1412BC6EC88", type: "xp", xp: 150 }
+]
+}
+{
+id: "6FCB4AD23C649E14"
+title: "Gemas"
+x: 2.0d
+y: 3.0d
+description: ["Gemas entram em sockets do equipamento. Junte duas iguais na Gem Cutting Table para melhorar."]
+dependencies: ["60D3C3C496F8BD07"]
+tasks: [
+{ id: "4DF7124B53C5A7CA", type: "item", item: "zenith:gem_cutting_table" }
+]
+rewards: [
+{ id: "6CF253B23F0AC0CE", type: "xp", xp: 150 }
+]
+}
+{
+id: "4FE4DDD8192044E8"
+title: "Chefes errantes"
+x: 4.0d
+y: 3.0d
+description: ["De vez em quando um chefe aparece na superfície, com aviso na tela e brilhando.", "Ele larga um item com afixo. Só enfrente se estiver bem equipado."]
+dependencies: ["60D3C3C496F8BD07"]
+tasks: [
+{ id: "79B633E97D1275E8", type: "checkmark", title: "Derrotei um chefe" }
+]
+rewards: [
+{ id: "39F8F92A8A2C6AD2", type: "item", item: "zenith:gem_dust", count: 4 }
+{ id: "6188C00376F74AC5", type: "xp", xp: 300 }
+]
+}
+{
+id: "395321D539C5FF04"
+title: "Reforja"
+x: 6.0d
+y: 3.0d
+description: ["Troca os bônus do item por outros, gastando material e níveis."]
+dependencies: ["6FCB4AD23C649E14"]
+tasks: [
+{ id: "431F7336A7247B85", type: "item", item: "zenith:simple_reforging_table" }
+]
+rewards: [
+{ id: "6502F2F9FE713984", type: "xp", xp: 200 }
+]
+}
+{
+id: "1F5CE8281B1160A4"
+title: "Nether"
+x: 4.0d
+y: -1.0d
+description: ["Precisa de quartzo para o AE2 e de blaze para o resto."]
+dependencies: ["405FE09EC68BBFD1"]
+tasks: [
+{ id: "1F52FA4B4F33E8BA", type: "dimension", dimension: "minecraft:the_nether" }
+]
+rewards: [
+{ id: "707BA90F0ACAA0C4", type: "xp", xp: 100 }
+]
+}
+{
+id: "283A6552C302D28B"
+title: "Doze olhos"
+x: 6.0d
+y: -1.0d
+description: ["O olho de ender comum não abre mais o portal. São 16 olhos especiais e o portal pede 12 diferentes.", "Baús: templo do deserto, templo da selva, porão do iglu, posto de saqueadores, tesouro enterrado, mina, mansão, fortaleza e bastião do Nether.", "Mobs: Wither, guardião ancião, evoker, bruxa e cavalo esqueleto.", "Outros: um clérigo mestre vende, um se faz com corais e conduíte, e um pode vir ao encantar.", "Jogue qualquer um deles para achar o portal."]
+dependencies: ["1F5CE8281B1160A4"]
+tasks: [
+{ id: "735719C8E81957B9", type: "checkmark", title: "Juntei os 12" }
+]
+rewards: [
+{ id: "5520507F451C46AA", type: "xp", xp: 500 }
+]
+}
+{
+id: "7BA7F7A97234EE56"
+title: "The End"
+x: 8.0d
+y: -1.0d
+description: ["Mate o dragão.", "No centro da ilha tem uma torre: ele só aparece quando alguém chega perto dela."]
+dependencies: ["283A6552C302D28B"]
+tasks: [
+{ id: "38DAA1DC08C644E6", type: "advancement", advancement: "minecraft:end/kill_dragon", criterion: "" }
+]
+rewards: [
+{ id: "49C5B790D0C4F86C", type: "xp", xp: 1000 }
+]
+}
+]
+title: "Exploração e Bosses"
+}

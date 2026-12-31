@@ -1,0 +1,8 @@
+name = "ftb-library-fabric"
+filename = "ftb-library-fabric-2001.2.12.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-library-fabric/2001.2.12/ftb-library-fabric-2001.2.12.jar"
+hash-format = "sha256"
+hash = "d0f868c1d9bbf5a8bf681ff411cb71a4057e27cc70d71e0f115eef2a259511d4"

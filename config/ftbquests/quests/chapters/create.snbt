@@ -1,0 +1,171 @@
+{
+default_quest_shape: ""
+filename: "create"
+group: ""
+icon: "create:cogwheel"
+id: "7A8847B0C3318327"
+order_index: 3
+quest_links: [ ]
+quests: [
+{
+id: "5EED8F2D75365452"
+title: "Andesite Alloy"
+x: 0.0d
+y: 0.0d
+description: ["Andesito com pepita de ferro ou de zinco. É a base de tudo no Create.", "O minério de zinco só aparece em área nova do mapa, abaixo da altura 70."]
+tasks: [
+{ id: "43DDDF2C83F2FBE5", type: "item", item: "create:andesite_alloy", count: 16L }
+]
+rewards: [
+{ id: "4F44FC2C0E05B0FF", type: "item", item: "minecraft:andesite", count: 16 }
+{ id: "3F2E94F1B8F4B662", type: "xp", xp: 50 }
+]
+}
+{
+id: "376E5D96B3FF7553"
+title: "Não sabe usar?"
+x: 0.0d
+y: 2.0d
+description: ["Passe o mouse em um item do Create e segure W: abre uma animação mostrando como ele funciona."]
+tasks: [
+{ id: "1307D266CB7BC20E", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "582D05C249A82DD2", type: "xp", xp: 30 }
+]
+}
+{
+id: "28B5CD587559D12A"
+title: "Primeira rotação"
+x: 2.0d
+y: 0.0d
+description: ["O Create gira em vez de usar cabo. A roda de água gira com água corrente encostada nela.", "Shafts e cogwheels levam o giro até as máquinas."]
+dependencies: ["5EED8F2D75365452"]
+tasks: [
+{ id: "46FDA47F92BF578A", type: "item", item: "create:water_wheel" }
+{ id: "3207B06B5B8DB433", type: "item", item: "create:shaft", count: 8L }
+{ id: "1D7126EF31A981B7", type: "item", item: "create:cogwheel", count: 4L }
+]
+rewards: [
+{ id: "08FDD2A5CBC91D07", type: "item", item: "create:andesite_alloy", count: 8 }
+{ id: "64909580CFED410A", type: "xp", xp: 80 }
+]
+}
+{
+id: "65B5F840547B4414"
+title: "Óculos de engenheiro"
+x: 2.0d
+y: 2.0d
+description: ["Com eles no rosto, olhe para uma máquina e veja a velocidade e quanto stress ela usa.", "Se o stress passar do limite, tudo para."]
+dependencies: ["5EED8F2D75365452"]
+tasks: [
+{ id: "2A9F4D12375CE337", type: "item", item: "create:goggles" }
+]
+rewards: [
+{ id: "0D469ECFAA68A9E0", type: "xp", xp: 50 }
+]
+}
+{
+id: "5EE76498698ABD66"
+title: "Mechanical Press"
+x: 4.0d
+y: 0.0d
+description: ["Transforma lingote em chapa. O item pode ficar no chão, em um Depot ou em uma esteira."]
+dependencies: ["28B5CD587559D12A"]
+tasks: [
+{ id: "162DFBDA71EF71FF", type: "item", item: "create:mechanical_press" }
+{ id: "628D3597119C9BA1", type: "item", item: "create:depot" }
+]
+rewards: [
+{ id: "126486074CE61156", type: "xp", xp: 80 }
+]
+}
+{
+id: "66897E412AAC8A1B"
+title: "Mechanical Mixer"
+x: 4.0d
+y: 2.0d
+description: ["Mistura itens e líquidos em um Basin."]
+dependencies: ["28B5CD587559D12A"]
+tasks: [
+{ id: "2E212B7047F447EE", type: "item", item: "create:mechanical_mixer" }
+{ id: "4B5CF38053F26F8F", type: "item", item: "create:basin" }
+]
+rewards: [
+{ id: "07B825509999F226", type: "xp", xp: 80 }
+]
+}
+{
+id: "1B835A3B449AE5EE"
+title: "Giro vira energia"
+x: 4.0d
+y: -2.0d
+description: ["O Alternator transforma rotação em energia, que serve para o Powah e o resto das máquinas.", "O Electric Motor faz o contrário."]
+dependencies: ["28B5CD587559D12A"]
+tasks: [
+{ id: "272EADDD6561B7C8", type: "item", item: "createaddition:alternator" }
+]
+rewards: [
+{ id: "4E342517A30551C6", type: "xp", xp: 120 }
+]
+}
+{
+id: "036B1A56D005377A"
+title: "Blaze Burner"
+x: 6.0d
+y: 2.0d
+description: ["Clique com o Empty Blaze Burner em um blaze para prender ele. Com combustível, ele esquenta o Basin."]
+dependencies: ["66897E412AAC8A1B"]
+tasks: [
+{ id: "5960CEA8ECBCE2C7", type: "item", item: "create:blaze_burner" }
+]
+rewards: [
+{ id: "6816D58789273252", type: "xp", xp: 120 }
+]
+}
+{
+id: "6230C5CCAC1D71CD"
+title: "Latão"
+x: 8.0d
+y: 1.0d
+description: ["Cobre e zinco no mixer, com um Blaze Burner aceso embaixo do Basin.", "O latão do Tech Reborn também serve."]
+dependencies: ["036B1A56D005377A", "5EE76498698ABD66"]
+tasks: [
+{ id: "6E51EEB4BAA46EBE", type: "item", item: "create:brass_ingot", count: 8L }
+]
+rewards: [
+{ id: "028099EB7B4BA1C1", type: "xp", xp: 120 }
+]
+}
+{
+id: "73D10B6750B79E44"
+title: "Precision Mechanism"
+x: 10.0d
+y: 0.0d
+description: ["É montado em etapas, na linha de montagem. Veja a sequência no EMI."]
+dependencies: ["6230C5CCAC1D71CD"]
+tasks: [
+{ id: "1A56D035889B898E", type: "item", item: "create:precision_mechanism" }
+]
+rewards: [
+{ id: "5F3CA2DB752EA660", type: "xp", xp: 250 }
+]
+}
+{
+id: "6CB509555C43BD3A"
+title: "Trem"
+x: 10.0d
+y: 2.0d
+description: ["Coloque trilhos e uma Train Station, e monte o trem por ela."]
+dependencies: ["6230C5CCAC1D71CD"]
+tasks: [
+{ id: "22297B3FC012BF7B", type: "item", item: "create:track", count: 32L }
+{ id: "6E7864F65F8C213C", type: "item", item: "create:track_station" }
+]
+rewards: [
+{ id: "7DBD312A275E6381", type: "xp", xp: 250 }
+]
+}
+]
+title: "Create"
+}

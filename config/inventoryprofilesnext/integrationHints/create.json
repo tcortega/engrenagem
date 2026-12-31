@@ -1,0 +1,198 @@
+{
+  "com.simibubi.create.content.equipment.blueprint.BlueprintScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.equipment.toolbox.ToolboxScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.factoryBoard.FactoryPanelSetItemScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.filter.AttributeFilterScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.filter.FilterScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.filter.PackageFilterScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.packagePort.PackagePortScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.redstoneRequester.RedstoneRequesterScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.stockTicker.StockKeeperCategoryScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.logistics.stockTicker.StockKeeperRequestScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.redstone.link.controller.LinkedControllerScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.schematics.cannon.SchematicannonScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.schematics.table.SchematicTableScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "com.simibubi.create.content.trains.schedule.ScheduleScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  }
+}

@@ -1,0 +1,1400 @@
+hash-format = "sha256"
+
+[[files]]
+file = "config/artifacts/common.json5"
+hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
+
+[[files]]
+file = "config/bettertrims-server.json"
+hash = "78be73d0b9441aab4346eb889aa814d1724f3afe45fbb4b1848e285c39216c3f"
+
+[[files]]
+file = "config/bettertrims.json"
+hash = "78be73d0b9441aab4346eb889aa814d1724f3afe45fbb4b1848e285c39216c3f"
+
+[[files]]
+file = "config/carryon-common.json"
+hash = "564b9e765a9aef9c157620c01ea0bb9032b2b94928d544de8a037d5582512e5c"
+
+[[files]]
+file = "config/endrem.json"
+hash = "bf88ec73b0b495c2643c18a1b1afff7872bd2c78d6b35b6b5b6423658d739d54"
+
+[[files]]
+file = "config/fallingtree.json"
+hash = "c193d1d87b9586363f0303293215e25783663af1ad36fdc149bc2b5e11b6ca69"
+
+[[files]]
+file = "config/ftbquests/quests/chapter_groups.snbt"
+hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ae2.snbt"
+hash = "7d4a2ac4dd20f90fc6ec246b1f949cf92ac8cc7bbefcc2a71b581f8669d11f06"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/aventura.snbt"
+hash = "007a37801f867370555f7dc627f372fc13c9887fcac3b09e50db72728750f41e"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/comeco.snbt"
+hash = "4995b0b037aabb072533c78becbf62f21136f59ceb99fa842956e4808c8c52df"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/create.snbt"
+hash = "32300e0a16855eaffd0b47976970989a6369e03469e993fd1f05524a79376af0"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/magia.snbt"
+hash = "ea849b0ebde1848916e940e7124bf3368fdc3b8334703f2e74b800f82ad7444d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/powah.snbt"
+hash = "2575fce2abfc2db86f2b8f4401a3411b7a73104977369b6de32c75fc8e136e4b"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/techreborn.snbt"
+hash = "7e9cd2b8de7aa9276fe70c919e7ec2ee6334cfc9581f4242d970d6a41a5b2fea"
+
+[[files]]
+file = "config/ftbquests/quests/data.snbt"
+hash = "4d6716c71522dcf7c1505d0542719a68aa9c27d6ece5f5f5ba59fbc8b245edc2"
+
+[[files]]
+file = "config/fwaystones/config.json5"
+hash = "1233074b53c99db75825c5fe10118c78f0ac0b0d7fa4eacf99258f2911837913"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/create.json"
+hash = "f71e262f5c48952bbd93d9a6637538c73a30f3f39a9956b8bbdd70b59ccaeaf5"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/powah.json"
+hash = "96fa84d3294b269600c18f1ec5c81b3c5345899ae48ac9659907d60f517d1adf"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/reborncore.json"
+hash = "805650213139d19bb8d04a546f9b5aacfdfcce5ef560cd80bdbe3ff3b14962eb"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/techreborn.json"
+hash = "8025120a5bc7350d2152fbf4e3dce0d366c1dc7a9a8e157964e33128ac09361a"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/tierify.json"
+hash = "bab952adc003293cc150aa7c02a82b410a01c14524e685cc726de09891f1f1c8"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/zenith.json"
+hash = "71422f855e32c66493e2abe18e9e64c7ab690bbaacdcf81e1a2a1bc714da63ce"
+
+[[files]]
+file = "config/inventoryprofilesnext/inventoryprofiles.json"
+hash = "98469a3c723008bead7ec581610e22044a259ea93d3ed13dccd2084258f673e3"
+preserve = true
+
+[[files]]
+file = "config/lootr.json"
+hash = "9d907bec96d7923283bd9f78472a40c6b2f76b827dec41434f3cec70ac9bc24a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/kit_inicial.json"
+hash = "4738e844dc6015f334d270a258c88f60235649f0a091b4f067ac5c1e3477d997"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/functions/kit_inicial.mcfunction"
+hash = "0431dde197a288b8fec5aca7ea34917fee9f0a4888a064bfc72e25c97312cefc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/abandoned_temple/abandoned_temple_map.json"
+hash = "89dd38c250c378802e1f08051118b30d606c9cfebfeeac4b4eafd04960a230b1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/bandit_towers/bandit_towers_treasure.json"
+hash = "a0e34376185633439204bcf7f23e1086cb27ac6ecc0bb5fdd5651af8a634fa8f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/illager_campsite/illager_campsite_map.json"
+hash = "d0d1c1f57985d817a2e1cc3f2a83cb1fefa8a7f11107151e8c38f8f2f5b8be5f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/keep_kayra/keep_kayra_garden_treasure.json"
+hash = "66248662cfe52993e3ca5c8af0f12ca6e6c758b3293754a7e0365505c750452c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/keep_kayra/keep_kayra_library_treasure.json"
+hash = "3bc7ee3c78380973c8b5d4d1a66a913be963fbdafbbf657415e9f0e79fe5c2d1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/keep_kayra/keep_kayra_treasure.json"
+hash = "0b7de502a7a432182d55ca9efad8b630c12cd17e84ba2817b4acc39884defe17"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/lighthouse/lighthouse_top.json"
+hash = "10d960f57a87df81b72b3f365c8d583f69271bdab893aa56547c1b62dc63f79b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/merchant_campsite/merchant_campsite_map.json"
+hash = "3edd994efcadf7b4acf3c22f67db8f3c50e612d836f36e37a65ad389e180050b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/monastery/monastery_map.json"
+hash = "9e6524d0208c7014c968c49b0946c9bcd37aa88d98dd512c111ef9e256be8511"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/mushroom_house/mushroom_house_treasure.json"
+hash = "5ff352d7ca85f61a407458b1316ed466c420aca1eee253a1368d7e8c6478de92"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/small_blimp/small_blimp_treasure.json"
+hash = "914869d9df0d343d567e4631b3b8544fdc64463b539853d9f94feb2fe67e9c51"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/thornborn_towers/thornborn_towers_top_treasure.json"
+hash = "4073c956a88a166eb286c4cab6c1ac40e5c996ce975e79db7e2fe7d3f39020be"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/minecraft/loot_tables/chests/illager_mansion/map_chest.json"
+hash = "5d2e8aa4044f018e389ed6df9d6c027e159472a4e96f9c3a462c0c28754292f2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/minecraft/tags/blocks/mineable/pickaxe.json"
+hash = "168887615a18f91c5df0e037fd6b0d87644036a2fb0fa702528064ed582dae40"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/conduit_ruin/conduit_ruin_big.json"
+hash = "305a8e0d42b21108fadc3b35a51e9a58d641da08b09f5f7b06adbfee4c15c1f5"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/conduit_ruin/conduit_ruin_small.json"
+hash = "9d82d5048af64787e9461d952b14b34fc7af954c28096f0adb440e2170f4f1a0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/illager_camp.json"
+hash = "cf54c0288994badfa6063ed64647ed8c9125069db457dae52e5329dee20afe7b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/pillager_outpost_treasure.json"
+hash = "170ce2add48a264e72cfa6bb220c5b2f313fdc97021222c721923216404df243"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/ancient_city.json"
+hash = "eaf779c693379bc64b81ebeef42c0cd75462643d2d696ebc38081c285e13e29e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/badlands_miner_outpost.json"
+hash = "107368951be2953de839b4292d3b39273804a3120e673e881ad2f14b2ec0f8c0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/conduit_ruin.json"
+hash = "d439558106d7f9bdd6d1eabe0c0e6ece1f17aa8e1b99fdb4ed47bced6931f87d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/creeping_crypt.json"
+hash = "abeecdcf1d5d27f46073a1f10b1fb77fa5985a73b1abbf0d0a3eef283366bbbd"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/desert_ruin.json"
+hash = "e4835571707e76b8cc06139d8b7c6729db3299b6375a63ff1d6f0df1bbcd0da9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/illager_hideout.json"
+hash = "d2062ef9bd08e6752695aa2968a0fd60224014dbe61bbdcd82b0c09f27160b01"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/illager_manor.json"
+hash = "37ad17767a4cb09a6435293ab62c4bbe52ecf75cf377ded3847689907cec761e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/jungle_ruin.json"
+hash = "581246e04ba28819c5f415f005488ceb7a71cadb22b550cb228688154591aa41"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/ruin_town.json"
+hash = "08767e35cfd873ce8daa57e9c7ad02f3179f86c8cfe7a3bbb9c93da318d5beb2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/stray_fort.json"
+hash = "d2062ef9bd08e6752695aa2968a0fd60224014dbe61bbdcd82b0c09f27160b01"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/undead_crypt.json"
+hash = "78170752772da0a5d742c4c57c1a459ad2647ddccbd31af8afd84c00c5bcc72e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/tavern_quest/witch_villa.json"
+hash = "5307841dcad2f15ee025b3151e3fa532cc6c7595a0f490b1a4b75d406d647023"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/the_bumblezone/loot_tables/structures/pirate_ship/storage_compass.json"
+hash = "3814b840f587035537d51bb0cfa8ed3b87712ee368c66fb4541e012f5887bc71"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/common_armor_1.json"
+hash = "7882e24af96222f2caa70a76b0c86ba13a3324ff4440567cbeed5a57395825da"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/common_armor_2.json"
+hash = "fab42af60a6660c671bdb36a09191066f7dcc73ddb5110e0a1b310f87b0e1ed6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/common_armor_3.json"
+hash = "585eff7969e48426d3e69d00c3239add9dc4056ffeeefb5ca0424c227f6b6ecb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/common_armor_4.json"
+hash = "be36ae7cbc80a94a11f52fd12e1c02fb5aa5d0c5122a9cfd14c58cf370f209e2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/epic_armor_1.json"
+hash = "444976d598f45f6249d142ad776767b328830126c3cbc5b3f92f6ca7dd61e3dc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/epic_armor_2.json"
+hash = "7d481f3b5aacf4714443e50d241287e65e2ea228b9f7ffae9b5e7f705f0dd254"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/epic_armor_3.json"
+hash = "99ac991f18d636d874aeb708bd1b9eacc12dd43b8f3b7573d96a3ba8de49f102"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/epic_armor_4.json"
+hash = "441010e14e79fc1ab15b2746c35a06628bd81d20e02904940b841924c73b439e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/legendary_armor_1.json"
+hash = "db8b3d05e347837db44e6607d2634aae9b19c2c9030546ce630292adbec32909"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/legendary_armor_2.json"
+hash = "bff2fc7407881af98be25565815110eb0ca249792f9f7ed1eca9a847228b7282"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/legendary_armor_3.json"
+hash = "be1d8d9926288ceb215f4951f0e5d9afb2e307fba6edfbf15015d95fd5241a55"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/legendary_armor_4.json"
+hash = "5f59044d94655e0ef693aab0ded3508cce1136ecf4918b92b7b10c9c6fb5400c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/mythic_armor_1.json"
+hash = "61aad7bbc1d79a5a96f7f4b6d93f57b4ccf6ad013161dff17bd9ec8acea3e59a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/mythic_armor_2.json"
+hash = "f836fd55ec3bf6749f24a1a5a49c2fc5b7c0013087b7befc367b9babb941666a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/mythic_armor_3.json"
+hash = "879e58eb786d5695de7e1d3a474f9ae500f3a0fa9e34ef49902435dc1defecdb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/mythic_armor_4.json"
+hash = "27304e10fafa7c1cf2e54656cc66bbbf3b98a76e6c258a824409ea45759946cb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/rare_armor_1.json"
+hash = "6541a0d082adec3ed302d006eb1c63326145a5cc21c4faa4e802cbaeb4fe19b8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/rare_armor_2.json"
+hash = "c1233d6057f6d3289aa678ac4e0675940681c29598c4d5c754048151fe48ecb9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/rare_armor_3.json"
+hash = "e7b74561198d46c57fb03f3a943149528a0c4f4acd51d0bcfe9ee8b4c1746248"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/rare_armor_4.json"
+hash = "c21863cfeb89739d6306efe4983aefe1f1b3465f0858965d6ff1f832d273baba"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/uncommon_armor_1.json"
+hash = "f2ccbfdcae775788fa2612efb557aa58ff88799866c46c604b999b032b301660"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/uncommon_armor_2.json"
+hash = "90ac3c9245bd34974c39295178af96a881499e8fa8fc6f6aef85c8beb1dc0b5a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/uncommon_armor_3.json"
+hash = "b9cbbd92cd8f985d567392dc439e08e44af5f719100f10e637ec4e7baab4a90b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_armor/uncommon_armor_4.json"
+hash = "4690acd02f6ebdfae32fae4e0372bdb09a542366dc8a0dfc9eab604f25b8331a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/common_tool_1.json"
+hash = "0b254b64dd76eceb324fd652f951b3bc16a17866ceaabf1c0ae6134e23dc8118"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/common_tool_2.json"
+hash = "3e13a1c7fbad655e2da869c989ac4b1be9e50244d50977d4639651bb39751bf2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/common_tool_3.json"
+hash = "c13f50d134add3ac8947bc8aa512f66d62497dc2f63f7c31b0c140c9c0e0075d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/common_tool_4.json"
+hash = "8c45053a7a350cf1a6a87f7462aaf03a69771d28deed6a9916d08ee35ceb2179"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/epic_tool_1.json"
+hash = "ccdcf5cd2870ee810c9805d80d4e07996296d746d2e173ab6d06f8c4185090db"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/epic_tool_2.json"
+hash = "e7d8982441b5ff94e85e2a920f56e0706a472a0f68d4a1060e61d2b53ca801fd"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/epic_tool_3.json"
+hash = "c4c95b95c924c94c22ab51fa84d0c095955b303f61f4d232244e2dfd3a9fb56b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/epic_tool_4.json"
+hash = "08f9501f93033fd7fa51d7ab39d83019d45b966aa1f64f2ff740954572966662"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/legendary_tool_1.json"
+hash = "a269addc1eb870ccec1e9785b11eaa6e057c3847741031ac56094b9cb1497893"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/legendary_tool_2.json"
+hash = "31692b8be7e8953972942d2f011cf7c2fbfbc5c97965031c799e4e39d655214d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/legendary_tool_3.json"
+hash = "bf4bd2bfd3de67c95459f592232067299ab93a06b576a55d7ff869bda5dc6ef1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/legendary_tool_4.json"
+hash = "485e34d0e314e2a4e069c0c807b1aae6c0eb90383ee0d0eb440cdd5937dd209a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/mythic_tool_1.json"
+hash = "4dc3a2572f7b46ff2531cae7f819c074b3c57e09d974f3abbe010bca4371f509"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/mythic_tool_2.json"
+hash = "49d2e67f04901247812f2b12e2539dbf9ff2f6d05be45f8dc3bd9773845e99a1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/mythic_tool_3.json"
+hash = "e5ade7665dfc66cbce1d6089df8c3e442879952678fa17b367cd4ecdaab559c8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/mythic_tool_4.json"
+hash = "bc4f8fba5e7f605b4602fd40741592acf40e74a969640234d8e19925cdb1c5c7"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/rare_tool_1.json"
+hash = "4f936bd4d0db24bb529bcf0ff0d1ec85ab7071f4a5f7fe76677f34404ca27c8e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/rare_tool_2.json"
+hash = "bf6418b6c5b70cb9b1e8f5a912b90f5e2cb28b9d8c6a8017ec7f53da5cb16276"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/rare_tool_3.json"
+hash = "62350c089db2a621365d0b6e8aa0d9fad7b6d2d4dc97213b131d6e1c55bf2e75"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/rare_tool_4.json"
+hash = "9681f579f45da6d305d4c6cf66e1cdca87083b99ab48e4d596fc71d210e0561d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/uncommon_tool_1.json"
+hash = "c5d6da7c0d90dc4698104885690c91cc04f57a8cbd23cb0f512c81e11e60fe61"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/uncommon_tool_2.json"
+hash = "da701e9223403b7ff29674b22c6567d2ffb1b4f188578422a13d9156b2b3d187"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/uncommon_tool_3.json"
+hash = "c25268c0ef0480f158a04f7f948889d8c5633f6e52490eb0aadde7da1ec6a4c9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/all_tools/uncommon_tool_4.json"
+hash = "efa5ac99696b9c9737be32ef79d6e12859a2e67823aed458cb85c9bd4cbc58f3"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/common_elytra_1.json"
+hash = "b1ee05501503f84268705a2ae4f20db64fa392c709ab0bf0c347549b9253ac06"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/common_elytra_2.json"
+hash = "8c211c69730e0234511e8e7d0d03f073bac55546088de88fcb10a93f2e8567d7"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/epic_elytra_1.json"
+hash = "4e3e80b66a4dae5fa237538e900251f48a94117788db20386f094a199cea9cbf"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/epic_elytra_2.json"
+hash = "1a5dcf83183ee0a2b6197e775dd5114250ef5a2caf43e87391497c298507d5e8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/legendary_elytra_1.json"
+hash = "a7fd7e91602f493e06e855a308cf6526f8b4c0c93cd1b77232669aa2aa782ecc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/legendary_elytra_2.json"
+hash = "66983a2021da490a9f49974a698e3305c94423a8ad96493ede73f7c29daa3dfd"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/mythic_elytra_1.json"
+hash = "1829043ba7f820f6a4422ab92782906ecbec5d25e1b9d20cceb7efa7c95456a0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/mythic_elytra_2.json"
+hash = "3df77e9a963322a1a77693414e45aae3f1889fe86972ab3e742449cf69fba822"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/rare_elytra_1.json"
+hash = "5ec746f86303aa8d436e03275e0da58e2794de3bb15ee9949f2c9bc38312eb0c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/rare_elytra_2.json"
+hash = "c35127310194123ed8d9633bf193b3dd50cf8590f67a5360eac4d316949d87b0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/uncommon_elytra_1.json"
+hash = "0084875ee65d9637268b053bebc3e77c7771ed80254add1db0b19ce51e7f3975"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/elytra/uncommon_elytra_2.json"
+hash = "637751b903201521136b84cdb799b41c29ae545ce8b24713f3b9d788c3c3bead"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/common_fishing_1.json"
+hash = "b72916e071624beb45538c25b786dfa6f0c5a90c09740a863031c43d9eb9e846"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/common_fishing_2.json"
+hash = "9e4cb2c69fe6ea1ca3ea2a48d99113ae0d3c6436e12d9ce5080da4640edf7e49"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/epic_fishing_1.json"
+hash = "cb355e91d5a6845971de4d5442ab49a7595f776d97106f257db028fcfd23e911"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/epic_fishing_2.json"
+hash = "a5457195f44a977223b10c9ec9369fe7e23bb21fa14072dc8b3a00012c83bd4f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/legendary_fishing_1.json"
+hash = "62259e6593c2d48c918340a508b41c8fc61953ead7826414cc187b575b8563e6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/legendary_fishing_2.json"
+hash = "276601d85bd97eb299d56aaa45eb8e7f81350452f5f124fc20bd8fa5726a4b5c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/mythic_fishing_1.json"
+hash = "56ec23d33fd7fc9daaaba80d4fe073cf31daac45357b61d0b6e9ba94b06cf7a4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/mythic_fishing_2.json"
+hash = "64f440f1df6b54be47ebacd6c04a339ee7cdb79b1ec3243565a52b297fd87fb1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/rare_fishing_1.json"
+hash = "253f7f5a23f6218a3f74930bbba01dff4ece7c6fe4982288f8e9fb7bd965c299"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/rare_fishing_2.json"
+hash = "41455960bddc4486570655345419125f57a0004913cc1ac8bd0673d9224ac2e9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/uncommon_fishing_1.json"
+hash = "06440f889c71f23ad19f4adcd9afc2f128554312e4ab8f3cfcdc26c2f0389d4f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/fishing_rod/uncommon_fishing_2.json"
+hash = "a76e71bf7ef22c1a7e2b6760c99c97627e60b83c58e226fefd918fb2b60e98af"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/common_melee_1.json"
+hash = "896f0e5ae0423116856aecbf40a36481c82896991f7c278296d2788b337135ef"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/common_melee_2.json"
+hash = "00ec37b6ec9aeccb65cc6507814bb385130381161a9750ecee2d74c4d9953a4e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/common_melee_3.json"
+hash = "309bdd5e671f9c73c6f3bd39701bfd83091d1fbb12108e2e11782ba0a340c78c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/common_melee_4.json"
+hash = "cca8dfd7857dc5f7edbba55486649f9717a970eb9d699e67a706dac79fab5328"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/epic_melee_1.json"
+hash = "17375adedf982309130e3797ffb352056148a824496b2ae4ec1a868104132a68"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/epic_melee_2.json"
+hash = "ad530df5162b820f4893b3448ce9022955ace5009e77b058c18bacdc0503e367"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/epic_melee_3.json"
+hash = "55ef2004f00f24ec34f828928cd0363d13d1a4ce5917d057c261bb3ace122f88"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/epic_melee_4.json"
+hash = "8a129681a4c1b2d66e36edb4af052a5c867226e73af97ae22809a68fc7cc089a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/legendary_melee_1.json"
+hash = "f8c502be8ffa89b4e4f8f19a1a4491e0a79e8e54655c8a991efa11e48fa4349e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/legendary_melee_2.json"
+hash = "a1072e42f4da3986ca8777d1063fd1153144110f854abf40002895ed081a5085"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/legendary_melee_3.json"
+hash = "22c5e187dbdeccdbbd67fc9ff8da2125a9e7efcacc5394aabc9c47211c870069"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/legendary_melee_4.json"
+hash = "374a2a66cfe5792008d8af37bf066d2012705ad245573f72d470c4f94927a7a1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/mythic_melee_1.json"
+hash = "d57a00fead959e3bf61c5bf44563c1704f3986e43f577e7f92b96f03070cac19"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/mythic_melee_2.json"
+hash = "76f6f9089d9a36ee5afd777ee0b15340bf073fcf117a70b2a17c4665a352998a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/mythic_melee_3.json"
+hash = "867076c38fd3f076e73529c4cbeaa9b0d24be8472282160ffabc70ff14348f1d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/mythic_melee_4.json"
+hash = "5dea93edeee567b9e1e0a8493fdbef66c5bb803a6fde075fc4c52e5b5ca30c3c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/rare_melee_1.json"
+hash = "d8346126c78dd39eb666a6a64f52858f36af75d0723a03a65d0e62990f936b1d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/rare_melee_2.json"
+hash = "e67f346dfb4a973452aa218108a50583e40e65ea7f6d382359a0c83ede709ef0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/rare_melee_3.json"
+hash = "12231d9ef1253fb38a14d7c7a9bea3de2624b0e2a1fbe9bb73fadf41585f97f2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/rare_melee_4.json"
+hash = "80059b30846266ef9cc9ca2c1252833650e8281de636d682dd55bdce119aa86f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/uncommon_melee_1.json"
+hash = "6772efd129e20d93e0b83fb4f2ccfa8534532734936b6ad471c56ab9853bc78d"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/uncommon_melee_2.json"
+hash = "6673491d1aa8869174d7eb89a77e7cbb4c8910d8e8b8581c7aeaa7c0a95dd5ea"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/uncommon_melee_3.json"
+hash = "b612f1534c779b31721134899544f070f515cde82b8f8eab5ab83f2ba751e088"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/melee_weapons/uncommon_melee_4.json"
+hash = "21c615c0dabd22acf5abe52a486124fb81bd0497475a979c1221dc2073b3ee2f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/common_ranged_1.json"
+hash = "256abbb53aa82ccc1ae70ff5ea1b1bd8095fbaeea1b02f323b8f2f6152e9c31a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/common_ranged_2.json"
+hash = "fc08598687b1887e2024531fd6cbe3305ac9b2ac2b20b7851ac3f1f86be90057"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/common_ranged_3.json"
+hash = "42960911c3dd84cd1499655eb54a2b17bfd066dd92473afb93f23c0777ae294e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/common_ranged_4.json"
+hash = "e8eabd09b6d6132cd6fbb88a55de95e7050a5e1f38db3bae8e46053b303709d8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/epic_ranged_1.json"
+hash = "f38959b9dce727b0d48c49cd8f24ad1b395aeea73a34880ff3c142b491148f30"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/epic_ranged_2.json"
+hash = "e2a774f13ba5e2984e3d70fdd8d4c45e267c14d52d28f707b558d8433e30fdd2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/epic_ranged_3.json"
+hash = "3d56862e5101d781f86f95d30b090fc954ff52e3acf27146444be366e215115c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/epic_ranged_4.json"
+hash = "cc7a9bb7ea6e26f8794c648802f57d0b82df2c6d2f484d4adf506f191df4f717"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/legendary_ranged_1.json"
+hash = "6ba298db59d441859459f26a4f9d4eea0898cd55bd29a75d71e9608c8e1e5b56"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/legendary_ranged_2.json"
+hash = "3770c18871dfa2a81be7b56989030ea1898cd9cd5fea5da2dedfaa74835f4331"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/legendary_ranged_3.json"
+hash = "0ebfe9d545798933a6e602fe3d7dac2cb8eb187cc737a28c66ba0c2976ce5e40"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/legendary_ranged_4.json"
+hash = "254cddfa6931be0670b6ae9ed0e0b0ef7f42e175d3fcc1b9148430267c1a9a8f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/mythic_ranged_1.json"
+hash = "50604c2553dcdeba841816355cd8476ca8a89c04feda4dcf9d8e7b8c972cc5a4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/mythic_ranged_2.json"
+hash = "08ceaf6750081ec32abf7274aea94778f201a5a57c09bdec3f2e24fbf7c8287c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/mythic_ranged_3.json"
+hash = "139793fb03c3a428cb975e5c48dd27d25551f72c35d38fb9c19679b16e7521f5"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/mythic_ranged_4.json"
+hash = "265f3ee00a60f7f1a48de62b32dd69fb22c1f6c4ad8b4add0cc2c7505f1147cf"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/rare_ranged_1.json"
+hash = "e733f6af1ebc92d8f8105c374debd5b8fdd145678a835ed83a6c4e1154c858a2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/rare_ranged_2.json"
+hash = "257686938a5388634e5c01a2373fbe039ed783cdef6b702431de04c83f09cec7"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/rare_ranged_3.json"
+hash = "5b429c70489e463d4e4582f945ead483db078297527b7b60145ec8aa9a2cfefe"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/rare_ranged_4.json"
+hash = "28eabe5aa7b1b748686e77deeaa67130fdc7c3e444fdb57a26aeb90e7d36cc56"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_1.json"
+hash = "2bd36f59f8cdecaa52c095918aa05c15a14cfc7d571becf0a6cafe179ec6c0a9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_2.json"
+hash = "4be65e0840b6cc0658706ef53ac4bf9f673787863972f94b6c55ba4c4db1bb78"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_3.json"
+hash = "b83c5a31731fb78384dc04050905b68421804234b82f695b11eb3a5902e4cca3"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/ranged_weapons/uncommon_ranged_4.json"
+hash = "c996e49442e16f7e556ee814df04f75556ac69a3f12f8c3b68ded5e3ec14ff91"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/common_shield_1.json"
+hash = "70f960a44dbee4f52628fa173763ec87196ef5cb16a947e0655e8fd6aa538fcb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/common_shield_2.json"
+hash = "f97e1310805acbd71367f3e774f40fb4c808feebcc138d91d300a81be9af71c9"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/common_shield_3.json"
+hash = "1168352a24c73c2894c0a97f0bbfdbe1c47373e114a8f30ae4ab9a4e8af4f6bc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/common_shield_4.json"
+hash = "fdc937449b210137f7ee5568dda9eb7e3e702a0c54dd3515a1e69ff33b745cd7"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/epic_shield_1.json"
+hash = "af78d860bdcaa04993d94624182bf65171870d4f787c6b94c5aaccbf19f12207"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/epic_shield_2.json"
+hash = "f804a1b149cee222f7a7f8c9eb1ab98a384a52068537736b533782abf236ab75"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/epic_shield_3.json"
+hash = "bfaf27d26eab7ee5e1f68097cdf1dbf730c4178dd95251db7efb6cfd14e7ae30"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/epic_shield_4.json"
+hash = "af9438a9cfb72d06e4d1342e728261dffb402c86b0c0e3e1d756fe2d389d2ed1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/legendary_shield_1.json"
+hash = "eb1ea9a72b1b80eb8c326138b389d5fe8c20c9ab0f81c912a83b3e6fc0f9f9be"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/legendary_shield_2.json"
+hash = "ff09159ef1030ecd57c4dc50f20f2a2fb259308d4371bd95ffe31251b5a64858"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/legendary_shield_3.json"
+hash = "ffb2525ccc8a0a3fc8110a72a5d30d330bdfa21fbb3d667d4ded4f6a97594235"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/legendary_shield_4.json"
+hash = "ccef9ba479762b1d083f99f436d9f43c46399d954c2c91030e3a0dd4d7479813"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/mythic_shield_1.json"
+hash = "710d6ad86cd46c5488208936a1db4077fa18a6eab5c77be46ee254e6844c9bb6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/mythic_shield_2.json"
+hash = "e5e6bbd4612fce1d2b514ea60572e4ab753c36382929eb0c70f2a6159933f57f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/mythic_shield_3.json"
+hash = "8e7fd1c87393ca07f702b42ddc7f93010da03f350354339146f8832930d39a22"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/mythic_shield_4.json"
+hash = "97cc40e559a09d59eacb08ae45cbe5256d7a37b517391c7c87e51059133ab71f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/rare_shield_1.json"
+hash = "54385f398ae8503d6f988222a7028ce9016781b4c5ab12760029606a0dc321c8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/rare_shield_2.json"
+hash = "f55d6a81855c05d31268dd092995d180a263657e1f43b433e8ca33fe702ed484"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/rare_shield_3.json"
+hash = "2b6dd50567cde21fd9f58b055462bf2a1000d852bdaa70578b0a16bf5707bffc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/rare_shield_4.json"
+hash = "c0ea83d7fd53329bee10818d34c9a27d0a24011f3bf2684266fec1a9539806a6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/uncommon_shield_1.json"
+hash = "81367f41fac459f7628fe7a06c1fc611d1ad5d6c6011541da536f093a0c3dcb5"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/uncommon_shield_2.json"
+hash = "f1ab0fd65e31828e914dd919365c80988d5b82dbd24c8fb7cfcd6c9c92dc52ae"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/uncommon_shield_3.json"
+hash = "dbb450613bdbe296e79b84ce71ff639440e03a3117c58dcbb359cce8758875fe"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/tiered/item_attributes/shields/uncommon_shield_4.json"
+hash = "b8b522b19fcb90fb2824c09593a3f7c12f520a1732a74f97978c704e38061eff"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/pack.mcmeta"
+hash = "b42b8a755176a41e894f6861cd68288b0856809d651dd60f90a9919b5e7b9053"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/lang/en_us.json"
+hash = "a104134b61226233c98be459eddbc71fa58a85f43ab9ed8ae72ba340de9fe1ae"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/lang/pt_br.json"
+hash = "cbacb02de3c104612af6178b89be7f7d5f5f630c0f36faef53392499e25b3ba2"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/pack.mcmeta"
+hash = "36d93d93750e4802bdc773b6cbf3eb34e8c8277a3870a58af16d1b82eafc8df2"
+
+[[files]]
+file = "config/powah.json5"
+hash = "cbb1d6d5c93263fbebcc0f7ff47c352f27600b70173c04f792fd0ddd8fce858c"
+
+[[files]]
+file = "config/techreborn/generators.json"
+hash = "e964b2bb17dcff2eb4dd89cd3ed5a56c47e37bf5d52cfd8db73c1a65f3dd9cf5"
+
+[[files]]
+file = "config/techreborn/items.json"
+hash = "c590fbd18dc2bbed0a8ed178a89b297ff20cbc98bbaadbaef490749c66985f7d"
+
+[[files]]
+file = "config/techreborn/misc.json"
+hash = "f5a3a367cb6a3782c5c3a3516ce77fb0d94de26aaa8401bc716a71caf2b16d6f"
+
+[[files]]
+file = "config/tierify-client.json5"
+hash = "117c0743449d1d342fcbcc2ed322af4a38d81089e746f6ec46a569a2518b971a"
+
+[[files]]
+file = "config/tierify-common.json5"
+hash = "d59141ebe5d06a5655d4d65a8328148c5f16b301af9ff67d10a2409474832a10"
+
+[[files]]
+file = "config/travelersbackpack.json5"
+hash = "bcdfefbbdb7f67a83e9020c06ba617544a1a17d8ac1a0e4ae0c22967c4a4e007"
+
+[[files]]
+file = "config/yosbr/config/emi.css"
+hash = "b25ca13e1f3feca73e0467ee69564c65f813959a5369d610f342e7e06a127d66"
+
+[[files]]
+file = "config/yosbr/config/mobhealthbarconfig.properties"
+hash = "8616e9d881786a61c2fa57bc21ed9f0d6fbdac0d046fbac512d4e308f7cb6f4f"
+
+[[files]]
+file = "config/yosbr/config/sidebar_buttons.json"
+hash = "683e48eb46a4b6bbce973a2b5aec2fa2fa6eb922beeead44a7e8d718936513f4"
+
+[[files]]
+file = "config/yosbr/options.txt"
+hash = "1602d7ac1df147e52b3d4af35612feec0b46f5fe7b7a709caa82ac99bf1fc4c0"
+
+[[files]]
+file = "config/zenith/adventure.cfg"
+hash = "100d1e1ec8e0599538463ffe23603f0db3c09c3a39eb3fc2cd50964fcce72dce"
+
+[[files]]
+file = "config/zenith/ench.cfg"
+hash = "b60585aaa90906bff6b6d8fbdc1eaf4c994c38442d4c303e249edabd5f2e26b8"
+
+[[files]]
+file = "config/zenith/enchantments.cfg"
+hash = "902374c1cddf02cf037f4bab1cf5ed7c2557ceb0010edd9fd79cfd340a1cfec6"
+
+[[files]]
+file = "config/zenith/potion.cfg"
+hash = "dff488d38ec9a13fb0cbba1cc16fd2100877a2f7652198d2af097f6aeef921eb"
+
+[[files]]
+file = "config/zenith/zenith.cfg"
+hash = "6121ede8fd1945b13e34f1b27e44a8c4c79509c80e16aea8b4c73b58c88a03d1"
+
+[[files]]
+file = "mods/Tierify-FABRIC-1.20.1-1.2.0.jar"
+hash = "4503cf7518c48ea5d0e856648e2ff273efc7342a5794e0d26b75ee20ea903e49"
+
+[[files]]
+file = "mods/ae2-emi-crafting.pw.toml"
+hash = "f9de150fd28847bbae0649278f098babfb0ea4961caf93bec38835c4574e5ab3"
+metafile = true
+
+[[files]]
+file = "mods/ae2-mousetweaks-fix.pw.toml"
+hash = "2b4bc7596c0c4ea12e17728530b201aa4b56284c68fc2d5b138a5ddc55ceee3c"
+metafile = true
+
+[[files]]
+file = "mods/ae2.pw.toml"
+hash = "115a4f4ed60ed209bafff59d08228848f290e3c80e565998c1bcd334dcbaf2b4"
+metafile = true
+
+[[files]]
+file = "mods/allthetrims.pw.toml"
+hash = "526442c47ba82b999b269a20b865435de668c864068adcf1606deb33a20f9624"
+metafile = true
+
+[[files]]
+file = "mods/almostunified.pw.toml"
+hash = "adb6d154a8777dd8c5c302e95574dfb387ca8e9fe2977de5d6e82c3963ace843"
+metafile = true
+
+[[files]]
+file = "mods/appleskin.pw.toml"
+hash = "f3f98ccb142504aa558f3250b5a9bcda5d9fb45634562a4b7f886489575f6f5a"
+metafile = true
+
+[[files]]
+file = "mods/applied-energistics-2-wireless-terminals.pw.toml"
+hash = "f53692469637eda8ca8e113738fc02e4a08a2093781da80c96c8fdf0671b65b2"
+metafile = true
+
+[[files]]
+file = "mods/architectury-api.pw.toml"
+hash = "e12dce3e543168379a2856c66064ee2001e6420a9dfc6163f37b78e518947456"
+metafile = true
+
+[[files]]
+file = "mods/artifacts.pw.toml"
+hash = "83f7397ee4fdddb352f166d0523d0b728d9ca6de66015c48ad2e85eb863f8c90"
+metafile = true
+
+[[files]]
+file = "mods/badoptimizations.pw.toml"
+hash = "b8c29dac6fb7c1cf18ca53b7a96c6c4854307999b77a751e803bdd9650a125e0"
+metafile = true
+
+[[files]]
+file = "mods/balm.pw.toml"
+hash = "d37398ef80a4645987209f96d9d1ddf390ba06f2546b6ce246d3ccd197054417"
+metafile = true
+
+[[files]]
+file = "mods/better-trim-tooltips.pw.toml"
+hash = "c538e03aae4f6895c3a43fc3be25f2360d787dbb4ecb1460d1636b344b3ee5ea"
+metafile = true
+
+[[files]]
+file = "mods/bettertrims.pw.toml"
+hash = "224beb59146813d6bbf6e1dc90a9bf6626c64f0c086c08d35e64a4c2ee06a43c"
+metafile = true
+
+[[files]]
+file = "mods/bookshelf-lib.pw.toml"
+hash = "0b304ca940d63b62df1d4c4bc05a90f4429c83c613509dd6521bf276529683fc"
+metafile = true
+
+[[files]]
+file = "mods/cardinal-components-api.pw.toml"
+hash = "0ed502ad7d53ca1936079cb7508b2e085909610ac51337fff2a3ce0fa6dcae28"
+metafile = true
+
+[[files]]
+file = "mods/carry-on.pw.toml"
+hash = "bd51cefb8cf9ebc7943d017a48139a4849dbeaaf3716542cdf8bdb56426c96fc"
+metafile = true
+
+[[files]]
+file = "mods/chunky.pw.toml"
+hash = "fed6f66373bb06b6ff552c97cd9cdbdf78ec429320252619e563f9a4fb65feb9"
+metafile = true
+
+[[files]]
+file = "mods/cloth-config.pw.toml"
+hash = "f527329a215c35151a1ce5d640ff9a033e412f7f7f7e00dd0b9f9b2bd8714047"
+metafile = true
+
+[[files]]
+file = "mods/clumps.pw.toml"
+hash = "15385164e2cd07cce7493a10d6d87df5c7bce587a866613126be3b54b6b28fc7"
+metafile = true
+
+[[files]]
+file = "mods/collective.pw.toml"
+hash = "b7c98ae24d93e1974f4e41ed61e2d40bd80ffe8c04d2d986b8a430f76ed931cc"
+metafile = true
+
+[[files]]
+file = "mods/comforts.pw.toml"
+hash = "b4fdf52d53ab71bf73282c5168e9526b6024740d82388d604d6947394e3c7f7f"
+metafile = true
+
+[[files]]
+file = "mods/copycats.pw.toml"
+hash = "f8360b219129d2524d5624b1aebde7a460269bbed7c9f6c4b86a6eda302d1449"
+metafile = true
+
+[[files]]
+file = "mods/create-fabric.pw.toml"
+hash = "f76188c6e4714a70ea367d7f7a566b05c935a9f19e23f0352f4eb0271a985376"
+metafile = true
+
+[[files]]
+file = "mods/create-new-age.pw.toml"
+hash = "12bc689bd8b8d9615370458406888bdbb844eb054c4c0247093eab77d85c9eaa"
+metafile = true
+
+[[files]]
+file = "mods/create-steam-n-rails.pw.toml"
+hash = "9bf111a2981ad05364b6d2e18b8e38acaf6d1ae96ba45ce0f87c2e6450efe0e0"
+metafile = true
+
+[[files]]
+file = "mods/createaddition.pw.toml"
+hash = "97fa95db99748805bfb5dd844fee528d6fb67c492e6366681ef657bbc7820a5f"
+metafile = true
+
+[[files]]
+file = "mods/dark-utilities.pw.toml"
+hash = "9f2fa171775762f8d228c79f50d95d3e2fe04f405060b6feff1e4afdcd6c86e9"
+metafile = true
+
+[[files]]
+file = "mods/double-doors.pw.toml"
+hash = "f39b7b595eb8f90e1631c154e762eb6df7630b9ba844bab5d0e9760819aa3b41"
+metafile = true
+
+[[files]]
+file = "mods/dungeons-and-taverns.pw.toml"
+hash = "0bcc0df994ebbe98efc2f87c653cd0ae0a81bb0ca47b5adacba0974c5c6406c5"
+metafile = true
+
+[[files]]
+file = "mods/dynamic-fps.pw.toml"
+hash = "1cce22b9d322f625a5bbe720e500afc3270e37d487691313079d3213905ef1cb"
+metafile = true
+
+[[files]]
+file = "mods/emi-enchanting.pw.toml"
+hash = "aef45a1afd270204f96f05142cd1013146e87428e4ffaef3f54148d7f1836916"
+metafile = true
+
+[[files]]
+file = "mods/emi.pw.toml"
+hash = "63966d5a31c8d1b2f5d23706c55bccd574d4d94ba2527406772b6c6c0963d9db"
+metafile = true
+
+[[files]]
+file = "mods/enchantment-descriptions.pw.toml"
+hash = "ef993ea574b1c87955acd9e4b68efa06dd8d83950c23f216b0400bffe59cf253"
+metafile = true
+
+[[files]]
+file = "mods/endrem.pw.toml"
+hash = "34a07ff5c170cd95eb586e3e40e65636eb4bbf283c24762055db6094b91de494"
+metafile = true
+
+[[files]]
+file = "mods/entityculling.pw.toml"
+hash = "32d597d46c644fdbb86057aa814a61b7a61d3652094d8eec899be9e072d2c242"
+metafile = true
+
+[[files]]
+file = "mods/extra-mod-integrations.pw.toml"
+hash = "376321a4e11e86d932670192b6ddebfd7b898c4e47e74a6b08c7c0123a0aa49c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-api.pw.toml"
+hash = "ff618f9445ab7569f63afe7869bce88851242db672f46a3ad927525f66ec548c"
+metafile = true
+
+[[files]]
+file = "mods/fabric-language-kotlin.pw.toml"
+hash = "df3067d110b603115321ce67f9839cdbd9d7105551215b8e354f8d058fa8511d"
+metafile = true
+
+[[files]]
+file = "mods/fakerlib.pw.toml"
+hash = "650af6cf72d6fc89d1bd133106fc981cd77a5ea2986a32105bd400f8a160be7e"
+metafile = true
+
+[[files]]
+file = "mods/fallingtree.pw.toml"
+hash = "6fb316b91683ac19e1b3486b9ca99e0c1cd6c59d086d134b23c0dd033de0be60"
+metafile = true
+
+[[files]]
+file = "mods/ferrite-core.pw.toml"
+hash = "86cbfa8adbbb8be527f95aca49b427f892aa780773df141dfd7f4ffd02740bbd"
+metafile = true
+
+[[files]]
+file = "mods/forge-config-api-port.pw.toml"
+hash = "adea09f1e1b05da68cf7407992a9391b15985acf5465a888e54ae076dbd543ab"
+metafile = true
+
+[[files]]
+file = "mods/ftb-library.pw.toml"
+hash = "36c8f279ff8b26f9515bdc63cc9a235b4b03f7e7f3c4a4f9988a03f09c24a8b4"
+metafile = true
+
+[[files]]
+file = "mods/ftb-quests.pw.toml"
+hash = "41cb6658cb9fa15c8510256b99d3a9c5ddf532a4bdafab9416c9be65a411b672"
+metafile = true
+
+[[files]]
+file = "mods/ftb-teams.pw.toml"
+hash = "00a3175854ef2c8915ce5e5d1d50ac58f7d7ccfe10cdf87c27007cb5ba78b286"
+metafile = true
+
+[[files]]
+file = "mods/ftb-xmod-compat.pw.toml"
+hash = "cf0a640ad3fefc9a7c994043beddd87981764573a2a8235f0c33b6d12fc6451c"
+metafile = true
+
+[[files]]
+file = "mods/fwaystones.pw.toml"
+hash = "3251cbd6f9d698f979aa5db8ad95bedb3d39b4deb41ec18ab91635b650d977db"
+metafile = true
+
+[[files]]
+file = "mods/immediatelyfast.pw.toml"
+hash = "a75c2c0263f55ef125b2a9bac8caa6f5a48d929815c2631ddd958c06a648995f"
+metafile = true
+
+[[files]]
+file = "mods/indium.pw.toml"
+hash = "cb85864ff2d3936a5ab4f7e7ccf763dbda0153412ba52c95a63b29677a012aaf"
+metafile = true
+
+[[files]]
+file = "mods/inventory-profiles-next.pw.toml"
+hash = "ce1e5e716166d72f41fc45950db9346934201c3522f333e08de13412d0588141"
+metafile = true
+
+[[files]]
+file = "mods/ironchests.pw.toml"
+hash = "fc3a2ab77cbe31040c59d1ba8cbd5283a9e6d2603ccf64784bd33205d4da81f1"
+metafile = true
+
+[[files]]
+file = "mods/jade.pw.toml"
+hash = "4da3ad4943ca6cb4534f85bd75211de869e0b77a71edc8bd774470849a91b7fa"
+metafile = true
+
+[[files]]
+file = "mods/jamlib.pw.toml"
+hash = "0ce43bb2f339b5847add58fb596c77dc40084d438ba01c9b38fa5b86603e3794"
+metafile = true
+
+[[files]]
+file = "mods/libipn.pw.toml"
+hash = "cc298019c2d3a47a97e72363b942fe408e5ecb7ff476fe08155793f2f1578317"
+metafile = true
+
+[[files]]
+file = "mods/lithium.pw.toml"
+hash = "c8695e51366b601c5e9118a5d5650d234cc25fc8d1f90ebd186c17c199ba7fca"
+metafile = true
+
+[[files]]
+file = "mods/lootr.pw.toml"
+hash = "bc91fa90e9f26f3ff3690c1a508647a162cd63dc36d815b8af0d6f5e01e5ecbf"
+metafile = true
+
+[[files]]
+file = "mods/merequester.pw.toml"
+hash = "127e4feaeee1644d7dd4d53fc777f0a3848982984d0d80d2ae92fef1edce9a28"
+metafile = true
+
+[[files]]
+file = "mods/midnightlib.pw.toml"
+hash = "6c6bb72abb3e8e200ebe76ccb039def972055e87405d836df1f9a2c872aef035"
+metafile = true
+
+[[files]]
+file = "mods/modernfix.pw.toml"
+hash = "0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83"
+metafile = true
+
+[[files]]
+file = "mods/modmenu.pw.toml"
+hash = "d7145fd1bd8b4bb6a3b84652a96a68870fb3ab32230f27520bb9362fd17ec39f"
+metafile = true
+
+[[files]]
+file = "mods/more-armor-trims.pw.toml"
+hash = "0cb58ca8e98666a969f9194f7ed90d17702d60c09ee09e4fbc6765d6b0d1811a"
+metafile = true
+
+[[files]]
+file = "mods/mouse-tweaks.pw.toml"
+hash = "b6685e98fce8f1f45868b9df3dbaa410ec23bb64896c826be596d98b01326116"
+metafile = true
+
+[[files]]
+file = "mods/natures-compass.pw.toml"
+hash = "b9b8556a8811636a5d29a99b4d5d6ef049fc8b219babf25ddfd848cae9c1dec7"
+metafile = true
+
+[[files]]
+file = "mods/necronomicon.pw.toml"
+hash = "0a51aa853f7ec0323cabc98e9c6957e35f8e8581f1ee5ce12eb95d0e98665fc2"
+metafile = true
+
+[[files]]
+file = "mods/netherportalfix.pw.toml"
+hash = "647356f01888fcef7108c655e12b3bff1189cd0dd4a1baa9487ae5c8c5961b36"
+metafile = true
+
+[[files]]
+file = "mods/owo-lib.pw.toml"
+hash = "df4c4fe3aff1792aa7d19d097d5d1bc0c6e958e6e4ee32dbf148ecac62e1274d"
+metafile = true
+
+[[files]]
+file = "mods/patchouli.pw.toml"
+hash = "b087d57e8f876873a4eaeacdb80166c03e5158fa95cb15ffe6aa9571b76bf9d2"
+metafile = true
+
+[[files]]
+file = "mods/paxi.pw.toml"
+hash = "58e0dcbd933909735c31a0da3009fc05276b322196026137ef39da9a50525d8d"
+metafile = true
+
+[[files]]
+file = "mods/pig-pen-cipher.pw.toml"
+hash = "7915719c902acc62fbf88bb5e5de6d5af392ef0407cc37e953d249696181ff95"
+metafile = true
+
+[[files]]
+file = "mods/polymorph.pw.toml"
+hash = "2c12d33e5dc8340fd0ac9eb9110c07e43f6f27f8d9ed7efb13a32a1374fb21ed"
+metafile = true
+
+[[files]]
+file = "mods/powah.pw.toml"
+hash = "0f8b748652e9adeb12bb3622aed810d3a536a48919d42e319fcb3d07c43974e3"
+metafile = true
+
+[[files]]
+file = "mods/puzzles-lib.pw.toml"
+hash = "79830366f72529a098f4df71537fbb537602d54260c6cae37032b45b3d3e3f35"
+metafile = true
+
+[[files]]
+file = "mods/reborncore.pw.toml"
+hash = "1b85d888b15af01bead9198c9fcf85d988e43471f3a3f1e7d55c115a0e039741"
+metafile = true
+
+[[files]]
+file = "mods/reeses-sodium-options.pw.toml"
+hash = "4a7d1e46795d2d83b18db85d8dbc63740a1d337e12d2b9e550378de59f2b23ab"
+metafile = true
+
+[[files]]
+file = "mods/resourceful-lib.pw.toml"
+hash = "3f9e020fb15e1c2ede36d50b40c72d536f6de3f817bd703d26805a747175c8bc"
+metafile = true
+
+[[files]]
+file = "mods/rightclickharvest.pw.toml"
+hash = "408ffd7a649883cffe08855bb09a0ee7d2da8f27f481108ccb187669c0c37dc0"
+metafile = true
+
+[[files]]
+file = "mods/runelic.pw.toml"
+hash = "0477a615acd86907c301217480d4c642c8dfed9ada81d22536322040765cc953"
+metafile = true
+
+[[files]]
+file = "mods/sodium-extra.pw.toml"
+hash = "8ad07191dfdea31249b4416a390c1cdf1d4ff1938cf9f8a617f98f7a08c5356c"
+metafile = true
+
+[[files]]
+file = "mods/sodium.pw.toml"
+hash = "ecf8e1df2361e5f1d090f83eee16c449ff1021dfb2da46474a72726406d5d535"
+metafile = true
+
+[[files]]
+file = "mods/spark.pw.toml"
+hash = "f010bbe486733738e92241d10f403e28a8feeb40b45ec3af3b2270523f955216"
+metafile = true
+
+[[files]]
+file = "mods/spiky-spikes.pw.toml"
+hash = "26c71352045c5d6265b9941c8c49d195e1a74b0a9b6ce6e47b7ace2259330f69"
+metafile = true
+
+[[files]]
+file = "mods/storagedrawers.pw.toml"
+hash = "fb908c44a070fba5c7c95c8a21523a719c5bb7f06c8f2f93fda4c979b3dfbf69"
+metafile = true
+
+[[files]]
+file = "mods/techreborn.pw.toml"
+hash = "fe808c0469fde6eef5f330d0ab12d460f457c3796a90c959a1d422ba502d6774"
+metafile = true
+
+[[files]]
+file = "mods/terralith.pw.toml"
+hash = "3b61fcf1c80cfdd79282be71ddfa9cce02fc13f8d87a760db455e2a97b801f40"
+metafile = true
+
+[[files]]
+file = "mods/the-bumblezone-fabric.pw.toml"
+hash = "ce59e5c3f2c8257f88448ad03c3d97dbdff06679cbde949fcd18a8ff4c1cc019"
+metafile = true
+
+[[files]]
+file = "mods/travelersbackpack.pw.toml"
+hash = "0597f8a5dba3cd165a449fb6e92f43896462ac930e1a28cece8460537916bfe2"
+metafile = true
+
+[[files]]
+file = "mods/trinkets.pw.toml"
+hash = "ffdb79f5bc29f990e5889f5d159a043c7046b8cd8d79f17f54b44d7ccc2b242a"
+metafile = true
+
+[[files]]
+file = "mods/vein-mining.pw.toml"
+hash = "c95bcf2a24250de6b9abceb73777a4e1e3f2c5af157176c371f6ed84d067b987"
+metafile = true
+
+[[files]]
+file = "mods/when-dungeons-arise.pw.toml"
+hash = "419eef46a9dcaa8e79c830d7f146e5c4cabe52e10a6f12011a7302557a51924f"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-minimap.pw.toml"
+hash = "ec6a2ed4e04b044191723261f114ddea22ce091d8886cd251d0062f02755d0ed"
+metafile = true
+
+[[files]]
+file = "mods/xaeros-world-map.pw.toml"
+hash = "addda4a32aaae12b4a512cd724ebdf64e6f4f499f1ab6a09ad7239433336f834"
+metafile = true
+
+[[files]]
+file = "mods/ydms-mobhealthbar.pw.toml"
+hash = "d45b28329ee4dbcd0bef836272e8996ccd9c2cb57d83df98250741a2a32ccfe8"
+metafile = true
+
+[[files]]
+file = "mods/yigd.pw.toml"
+hash = "fc1d7a1ee1bb2d4906b2686d105c82b67297e8a8376bd3882fea0fdb7e6499eb"
+metafile = true
+
+[[files]]
+file = "mods/yosbr.pw.toml"
+hash = "c79c8f2d03f0e6d0b026a101b230eb957ea17cbae90a13a117ec219fc6c86ab1"
+metafile = true
+
+[[files]]
+file = "mods/yungs-api.pw.toml"
+hash = "95940b5fc72e8df82ab3adb72b43d10a37e6d926fbb37c405c9fe50bda27a991"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-dungeons.pw.toml"
+hash = "660ec443fe901efb46da60ef5f4578fe5d20f5aa7c6aa3baf2199593019514f0"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-end-island.pw.toml"
+hash = "af7ad6f2f43fe76205e3294024dedb4f4900abdb3390511f80f02aec9d2ced23"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-mineshafts.pw.toml"
+hash = "5add00a6b0f928d4a2ed9fd34f55fc533332f237d3d76c728c918b2c74e31d1a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-ocean-monuments.pw.toml"
+hash = "53c40612eaf08e752c90fafbacd0b573c1fbb9ec5826b66608019d7e84b74d43"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-witch-huts.pw.toml"
+hash = "a55e6247a74bb3e5e13358f60918c06eeede47832602925c174b1a1511daec07"
+metafile = true
+
+[[files]]
+file = "mods/zenith-attributes-renewed.pw.toml"
+hash = "564491ec71ddb51ccb01cc2653cabf52b1e37a48f03bf3b3f231ea7e45202a49"
+metafile = true
+
+[[files]]
+file = "mods/zenith-renewed.pw.toml"
+hash = "be55842c774e0d43a477ad64213bd69599fb057a431deeeb9700f995b5bb0529"
+metafile = true

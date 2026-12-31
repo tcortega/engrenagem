@@ -1,0 +1,9 @@
+tools/
+server/
+dist/
+LEIAME.md
+AGENTS.md
+docs/
+.github/
+.gitattributes
+.wrangler/

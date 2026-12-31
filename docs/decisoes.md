@@ -1,0 +1,77 @@
+# Decisões
+
+## Base
+
+- **1.20.1 Fabric**, mesmo existindo versão mais nova: é onde Tech Reborn, Powah, AE2, Zenith e Better Trims têm versão estável juntos [observed: API do Modrinth, 30/12/2026]. O custo é ficar sem o conteúdo da 1.21 em diante.
+- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 102 mods no jogo em vez de 460.
+- O mundo fica preso na 1.20.1.
+
+## Ficaram de fora
+
+- **Sophisticated Backpacks e Storage**: o port para Fabric não é oficial. No lugar: Traveler's Backpack, Iron Chests e Storage Drawers.
+- **Industrial Reborn**: beta de 2024, repositório sumiu, o Soul Vial não tem lista de bloqueio e o spawner poderia clonar bosses. No lugar: Dark Utilities e Spiky Spikes.
+- **Modern Industrialization, Ad Astra e Botania**: peso e repetição.
+- **Estrogen, Testosterone e Create Questing**: os outros mods de Create do Prominence. Os dois primeiros não são de máquina e o Estrogen é alpha com 30 MB. O terceiro é só um tema para o livro de quests.
+- **Noisium e Structure Layout Optimizer**: não mudaram o tempo de gerar mapa [observed: 29 a 30 s para 961 chunks, com e sem eles, duas rodadas de cada].
+- **MoreCulling e Enhanced Block Entities**: sem ganho que apareça [observed: floresta igual ou pior, 561 baús de 79 para 81 FPS no melhor caso].
+- **C2ME**: ainda é alpha para esta versão.
+- **Explorer's Compass**: procura estruturas, o mesmo tipo de busca que derrubou o servidor de teste, e tira a graça de explorar. O Nature's Compass, de biomas, entrou.
+- **Farmer's Delight**: ninguém quer cozinhar.
+
+## Ajustes próprios
+
+- **Zenith**: limites de encantamento do Prominence e módulo de aventura ligado (afixos, gemas e bosses), que lá é desligado.
+- **Tierify**: nenhuma qualidade piora o item e os bônus máximos foram reduzidos. Está em `tools/tiers.py`.
+- **Carry On**: não carrega spawner nem máquina.
+- **FallingTree**: limite de 300 troncos. Agachado quebra só um bloco.
+- **Mapas de tesouro**: busca limitada, porque a original pode travar o servidor. Está em `tools/maps.py`.
+- **`max-tick-time` de 300000**: procurar estrutura rara passa do limite padrão de 60 s.
+- **Bumblezone**: baús com raridade do Zenith de uncommon a epic, como no Nether. Sem isso saía mythic, e a dimensão é fácil de entrar cedo.
+- **Barra de vida**: config do Prominence, só aparece no mob que está na mira ou atacando. A tecla H dela fica desligada, porque é a de marcar ponto no mapa. Quem já tinha o pack precisa desligar à mão.
+- **End Remastered**: o portal pede 12 olhos diferentes entre 16, e o olho de ender comum não serve. A mansão do Dungeons and Taverns usa baús próprios, então o Magical Eye foi apontado para `illager_mansion/library_chest`. `CAN_REMOVE_EYE` fica ligado porque um portal já gerado pode ter um olho comum preso no quadro, e sem tirar ele o portal não abre.
+- **YUNG's Better End Island**: o dragão só nasce quando alguém chega perto da torre. Se alguém já visitou o End antes da 0.6.0, os pilares antigos ficam junto dos novos e são 20 cristais em vez de 10 [observed]. O mod tem o comando `/end_island reset` para isso [unknown: não testado], com backup antes.
+- **Create**: entrou na 0.7.0 com os addons de máquina do Prominence (Crafts & Additions, New Age, Copycats+ e Steam 'n' Rails). A config é a padrão, quase igual à de lá.
+- **Textos do Create**: `config/paxi/resourcepacks/ajustes` dá nome a três categorias do Crafts & Additions que apareciam com o código no EMI.
+- **Kit inicial**: ferramentas de madeira e 10 pães.
+
+## Tierify e Zenith
+
+São dois sistemas separados de raridade, e o mesmo item pode ter os dois.
+
+- Tierify: tag `Tiered`, etiqueta antes do nome (UNCOMMON, RARE).
+- Zenith: tag `affix_data`, nome inventado e colorido, encaixes de gema. Só estes entram na Salvaging Table.
+
+Até a 0.4.0 o Tierify desenhava a dica por cima e escondia o Zenith, e aparecia `ZENITH_REMOVE_MARKER`.
+A correção tem duas partes [observed: antes e depois no jogo]:
+
+1. `tieredTooltip: false` em `config/tierify-client.json5` devolve os encaixes.
+2. `tools/tierify-nome.py` altera uma constante do jar, para o Tierify não renomear item do Zenith. A licença dele é MIT.
+
+Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
+
+## Medidas
+
+- 150 baús de `simple_dungeon`: 60 itens do Zenith, 13 raros [observed: servidor de teste, 0.4.0].
+- 40 blazes por bloco da farm: espinho de ferro 20 varas sem XP, espinho de diamante 19 varas com XP, diamante com Looting IV 94 varas com XP, placa de dano de jogador 16 varas com XP, placa de dano comum nada [observed].
+- 100 zumbis por bloco da farm: nenhuma gema do Zenith [observed].
+- Bumblezone, 0.4.1 contra 0.5.0: memória do cliente de 445 para 478 MB depois do GC, tempo de abertura parecido, 20 TPS explorando a dimensão com um jogador [observed]. Dos 83 MB do jar, 74 são música.
+- Nature's Compass, pior caso (bioma que não existe na dimensão): 24.532 amostras em cerca de 1 s, a 20 TPS [observed].
+- Teleporte por comando para 2000 blocos em área nunca gerada: o servidor trava uns 10 s, com ou sem Bumblezone [observed].
+- Linhas `POI data mismatch` no log aparecem ao gerar a Bumblezone, umas 20 por sessão de teste [observed]. Parecem inofensivas [inferred].
+- Chance de cada olho por baú, em 200 baús: deserto 6%, selva 48%, iglu 69%, posto de saqueadores 33%, tesouro enterrado 36%, mina 24%, mansão (biblioteca) 10%, fortaleza 27%, bastião 50%. Por mob, em 60 mortes: Wither 100%, guardião ancião 33%, evoker 5%, bruxa 10% (pupila), cavalo esqueleto 33% (alma) [observed].
+- Portal aberto no jogo em quadros comuns com 12 olhos: olho repetido e olho comum são recusados [observed].
+- FPS, 0.3.0 contra 0.6.0, mesmo mundo e mesmo ponto: floresta com lago 53 e 52, vila na neve 75 e 74, Nether 122 e 121. Bumblezone na 0.6.0: 62 [observed: cliente de teste desenhando pelo processador, 720p, distância 5]. O número no PC fraco será outro; o que vale é a diferença.
+- Memória do cliente na 0.6.0 depois do GC: 498 MB, medida depois de visitar 3 dimensões.
+- Create, 0.6.0 contra 0.7.0: floresta com média de 48 e 51 FPS sem ele, 52 e 50 com ele, ou seja, sem diferença. 288 engrenagens girando na tela: 71 FPS [observed: mesmo cliente de teste].
+- Create, memória do cliente depois do GC, no mesmo ponto: de 504 para 808 MB. O processo inteiro foi de 2,5 para 3,6 GB [observed].
+- Create, servidor: 20 TPS com 288 engrenagens, prensa e alternador, e 470 MB de memória depois do GC, com um jogador [observed].
+- Create com os outros mods: a prensa aceita latão do Tech Reborn e o Alternator carrega a célula do Powah [observed].
+- Minério de zinco do Create: 251 blocos em 4 chunks novos e nenhum em 4 chunks antigos [observed].
+
+## Em aberto
+
+- Trens, montagem grande do Create e reator do New Age não foram testados.
+
+- Não dá para pular segurando Ctrl no macOS. A causa é [unknown].
+- NetherPortalFix e Polymorph só foram testados até carregar e entrar no servidor.
+- Dois jogadores ao mesmo tempo, TPS com base grande e FPS no PC fraco não foram medidos.

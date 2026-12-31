@@ -1,0 +1,744 @@
+{
+  "techreborn.client.gui.GuiAESU": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiAlloyFurnace": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiAlloySmelter": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiAssemblingMachine": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiAutoCrafting": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiBatbox": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiBlastFurnace": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiBlockBreaker": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiBlockPlacer": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiCentrifuge": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiChargeBench": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiChemicalReactor": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiChunkLoader": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiCompressor": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiDieselGenerator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiDistillationTower": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiElectricFurnace": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiElevator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiExtractor": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiFishingStation": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiFluidReplicator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiFusionReactor": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiGasTurbine": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiGenerator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiGreenhouseController": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiGrinder": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiIDSU": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiImplosionCompressor": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiIndustrialElectrolyzer": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiIndustrialGrinder": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiIndustrialSawmill": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiIronFurnace": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiLESU": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiLaunchpad": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiMFE": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiMFSU": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiManual": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiMatterFabricator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiPlasmaGenerator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiPlayerDetector": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiPump": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiRecycler": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiRollingMachine": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiScrapboxinator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiSemifluidGenerator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiSolar": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiSolidCanningMachine": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiStorageUnit": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiTankUnit": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiThermalGenerator": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiVacuumFreezer": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.gui.GuiWireMill": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "techreborn.client.screen.DestructoPackScreenHandler": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  }
+}

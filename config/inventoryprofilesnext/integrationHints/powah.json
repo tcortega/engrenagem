@@ -1,0 +1,198 @@
+{
+  "owmii.powah.client.screen.container.CableScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.DischargerScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.EnderCellScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.EnergyCellScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.EnergyHopperScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.FurnatorScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.MagmatorScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.PlayerTransmitterScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.ReactorScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.SolarScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.client.screen.container.ThermoScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.lib.client.screen.container.AbstractContainerScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.lib.client.screen.container.AbstractEnergyScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "owmii.powah.lib.client.screen.container.AbstractTileScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  }
+}

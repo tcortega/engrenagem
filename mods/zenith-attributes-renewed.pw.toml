@@ -1,0 +1,13 @@
+name = "Zenith Attributes Renewed"
+filename = "zenith_attributes_renewed-1.1.0.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/Ewlys7Si/versions/92XAM1Fb/zenith_attributes_renewed-1.1.0.jar"
+hash-format = "sha512"
+hash = "28e986dd1dc5e26068469979ca8f34d78e4338587696f075a4bbe826fee45ce33bed468e211140887fe5ccd91d84927d3a9e98b5a39b879a98f9c3f1f0400b91"
+
+[update]
+[update.modrinth]
+mod-id = "Ewlys7Si"
+version = "92XAM1Fb"

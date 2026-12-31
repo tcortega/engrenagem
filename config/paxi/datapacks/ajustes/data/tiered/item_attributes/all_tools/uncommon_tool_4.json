@@ -1,0 +1,45 @@
+{
+  "id": "tiered:uncommon_tool_4",
+  "verifiers": [
+    {
+      "tag": "c:axes"
+    },
+    {
+      "tag": "c:pickaxes"
+    },
+    {
+      "tag": "c:shovels"
+    },
+    {
+      "tag": "c:hoes"
+    }
+  ],
+  "weight": 35,
+  "style": {
+    "color": "dark_green"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "name": "tiered:uncommon_tool_4",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.1
+      },
+      "optional_equipment_slots": [
+        "MAINHAND"
+      ]
+    },
+    {
+      "type": "generic.movement_speed",
+      "modifier": {
+        "name": "tiered:uncommon_tool_4",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.01
+      },
+      "optional_equipment_slots": [
+        "MAINHAND"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,13 @@
+name = "Spiky Spikes"
+filename = "SpikySpikes-v8.0.3-1.20.1-Fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/DUaLBLVL/versions/3NdmZxor/SpikySpikes-v8.0.3-1.20.1-Fabric.jar"
+hash-format = "sha512"
+hash = "1b806e3d2491afa84ef23958770f079d3cc5448ed42818e3076444fb70e5d8cdf1c395833604b712e19e6f1f08a63469d065bef9d5583f3ef21bcc0e66bc32d3"
+
+[update]
+[update.modrinth]
+mod-id = "DUaLBLVL"
+version = "3NdmZxor"

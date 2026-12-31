@@ -1,0 +1,8 @@
+name = "ftb-teams-fabric"
+filename = "ftb-teams-fabric-2001.3.2.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-teams-fabric/2001.3.2/ftb-teams-fabric-2001.3.2.jar"
+hash-format = "sha256"
+hash = "1d85a7b258997084c9831208310de34d2c3f95136d5414f70225456899c0913c"

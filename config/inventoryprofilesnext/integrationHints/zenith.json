@@ -1,0 +1,128 @@
+{
+  "dev.shadowsoffire.apotheosis.adventure.affix.augmenting.AugmentingScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.adventure.affix.reforging.ReforgingScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.adventure.affix.salvaging.SalvagingScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.adventure.client.AdventureContainerScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.adventure.socket.gem.cutting.GemCuttingScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.ench.library.EnchLibraryScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.ench.table.ApothEnchScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.ench.table.EnchantingInfoScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  },
+  "dev.shadowsoffire.apotheosis.village.fletching.FletchingScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  }
+}

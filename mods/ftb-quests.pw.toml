@@ -1,0 +1,8 @@
+name = "ftb-quests-fabric"
+filename = "ftb-quests-fabric-2001.4.18.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-quests-fabric/2001.4.18/ftb-quests-fabric-2001.4.18.jar"
+hash-format = "sha256"
+hash = "bb295d75fd5a287c44c8d020f481d9c20ec264adf549be0499215c20afcca0da"

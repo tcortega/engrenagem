@@ -1,0 +1,13 @@
+name = "Double Doors"
+filename = "doubledoors-1.20.1-7.7.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/JrvR9OHr/versions/cnyQiRfR/doubledoors-1.20.1-7.7.jar"
+hash-format = "sha512"
+hash = "43f022884ea71602b81ba93b27da4417a4d68e7ac8528c0e00c1d3329367482872292f5457c9d4a1cc216ace0e384b9c6306f58b8bf06f4b50eeaf2a4c865eb1"
+
+[update]
+[update.modrinth]
+mod-id = "JrvR9OHr"
+version = "cnyQiRfR"

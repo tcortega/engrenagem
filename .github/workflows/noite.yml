@@ -1,0 +1,78 @@
+name: servidor e jogadores
+# De madrugada: atualiza o servidor e, so se ele voltar bem, publica para os jogadores.
+# O horario do GitHub e aproximado. Para pressa: Actions > servidor e jogadores > Run workflow.
+on:
+  schedule:
+    - cron: "7 8 * * *" # 5h07 em Sao Paulo
+  workflow_dispatch:
+    inputs:
+      simular: { type: boolean, default: false, description: "so mostrar o que mudaria no servidor" }
+permissions:
+  contents: read
+concurrency:
+  group: noite
+jobs:
+  pendente:
+    # o horario automatico so vale com a variavel NOITE = ligada (Settings > Variables)
+    if: github.event_name != 'schedule' || vars.NOITE == 'ligada'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    outputs:
+      versao: ${{ steps.p.outputs.versao }}
+    steps:
+      - id: p
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          t=$(gh release list --json tagName,isPrerelease --jq '.[]|select(.isPrerelease).tagName' | sort -V | tail -1)
+          echo "versao=${t#v}" >> "$GITHUB_OUTPUT"
+          echo "pendente: ${t:-nenhuma}"
+  servidor:
+    needs: pendente
+    if: needs.pendente.outputs.versao != ''
+    runs-on: ubuntu-24.04
+    timeout-minutes: 170
+    outputs:
+      resultado: ${{ steps.deploy.outputs.resultado }}
+    env:
+      V: ${{ needs.pendente.outputs.versao }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: "refs/tags/v${{ needs.pendente.outputs.versao }}", persist-credentials: false }
+      - uses: ./.github/actions/montar
+      - name: Conferir que e igual ao que foi testado
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          gh release download "v$V" -p servidor.json -O "$RUNNER_TEMP/testado.json"
+          cmp "$RUNNER_TEMP/testado.json" dist/servidor.json
+      - id: deploy
+        name: Atualizar o servidor
+        env:
+          SIMULAR: ${{ inputs.simular }}
+          ESPERAR: ${{ github.event_name == 'schedule' && '60' || '0' }}
+          MAGNO_PAINEL: ${{ secrets.MAGNO_PAINEL }}
+          MAGNO_API_KEY: ${{ secrets.MAGNO_API_KEY }}
+          MAGNO_SERVIDOR: ${{ secrets.MAGNO_SERVIDOR }}
+          MAGNO_ENDERECO: ${{ secrets.MAGNO_ENDERECO }}
+        run: |
+          extra=()
+          if [ "$SIMULAR" = true ]; then extra=(--dry-run); fi
+          codigo=0
+          python3 -u tools/deploy-servidor.py atualizar "dist/engrenagem-server-$V.zip" "$V" --esperar "$ESPERAR" --saida "$GITHUB_OUTPUT" "${extra[@]}" || codigo=$?
+          if [ $codigo = 75 ]; then
+            echo "::notice::tinha gente jogando, a $V fica para a proxima madrugada"
+            exit 0
+          fi
+          exit $codigo
+  publicar:
+    needs: [pendente, servidor]
+    if: needs.servidor.outputs.resultado == 'atualizado' || needs.servidor.outputs.resultado == 'igual'
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publicar.yml
+    with: { versao: "${{ needs.pendente.outputs.versao }}" }

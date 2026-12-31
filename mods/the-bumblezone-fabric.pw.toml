@@ -1,0 +1,13 @@
+name = "The Bumblezone - Fabric"
+filename = "the_bumblezone-7.20.2+1.20.1-fabric.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/eA8SXqWL/versions/UarBIciL/the_bumblezone-7.20.2%2B1.20.1-fabric.jar"
+hash-format = "sha512"
+hash = "781b067803280f33bf0ad02712b6cb21a38d7b3b446f3f9c2a155bd38c38a5513eacc3d8feeccd374a540d7a1387a49f5265fb396b59e2e17d4222b313be2bdf"
+
+[update]
+[update.modrinth]
+mod-id = "eA8SXqWL"
+version = "UarBIciL"

@@ -1,0 +1,4 @@
+{
+  "criteria": { "entrou": { "trigger": "minecraft:tick" } },
+  "rewards": { "function": "ajustes:kit_inicial" }
+}

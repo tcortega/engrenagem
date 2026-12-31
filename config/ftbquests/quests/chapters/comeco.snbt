@@ -1,0 +1,199 @@
+{
+default_quest_shape: ""
+filename: "comeco"
+group: ""
+icon: "minecraft:chest"
+id: "3696EB065C01D5B6"
+order_index: 0
+quest_links: [ ]
+quests: [
+{
+id: "73541E0F0D98A754"
+title: "Bem-vindos!"
+x: 0.0d
+y: 0.0d
+description: ["Abra o inventário: a lista à direita é o EMI, com todas as receitas.", "R mostra como fazer um item, U mostra onde ele é usado.", "Cada aba deste livro é um assunto. Dá para seguir na ordem que quiser.", "J abre este livro."]
+tasks: [
+{ id: "5B26D464B08163BD", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "588D8C50916B120A", type: "item", item: "minecraft:bread", count: 8 }
+{ id: "1D2A0E7C2211C582", type: "item", item: "minecraft:torch", count: 16 }
+]
+}
+{
+id: "0067340443BA37F0"
+title: "Primeiro ferro"
+x: 2.0d
+y: 0.0d
+description: ["Quase tudo aqui começa com ferro e cobre. Guarde estanho e chumbo também."]
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "1C32F34E313B53C7", type: "item", item: "minecraft:iron_ingot", count: 16L }
+{ id: "4E2F57BDD8D9C555", type: "item", item: "minecraft:copper_ingot", count: 16L }
+]
+rewards: [
+{ id: "2DDFE52B60AC3187", type: "xp", xp: 50 }
+]
+}
+{
+id: "21F78F916974B4FA"
+title: "Mochila"
+x: 2.0d
+y: -2.0d
+description: ["A Standard Backpack abre com o botão direito. Vestida nas costas, abre com B.", "Ela aceita upgrades de tamanho, coleta automática, ímã e bancada."]
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "073C0225D9C3F047", type: "item", item: "travelersbackpack:standard" }
+]
+rewards: [
+{ id: "27AC637A80E01158", type: "item", item: "travelersbackpack:blank_upgrade", count: 2 }
+{ id: "673355CAE47CFF63", type: "xp", xp: 50 }
+]
+}
+{
+id: "1DA3EF8902A2C378"
+title: "Mochila maior"
+x: 4.0d
+y: -2.0d
+description: ["De 27 para 45 espaços, e o que está dentro fica.", "Na bancada de ferraria: couro, mochila e Iron Tier Upgrade, nessa ordem.", "Depois vêm ouro, diamante e netherite."]
+dependencies: ["21F78F916974B4FA", "0067340443BA37F0"]
+tasks: [
+{ id: "4F576DEE45BE2AD8", type: "item", item: "travelersbackpack:iron_tier_upgrade" }
+]
+rewards: [
+{ id: "35A5A91AC733DCBD", type: "xp", xp: 80 }
+]
+}
+{
+id: "7DC17D599D895878"
+title: "Ímã"
+x: 6.0d
+y: -2.0d
+description: ["Puxa os itens do chão para a mochila."]
+dependencies: ["1DA3EF8902A2C378"]
+tasks: [
+{ id: "24DA6287E09D3452", type: "item", item: "travelersbackpack:magnet_upgrade" }
+]
+rewards: [
+{ id: "66BDC736468D972D", type: "xp", xp: 80 }
+]
+}
+{
+id: "75294897CD7AC358"
+title: "Baú com upgrade"
+x: 4.0d
+y: 0.0d
+description: ["Faça o Blank Chest Upgrade e depois o de cobre.", "Agache e clique com o direito em um baú já colocado: ele cresce e mantém os itens.", "Baú duplo se separa: faça uma metade de cada vez."]
+dependencies: ["0067340443BA37F0"]
+tasks: [
+{ id: "65B2DC58021BA356", type: "item", item: "ironchests:copper_chest_upgrade" }
+]
+rewards: [
+{ id: "0056E0AB643A62E6", type: "item", item: "ironchests:blank_chest_upgrade", count: 2 }
+{ id: "21D2CC8761DCC451", type: "xp", xp: 50 }
+]
+}
+{
+id: "6D4B6923E5FEF6E6"
+title: "Baú de ferro"
+x: 6.0d
+y: 0.0d
+description: ["Os próximos níveis são ferro, ouro, diamante e obsidiana."]
+dependencies: ["75294897CD7AC358"]
+tasks: [
+{ id: "33BF8EA20E943856", type: "item", item: "ironchests:iron_chest_upgrade" }
+]
+rewards: [
+{ id: "2DA6D1597886B14F", type: "xp", xp: 80 }
+]
+}
+{
+id: "087864C9B6F5EE9B"
+title: "Gavetas"
+x: 4.0d
+y: 2.0d
+description: ["Uma gaveta guarda muito de um item só. É perfeita para cobblestone e minério.", "Clique com o botão direito para guardar e com o esquerdo para tirar."]
+dependencies: ["0067340443BA37F0"]
+tasks: [
+{ id: "2B92C1C37D1ABD39", type: "item", item: "storagedrawers:oak_full_drawers_1" }
+]
+rewards: [
+{ id: "626B8034CF7BC4C0", type: "xp", xp: 50 }
+]
+}
+{
+id: "3DF8A182D2E69299"
+title: "Gaveta turbinada"
+x: 6.0d
+y: 2.0d
+description: ["Os Storage Upgrades multiplicam a capacidade. O de cobre custa só 2 lingotes e um template."]
+dependencies: ["087864C9B6F5EE9B"]
+tasks: [
+{ id: "2F8FEFE02D3F2533", type: "item", item: "storagedrawers:copper_storage_upgrade" }
+]
+rewards: [
+{ id: "1A2381476F80E466", type: "item", item: "storagedrawers:upgrade_template", count: 2 }
+{ id: "68600C7C2FC98B85", type: "xp", xp: 50 }
+]
+}
+{
+id: "7020F32850E9353C"
+title: "Drawer Controller"
+x: 8.0d
+y: 2.0d
+description: ["Junta várias gavetas encostadas em um ponto só. Mais tarde, o AE2 consegue ler tudo por ele."]
+dependencies: ["3DF8A182D2E69299"]
+tasks: [
+{ id: "2FE7B8FCB4AFB2EA", type: "item", item: "storagedrawers:controller" }
+]
+rewards: [
+{ id: "53F106C7C392EA2C", type: "xp", xp: 120 }
+]
+}
+{
+id: "7D84F69B786DBBCF"
+title: "Waystone"
+x: 2.0d
+y: 2.0d
+description: ["Ative waystones pelo mundo e viaje entre elas pagando 1 nível.", "Vilas costumam ter uma. Dá para fazer a sua também."]
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "0314E432615177E0", type: "checkmark", title: "Ativei uma waystone" }
+]
+rewards: [
+{ id: "359B1ABE97F395DB", type: "item", item: "minecraft:ender_pearl", count: 2 }
+{ id: "260A857475981ACD", type: "xp", xp: 50 }
+]
+}
+{
+id: "25FC953FF434D183"
+title: "Vein Mining"
+x: 0.0d
+y: 2.0d
+description: ["O encantamento Vein Mining quebra o veio inteiro, ou a árvore inteira.", "Fique em pé: agachado, quebra um bloco só."]
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "07BD09073815BB7A", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "19F1B6434A160563", type: "xp", xp: 30 }
+]
+}
+{
+id: "75FCFB4A971059E0"
+title: "Morreu?"
+x: 0.0d
+y: -2.0d
+description: ["Seus itens ficam em um túmulo no lugar da morte. Volte lá e pegue de volta."]
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "37342A7849DA9C7B", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "16C0D0DEC0A5AA56", type: "item", item: "minecraft:cooked_beef", count: 8 }
+]
+}
+]
+title: "Começo e Armazenamento"
+}

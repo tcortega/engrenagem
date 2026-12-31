@@ -1,0 +1,13 @@
+name = "Carry On"
+filename = "carryon-fabric-1.20.1-2.1.6.jar"
+side = "both"
+
+[download]
+url = "https://cdn.modrinth.com/data/joEfVgkn/versions/MBaLSkec/carryon-fabric-1.20.1-2.1.6.jar"
+hash-format = "sha512"
+hash = "60f75549d9ec29b54dc4c760654f4735b6a858ae38d5ca9aac4da3451fcea1fba11ff9c734f0bc097501a02c342fc57fca68bbc5f2ee1c234cd99204567b41f5"
+
+[update]
+[update.modrinth]
+mod-id = "joEfVgkn"
+version = "MBaLSkec"

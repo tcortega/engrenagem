@@ -1,0 +1,98 @@
+name: versao nova
+# Sobe a versao em pack.toml e da push: aqui o pack e montado, testado e fica pendente ate a madrugada.
+# Nenhum jar, .mrpack ou zip de servidor vai para release ou artifact: ha mods que nao podem ser redistribuidos.
+on:
+  push:
+    branches: [main]
+    paths: [pack.toml, index.toml, "mods/**", "config/**", "server/**", "tools/**", ".github/**"]
+  workflow_dispatch:
+permissions:
+  contents: read
+concurrency:
+  group: release
+jobs:
+  testar:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 30
+    permissions:
+      contents: read
+    outputs:
+      versao: ${{ steps.v.outputs.versao }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { persist-credentials: false }
+      - uses: ./.github/actions/montar
+      - id: v
+        run: |
+          v=$(python3 -c 'import tomllib;print(tomllib.load(open("pack.toml","rb"))["version"])')
+          echo "versao=$v" >> "$GITHUB_OUTPUT"
+      - name: Conferir que so sai o que e do pack
+        env:
+          PROIBIR: MAGNO_ENDERECO,MAGNO_API_KEY
+          MAGNO_ENDERECO: ${{ secrets.MAGNO_ENDERECO }}
+          MAGNO_API_KEY: ${{ secrets.MAGNO_API_KEY }}
+          V: ${{ steps.v.outputs.versao }}
+        run: |
+          python3 tools/instancia-prism.py
+          python3 tools/site.py dist/site
+          python3 tools/so-o-pack.py dist/site "dist/engrenagem-$V.mrpack" "dist/engrenagem-server-$V.zip"
+      - name: Testar o deploy contra um painel de mentira
+        run: python3 tools/teste/deploy.py
+      - name: Testar o atualizador dos jogadores
+        run: python3 tools/teste/atualizador.py "$RUNNER_TEMP/atualizador"
+      - name: Ligar um servidor de verdade
+        env: { V: "${{ steps.v.outputs.versao }}" }
+        run: |
+          JAVA=java tools/teste/servidor.sh "dist/engrenagem-server-$V.zip" "$RUNNER_TEMP/servidor" > "$RUNNER_TEMP/servidor.log" 2>&1 &
+          for _ in $(seq 1 300); do
+            grep -q 'Done (' "$RUNNER_TEMP/servidor.log" && break
+            kill -0 $! 2> /dev/null || break
+            sleep 1
+          done
+          grep 'Done (' "$RUNNER_TEMP/servidor.log" || { tail -60 "$RUNNER_TEMP/servidor.log"; exit 1; }
+          python3 tools/teste/rcon.py list stop
+          wait
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        with: { name: servidor, path: dist/servidor.json, retention-days: 7 }
+  guardar:
+    needs: testar
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: write
+      actions: write
+    outputs:
+      publicar: ${{ steps.criar.outputs.publicar }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      V: ${{ needs.testar.outputs.versao }}
+    steps:
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with: { name: servidor }
+      - id: criar
+        name: Guardar a versao como pendente
+        run: |
+          if gh release view "v$V" > /dev/null 2>&1; then
+            echo "a $V ja existe, so testei"
+            exit 0
+          fi
+          # se o servidor nao muda em relacao ao que esta no ar, nao precisa esperar a madrugada
+          no_ar=$(gh release list --json tagName,isLatest --jq '.[]|select(.isLatest).tagName')
+          if [ -n "$no_ar" ] && gh release download "$no_ar" -p servidor.json -O no-ar.json && cmp -s no-ar.json servidor.json; then
+            echo "publicar=sim" >> "$GITHUB_OUTPUT"
+          fi
+          gh release create "v$V" --target "$GITHUB_SHA" --prerelease --title "$V" \
+            --notes "Pendente: vai para o servidor e os jogadores na proxima madrugada." servidor.json
+          # o GitHub desliga o horario de repo publico parado ha 60 dias
+          gh workflow enable noite.yml
+  publicar:
+    needs: [testar, guardar]
+    if: needs.guardar.outputs.publicar == 'sim'
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    uses: ./.github/workflows/publicar.yml
+    with: { versao: "${{ needs.testar.outputs.versao }}" }

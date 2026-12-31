@@ -1,0 +1,13 @@
+name = "Engrenagem"
+author = "Antonio"
+version = "0.7.0"
+pack-format = "packwiz:1.1.0"
+
+[index]
+file = "index.toml"
+hash-format = "sha256"
+hash = "7e58895c5550ff1bcb94ee5ac989585bfabfa2b9fe5ee8eb887d459761e29fca"
+
+[versions]
+fabric = "0.19.5"
+minecraft = "1.20.1"

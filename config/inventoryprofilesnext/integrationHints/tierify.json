@@ -1,0 +1,16 @@
+{
+  "elocindev.tierify.screen.client.ReforgeScreen": {
+    "playerSideOnly": true,
+    "buttonHints": {
+      "CONTINUOUS_CRAFTING": {
+        "hide": true
+      },
+      "MOVE_TO_CONTAINER": {
+        "hide": true
+      },
+      "MOVE_TO_PLAYER": {
+        "hide": true
+      }
+    }
+  }
+}

@@ -1,0 +1,8 @@
+name = "ftb-xmod-compat-fabric"
+filename = "ftb-xmod-compat-fabric-2.1.3.jar"
+side = "both"
+
+[download]
+url = "https://maven.ftb.dev/releases/dev/ftb/mods/ftb-xmod-compat-fabric/2.1.3/ftb-xmod-compat-fabric-2.1.3.jar"
+hash-format = "sha256"
+hash = "73c7ffc6ffd38da1e62cf15015ead6cc50900daf6d5a61d84aacf3c670ddc9ee"

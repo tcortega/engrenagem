@@ -1,0 +1,41 @@
+{
+  "id": "tiered:legendary_ranged_4",
+  "verifiers": [
+    {
+      "tag": "c:bows"
+    },
+    {
+      "tag": "c:crossbows"
+    }
+  ],
+  "weight": 3,
+  "style": {
+    "color": "gold"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "name": "tiered:legendary_ranged_4",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.3
+      },
+      "optional_equipment_slots": [
+        "MAINHAND",
+        "OFFHAND"
+      ]
+    },
+    {
+      "type": "generic.movement_speed",
+      "modifier": {
+        "name": "tiered:legendary_ranged_4",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.03
+      },
+      "optional_equipment_slots": [
+        "MAINHAND",
+        "OFFHAND"
+      ]
+    }
+  ]
+}

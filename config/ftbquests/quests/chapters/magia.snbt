@@ -1,0 +1,109 @@
+{
+default_quest_shape: ""
+filename: "magia"
+group: ""
+icon: "minecraft:enchanting_table"
+id: "5C387C74F2D07505"
+order_index: 5
+quest_links: [ ]
+quests: [
+{
+id: "158214E97A4C6785"
+title: "Mesa nova"
+x: 0.0d
+y: 0.0d
+description: ["A mesa usa três números: Eterna é o nível, Quanta é a variação e Arcana é a raridade.", "Cada estante muda um deles. Passe o mouse na estante para ver."]
+tasks: [
+{ id: "2FA64B41F2E41027", type: "item", item: "minecraft:enchanting_table" }
+]
+rewards: [
+{ id: "5606F2BAA6243729", type: "item", item: "minecraft:lapis_lazuli", count: 16 }
+{ id: "6604D8FDCBEDE27A", type: "xp", xp: 80 }
+]
+}
+{
+id: "414C4F314F512ABB"
+title: "Hellshelf"
+x: 2.0d
+y: -1.0d
+description: ["Estante do Nether."]
+dependencies: ["158214E97A4C6785"]
+tasks: [
+{ id: "1CB3D413FE5A1209", type: "item", item: "zenith:hellshelf", count: 4L }
+]
+rewards: [
+{ id: "7B9ADDDBCE18F8BD", type: "xp", xp: 150 }
+]
+}
+{
+id: "71F79D2DAC49CD1E"
+title: "Seashelf"
+x: 2.0d
+y: 1.0d
+description: ["Estante do oceano."]
+dependencies: ["158214E97A4C6785"]
+tasks: [
+{ id: "063092070219046B", type: "item", item: "zenith:seashelf", count: 4L }
+]
+rewards: [
+{ id: "16C53DEA73C132BB", type: "xp", xp: 150 }
+]
+}
+{
+id: "2714A86A4E9520D2"
+title: "Infusão"
+x: 4.0d
+y: 0.0d
+description: ["Alguns itens são feitos na própria mesa, com os números certos.", "O EMI mostra quais números cada receita pede."]
+dependencies: ["414C4F314F512ABB", "71F79D2DAC49CD1E"]
+tasks: [
+{ id: "6EE857F9B013280C", type: "item", item: "zenith:infused_hellshelf" }
+]
+rewards: [
+{ id: "257141BEA770AE18", type: "xp", xp: 250 }
+]
+}
+{
+id: "532985D66FCA925A"
+title: "Biblioteca"
+x: 6.0d
+y: 0.0d
+description: ["Guarda livros encantados e devolve no nível que você quiser."]
+dependencies: ["2714A86A4E9520D2"]
+tasks: [
+{ id: "05A4631F9EA819B7", type: "item", item: "zenith:library" }
+]
+rewards: [
+{ id: "70C94F80C25621CA", type: "xp", xp: 300 }
+]
+}
+{
+id: "27EF4E8EFA3DAF89"
+title: "Armor trim com efeito"
+x: 0.0d
+y: 3.0d
+description: ["Aqui o material do trim dá bônus. Ferro acelera a mineração, redstone a corrida e ouro acalma piglins.", "Passe o mouse na armadura para ver o efeito."]
+tasks: [
+{ id: "19C4A8E930D1CC79", type: "advancement", advancement: "minecraft:adventure/trim_with_any_armor_pattern", criterion: "" }
+]
+rewards: [
+{ id: "5C2003B3E4E2B1FA", type: "xp", xp: 150 }
+]
+}
+{
+id: "3F54BD662B433CC6"
+title: "Coleção de trims"
+x: 2.0d
+y: 3.0d
+description: ["Junte moldes de estruturas diferentes. O More Armor Trims adiciona vários."]
+dependencies: ["27EF4E8EFA3DAF89"]
+tasks: [
+{ id: "0AD998B0036DDD4B", type: "advancement", advancement: "minecraft:adventure/trim_with_all_exclusive_armor_patterns", criterion: "" }
+]
+rewards: [
+{ id: "44401D33B96AAF18", type: "xp", xp: 1000 }
+]
+}
+]
+title: "Encantamentos e Trims"
+}

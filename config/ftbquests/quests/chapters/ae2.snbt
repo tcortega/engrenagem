@@ -1,0 +1,209 @@
+{
+default_quest_shape: ""
+filename: "ae2"
+group: ""
+icon: "ae2:controller"
+id: "1081222EC66CD764"
+order_index: 4
+quest_links: [ ]
+quests: [
+{
+id: "4C7E9D46144540D0"
+title: "Certus Quartz"
+x: 0.0d
+y: 0.0d
+description: ["Meteoritos têm certus e as prensas do Inscriber.", "Carregue uma bússola no Charger para achar o mais próximo."]
+tasks: [
+{ id: "6B6111B260DBD3ED", type: "item", item: "ae2:charger" }
+{ id: "11D5736ABFDAC044", type: "item", item: "ae2:meteorite_compass" }
+]
+rewards: [
+{ id: "5EA3175E051FFD56", type: "xp", xp: 80 }
+]
+}
+{
+id: "13970853F99ECEB9"
+title: "Certus carregado"
+x: 2.0d
+y: 0.0d
+description: ["Coloque certus no Charger com energia."]
+dependencies: ["4C7E9D46144540D0"]
+tasks: [
+{ id: "76BCA0F1ED66532E", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 4L }
+]
+rewards: [
+{ id: "1D0D21B5086C329A", type: "xp", xp: 50 }
+]
+}
+{
+id: "36300584FEA64A4A"
+title: "Fluix"
+x: 4.0d
+y: 0.0d
+description: ["Jogue na água, juntos: certus carregado, redstone e quartzo do Nether."]
+dependencies: ["13970853F99ECEB9"]
+tasks: [
+{ id: "24088110150C7DA7", type: "item", item: "ae2:fluix_crystal", count: 8L }
+]
+rewards: [
+{ id: "04808ECE2A49FC15", type: "item", item: "minecraft:quartz", count: 8 }
+{ id: "7F728CE3E7211465", type: "xp", xp: 80 }
+]
+}
+{
+id: "666CCD4B4A91D9E5"
+title: "As quatro prensas"
+x: 2.0d
+y: 2.0d
+description: ["Ficam no centro dos meteoritos."]
+dependencies: ["4C7E9D46144540D0"]
+tasks: [
+{ id: "0AF5D8BA959F04A4", type: "item", item: "ae2:logic_processor_press" }
+{ id: "37A60DBDAB085D14", type: "item", item: "ae2:calculation_processor_press" }
+{ id: "5DA67EDCBBF29F09", type: "item", item: "ae2:engineering_processor_press" }
+{ id: "114727CF1C5DEB00", type: "item", item: "ae2:silicon_press" }
+]
+rewards: [
+{ id: "40AF78A8FD59C2C3", type: "xp", xp: 200 }
+]
+}
+{
+id: "526AC12731077DA0"
+title: "Inscriber"
+x: 4.0d
+y: 2.0d
+description: ["Faz os processadores. Quatro em linha já dão conta do começo."]
+dependencies: ["666CCD4B4A91D9E5"]
+tasks: [
+{ id: "396571A5C6AD3D24", type: "item", item: "ae2:inscriber" }
+{ id: "14CDB5F088381F13", type: "item", item: "ae2:logic_processor", count: 4L }
+]
+rewards: [
+{ id: "225E6E88BB78326D", type: "item", item: "ae2:silicon", count: 8 }
+{ id: "56D69EFA79B335DF", type: "xp", xp: 100 }
+]
+}
+{
+id: "43FBB4D1A47ECA6B"
+title: "Sua primeira rede"
+x: 6.0d
+y: 1.0d
+description: ["Energy Acceptor recebe a energia, Drive segura as células e o terminal mostra tudo.", "Sem controller, a rede funciona com até 8 canais."]
+dependencies: ["36300584FEA64A4A", "526AC12731077DA0"]
+tasks: [
+{ id: "210A474FDA2FB033", type: "item", item: "ae2:energy_acceptor" }
+{ id: "68AC020A8F12B743", type: "item", item: "ae2:drive" }
+{ id: "449D7AB9E1F8BBBB", type: "item", item: "ae2:item_storage_cell_1k" }
+{ id: "07125120F43D6AEA", type: "item", item: "ae2:crafting_terminal" }
+]
+rewards: [
+{ id: "67E7C22ECDB0F2A7", type: "item", item: "ae2:fluix_glass_cable", count: 8 }
+{ id: "2F8AEA881AD75E82", type: "xp", xp: 250 }
+]
+}
+{
+id: "504FF110FF504B0C"
+title: "Baús na rede"
+x: 8.0d
+y: -1.0d
+description: ["Encoste um Storage Bus no Drawer Controller ou em um baú.", "Tudo o que está lá aparece no terminal."]
+dependencies: ["43FBB4D1A47ECA6B"]
+tasks: [
+{ id: "7CCEBC6D5859355E", type: "item", item: "ae2:storage_bus" }
+]
+rewards: [
+{ id: "24F666A19F6A5967", type: "xp", xp: 100 }
+]
+}
+{
+id: "409F56B2FCF0D084"
+title: "ME Controller"
+x: 8.0d
+y: 1.0d
+description: ["Cada face do controller dá 32 canais em cabo denso."]
+dependencies: ["43FBB4D1A47ECA6B"]
+tasks: [
+{ id: "6E11A1F1CD0F4A79", type: "item", item: "ae2:controller" }
+]
+rewards: [
+{ id: "16BEA32B62A65CBE", type: "xp", xp: 200 }
+]
+}
+{
+id: "4235C7D47415E7FD"
+title: "Autocraft"
+x: 10.0d
+y: 1.0d
+description: ["Grave a receita em um Blank Pattern, coloque no Pattern Provider e encoste um Molecular Assembler.", "O Crafting Storage faz o papel de processador da rede."]
+dependencies: ["409F56B2FCF0D084"]
+tasks: [
+{ id: "731D4ADEF73877B2", type: "item", item: "ae2:pattern_provider" }
+{ id: "08736B0DE1F5B921", type: "item", item: "ae2:molecular_assembler" }
+{ id: "511184A800791457", type: "item", item: "ae2:1k_crafting_storage" }
+{ id: "411CEE616BD68C7E", type: "item", item: "ae2:pattern_encoding_terminal" }
+]
+rewards: [
+{ id: "1BE1D159D41FB8B0", type: "item", item: "ae2:blank_pattern", count: 8 }
+{ id: "35DE0BD92A75A279", type: "xp", xp: 300 }
+]
+}
+{
+id: "4B1474915BB20754"
+title: "Autocraft com máquinas"
+x: 12.0d
+y: 0.0d
+description: ["Encoste o Pattern Provider em uma máquina do Tech Reborn e use um processing pattern.", "O resultado precisa voltar para a rede. Um Import Bus resolve."]
+dependencies: ["4235C7D47415E7FD"]
+tasks: [
+{ id: "04D6C780F9635E2C", type: "checkmark", title: "Automatizei uma máquina" }
+]
+rewards: [
+{ id: "049F4BB27B020497", type: "xp", xp: 300 }
+]
+}
+{
+id: "5545F57F2606828C"
+title: "ME Requester"
+x: 12.0d
+y: 2.0d
+description: ["Mantém um estoque mínimo e manda fabricar sozinho quando falta."]
+dependencies: ["4235C7D47415E7FD"]
+tasks: [
+{ id: "09C10ED6C58FE6F1", type: "item", item: "merequester:requester" }
+]
+rewards: [
+{ id: "7D6C18CAA288D9C6", type: "xp", xp: 250 }
+]
+}
+{
+id: "678C156FEF6E7D08"
+title: "Terminal sem fio"
+x: 10.0d
+y: -1.0d
+description: ["Acesse a rede de qualquer lugar perto de um Wireless Access Point."]
+dependencies: ["409F56B2FCF0D084"]
+tasks: [
+{ id: "268D0C79EE72B2A9", type: "item", item: "ae2:wireless_crafting_terminal" }
+{ id: "2608070B3680CE6B", type: "item", item: "ae2:wireless_access_point" }
+]
+rewards: [
+{ id: "514C3F1769BA4F19", type: "xp", xp: 250 }
+]
+}
+{
+id: "71CEF4C3C84E1F3E"
+title: "Célula de 64k"
+x: 10.0d
+y: 3.0d
+description: ["Espaço não é mais problema."]
+dependencies: ["409F56B2FCF0D084"]
+tasks: [
+{ id: "67ECE5122244A6FD", type: "item", item: "ae2:item_storage_cell_64k" }
+]
+rewards: [
+{ id: "34ABB65A8C0D3355", type: "xp", xp: 400 }
+]
+}
+]
+title: "Applied Energistics 2"
+}

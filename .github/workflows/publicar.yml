@@ -1,0 +1,47 @@
+name: publicar para os jogadores
+# So e chamado pelos outros dois, depois que o servidor ja esta na mesma versao.
+on:
+  workflow_call:
+    inputs:
+      versao: { required: true, type: string }
+permissions:
+  contents: read
+jobs:
+  site:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 15
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+      url: ${{ steps.pages.outputs.page_url }}
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+      V: ${{ inputs.versao }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with: { ref: "refs/tags/v${{ inputs.versao }}", persist-credentials: false }
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with: { python-version: "3.13" }
+      - run: |
+          python3 tools/instancia-prism.py
+          python3 tools/site.py dist/site
+          python3 tools/so-o-pack.py dist/site
+      - uses: actions/upload-pages-artifact@184611a949513b20f61dfa428290541c8711cfdf # v5.0.1
+        with: { path: dist/site, retention-days: 1 }
+      - id: pages
+        uses: actions/deploy-pages@368f82528645a54fb793d4d04e342629a3f51346 # v5.0.1
+      - name: Baixar tudo do site e comparar
+        run: python3 tools/conferir-site.py "$(python3 -c 'import sys; sys.path.insert(0, "tools"); import atualizador; print(atualizador.LINK)')"
+      - name: Marcar como no ar
+        run: |
+          gh release edit "v$V" --prerelease=false --latest --notes "No ar."
+          # pendente mais antiga que esta nao vai mais sair sozinha
+          gh release list --json tagName,isPrerelease --jq '.[]|select(.isPrerelease).tagName' | while read -r t; do
+            if [ "$(printf '%s\n' "$t" "v$V" | sort -V | head -1)" = "$t" ]; then
+              gh release edit "$t" --prerelease=false --latest=false --notes "Substituida pela $V."
+            fi
+          done

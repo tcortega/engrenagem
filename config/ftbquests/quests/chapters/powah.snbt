@@ -1,0 +1,185 @@
+{
+default_quest_shape: ""
+filename: "powah"
+group: ""
+icon: "powah:reactor_starter"
+id: "03B497E396AE1C6D"
+order_index: 2
+quest_links: [ ]
+quests: [
+{
+id: "289E1B6C9BB675F1"
+title: "Dielectric Paste"
+x: 0.0d
+y: 0.0d
+description: ["Carvão, argila e lava. É a cola de tudo no Powah."]
+tasks: [
+{ id: "6BF991C9C764DE22", type: "item", item: "powah:dielectric_paste", count: 8L }
+]
+rewards: [
+{ id: "007873ABC6CC2902", type: "item", item: "minecraft:clay_ball", count: 8 }
+{ id: "25FC251BD3752CA8", type: "xp", xp: 30 }
+]
+}
+{
+id: "27AB2D80CB7342A9"
+title: "Dielectric Casing"
+x: 2.0d
+y: 0.0d
+description: ["O corpo das máquinas."]
+dependencies: ["289E1B6C9BB675F1"]
+tasks: [
+{ id: "7F0A28133F632FBA", type: "item", item: "powah:dielectric_casing" }
+]
+rewards: [
+{ id: "5CF589200B31EAF4", type: "xp", xp: 50 }
+]
+}
+{
+id: "35AD0BD3EF171EFD"
+title: "Furnator"
+x: 4.0d
+y: -1.0d
+description: ["Gera energia com carvão.", "A energia do Powah também alimenta o Tech Reborn e o AE2."]
+dependencies: ["27AB2D80CB7342A9"]
+tasks: [
+{ id: "13EF01875C68C382", type: "item", item: "powah:furnator_starter" }
+]
+rewards: [
+{ id: "013C3BB5F2F707D4", type: "item", item: "minecraft:coal", count: 16 }
+{ id: "34023DE7D9B90FBD", type: "xp", xp: 80 }
+]
+}
+{
+id: "563ACBDBD8C1A089"
+title: "Magmator"
+x: 4.0d
+y: 1.0d
+description: ["Gera energia com lava."]
+dependencies: ["27AB2D80CB7342A9"]
+tasks: [
+{ id: "32E583F9D8F38F4C", type: "item", item: "powah:magmator_starter" }
+]
+rewards: [
+{ id: "33EE29D323525756", type: "xp", xp: 80 }
+]
+}
+{
+id: "2A1AE05CD2D70CCB"
+title: "Painel solar"
+x: 4.0d
+y: 3.0d
+description: ["Pouca energia, mas de graça. Precisa ver o céu."]
+dependencies: ["27AB2D80CB7342A9"]
+tasks: [
+{ id: "21E98C05244E5D92", type: "item", item: "powah:solar_panel_starter" }
+]
+rewards: [
+{ id: "4ACA00E5F1E5E7EC", type: "xp", xp: 80 }
+]
+}
+{
+id: "7CCEFAAE4802A8E4"
+title: "Cabos e célula"
+x: 6.0d
+y: 0.0d
+description: ["O cabo leva a energia e a Energy Cell guarda."]
+dependencies: ["35AD0BD3EF171EFD"]
+tasks: [
+{ id: "2A0F586288F7D380", type: "item", item: "powah:energy_cable_starter", count: 4L }
+{ id: "4AE69A7A853BD8B0", type: "item", item: "powah:energy_cell_starter" }
+]
+rewards: [
+{ id: "30D96B431F61CDD0", type: "xp", xp: 80 }
+]
+}
+{
+id: "5AC53F3F56C8C03D"
+title: "Energizing Orb"
+x: 8.0d
+y: 0.0d
+description: ["Ligue o Energizing Rod no orb com a wrench do Powah e dê energia para o rod.", "Coloque ferro e ouro no orb para fazer Energized Steel."]
+dependencies: ["7CCEFAAE4802A8E4"]
+tasks: [
+{ id: "41FBEA611F83A14C", type: "item", item: "powah:energizing_orb" }
+{ id: "1A456158DE3F5470", type: "item", item: "powah:energizing_rod_starter" }
+{ id: "5C952A7C66E7130A", type: "item", item: "powah:steel_energized" }
+]
+rewards: [
+{ id: "0F663647A3058315", type: "xp", xp: 150 }
+]
+}
+{
+id: "5D402FEF1F660F25"
+title: "Cristal Blazing"
+x: 10.0d
+y: -1.0d
+description: ["Blaze powder energizado."]
+dependencies: ["5AC53F3F56C8C03D"]
+tasks: [
+{ id: "1E01619078325236", type: "item", item: "powah:crystal_blazing" }
+]
+rewards: [
+{ id: "36E633431F256B0D", type: "xp", xp: 150 }
+]
+}
+{
+id: "2CF0ED51B84842E0"
+title: "Cristal Niotic"
+x: 12.0d
+y: -1.0d
+description: ["Diamante energizado."]
+dependencies: ["5D402FEF1F660F25"]
+tasks: [
+{ id: "328A15C72D5FCB01", type: "item", item: "powah:crystal_niotic" }
+]
+rewards: [
+{ id: "4A36B20947690730", type: "xp", xp: 200 }
+]
+}
+{
+id: "3A2C5D9F0FC2A36C"
+title: "Reator"
+x: 10.0d
+y: 1.0d
+description: ["Com 36 blocos de reator na mão, coloque um em uma área livre de 3x3 com 4 de altura. Ele se monta sozinho.", "Ele usa uraninite. Controle a temperatura com água."]
+dependencies: ["5AC53F3F56C8C03D"]
+tasks: [
+{ id: "71A5B1566E632545", type: "item", item: "powah:uraninite", count: 8L }
+{ id: "445886F8B257BDD8", type: "item", item: "powah:reactor_starter", count: 36L }
+]
+rewards: [
+{ id: "0B2BFE449709593F", type: "xp", xp: 400 }
+]
+}
+{
+id: "72FEA1D12DB3D6F7"
+title: "Energia sem fio"
+x: 12.0d
+y: 1.0d
+description: ["O Player Transmitter carrega o que está no seu inventário, de longe."]
+dependencies: ["3A2C5D9F0FC2A36C"]
+tasks: [
+{ id: "0525AE1F69B99B57", type: "item", item: "powah:player_transmitter_starter" }
+]
+rewards: [
+{ id: "4754E7DF99149C31", type: "xp", xp: 250 }
+]
+}
+{
+id: "4E5168786925FECF"
+title: "Ender Gate"
+x: 10.0d
+y: 3.0d
+description: ["Manda energia para outro lugar sem cabo."]
+dependencies: ["5AC53F3F56C8C03D"]
+tasks: [
+{ id: "50F18B2C0A6C48E6", type: "item", item: "powah:ender_gate_starter" }
+]
+rewards: [
+{ id: "0508FC5697369AD2", type: "xp", xp: 200 }
+]
+}
+]
+title: "Powah"
+}

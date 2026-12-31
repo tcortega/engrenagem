@@ -1,0 +1,25 @@
+{
+  "id": "tiered:common_elytra_2",
+  "verifiers": [
+    {
+      "id": "minecraft:elytra"
+    }
+  ],
+  "weight": 50,
+  "style": {
+    "color": "gray"
+  },
+  "attributes": [
+    {
+      "type": "tiered:generic.durable",
+      "modifier": {
+        "name": "tiered:common_elytra_2",
+        "operation": "MULTIPLY_BASE",
+        "amount": 0.05
+      },
+      "optional_equipment_slots": [
+        "CHEST"
+      ]
+    }
+  ]
+}
