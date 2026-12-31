@@ -1,4 +1,4 @@
-# quests ja lancadas (0.8.0): o progresso dos jogadores usa o ID delas. A cada versao, junte as novas.
+# quests ja lancadas (0.9.0): o progresso dos jogadores usa o ID delas. A cada versao, junte as novas.
 ae2/64k
 ae2/autocraft
 ae2/bus
@@ -297,14 +297,21 @@ magia/mesa
 magia/sea
 magia/trim
 magia/trim2
+nether_end/arena
 nether_end/bafo
 nether_end/bastiao
+nether_end/biomas
 nether_end/caveiras
 nether_end/chegada
 nether_end/cidade
+nether_end/cidade_velha
+nether_end/cincinnasita
 nether_end/fortaleza
+nether_end/mega
+nether_end/naga
 nether_end/netherite
 nether_end/portal
+nether_end/rubi
 nether_end/shulker
 powah/blazing
 powah/cabo

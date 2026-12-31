@@ -74,13 +74,15 @@ if parte == "corpo":
 
 if parte == "mundo":
     prontas = livro.tomllib.loads((livro.FONTE / "conquistas.toml").read_text())
-    lugares, dims = [], []
+    lugares, dims, biomas = [], [], []
     for chave, tipo, resto, tid in tarefas:
         if tipo == "struct" or tipo == "feito" and resto in FEITO:
             alvo = resto if tipo == "struct" else re.search(r'"structure": "([^"]+)"', str(prontas[resto]))[1]
             lugares.append((chave, alvo, tid))
         elif tipo == "dim":
             dims.append((chave, resto, tid))
+        elif tipo == "bioma":
+            biomas.append((chave, resto, tid))
     # uma funcao por estrutura, so no mundo de teste, varre a area e poe o jogador em um ponto de dentro dela
     pasta = SERVIDOR / "world/datapacks/gatilhos"
     for s in ("predicates", "functions"):
@@ -129,7 +131,22 @@ if parte == "mundo":
         r(f"execute as {J} at {J} run tp @s ~ ~ ~")
         time.sleep(1.6)
         r(f"gamemode spectator {J}")
-    confere([(c, a, t) for _, c, a, t, *_ in achados] + dims)
+    # a dimensao so conta na hora de entrar, e nao em modo espectador
+    r(f"gamemode creative {J}")
+    for _, alvo, _ in dims:
+        for d in ("minecraft:overworld", alvo):
+            r(f"execute in {d} run tp {J} 0 200 0")
+            time.sleep(2)
+    r(f"gamemode spectator {J}")
+    for chave, alvo, tid in biomas:
+        for dim in ("the_nether", "overworld", "the_end"):
+            m = re.search(r"at \[(-?\d+), (-?\d+), (-?\d+)\]", r(f"execute in minecraft:{dim} positioned 1200 60 1200 run locate biome {alvo}"))
+            if m:
+                r(f"execute in minecraft:{dim} run tp {J} {m[1]} {m[2]} {m[3]}"), r(f"gamemode creative {J}")
+                time.sleep(4)
+                r(f"gamemode spectator {J}")
+                break
+    confere([(c, a, t) for _, c, a, t, *_ in achados] + dims + biomas)
     r(f"tag {J} remove dentro"), r('datapack disable "file/gatilhos"'), r(f"execute in minecraft:overworld run tp {J} 0 200 0")
 
 if ruins:

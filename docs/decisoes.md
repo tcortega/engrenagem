@@ -3,7 +3,7 @@
 ## Base
 
 - **1.20.1 Fabric**, mesmo existindo versão mais nova: é onde Tech Reborn, Powah, AE2, Zenith e Better Trims têm versão estável juntos [observed: API do Modrinth, 30/12/2026]. O custo é ficar sem o conteúdo da 1.21 em diante.
-- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 102 mods no jogo em vez de 460.
+- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 107 mods no jogo em vez de 460.
 - O mundo fica preso na 1.20.1.
 
 ## Ficaram de fora
@@ -27,6 +27,11 @@
 - **Mapas de tesouro**: busca limitada, porque a original pode travar o servidor. Está em `tools/maps.py`.
 - **`max-tick-time` de 300000**: procurar estrutura rara passa do limite padrão de 60 s.
 - **Bumblezone**: baús com raridade do Zenith de uncommon a epic, como no Nether. Sem isso saía mythic, e a dimensão é fácil de entrar cedo.
+- **Nether novo**: BetterNether, Moog's Nether Structures e YUNG's Better Nether Fortresses, na 0.9.0. O Prominence usa os dois primeiros e o Moog's Fortress Reimagined, que não está no Modrinth para 1.20.1 [observed: API, 31/12/2026]. Só aparece em área nova.
+- **BetterNether, cipós**: o cipó pendurado derruba o FPS pela metade. Os dois biomas de cabeça para baixo estão desligados em `config/bclib/biomes.json`, e `tools/nether.py` raleia os cipós dos outros.
+- **BCLib**: a sincronização de mods e configs dele fica desligada nos dois lados, porque quem atualiza os jogadores é o packwiz. A tela de boas-vindas e o aviso de versão também.
+- **Loot do Nether**: `tools/nether.py` troca lingote de netherite por fragmento e tira a maçã dourada encantada das estruturas do Moog's, menos da arena do dragão.
+- **Olho do Nether**: a fortaleza do YUNG's quase não usa o baú `nether_bridge`, o único com esse olho. `tools/nether.py` põe ele nos baús dela e no tesouro da megafortaleza.
 - **Barra de vida**: config do Prominence, só aparece no mob que está na mira ou atacando. A tecla H dela fica desligada, porque é a de marcar ponto no mapa. Quem já tinha o pack precisa desligar à mão.
 - **End Remastered**: o portal pede 12 olhos diferentes entre 16, e o olho de ender comum não serve. A mansão do Dungeons and Taverns usa baús próprios, então o Magical Eye foi apontado para `illager_mansion/library_chest`. `CAN_REMOVE_EYE` fica ligado porque um portal já gerado pode ter um olho comum preso no quadro, e sem tirar ele o portal não abre.
 - **YUNG's Better End Island**: o dragão só nasce quando alguém chega perto da torre. Se alguém já visitou o End antes da 0.6.0, os pilares antigos ficam junto dos novos e são 20 cristais em vez de 10 [observed]. O mod tem o comando `/end_island reset` para isso [unknown: não testado], com backup antes.
@@ -71,6 +76,10 @@ Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 - Create com os outros mods: a prensa aceita latão do Tech Reborn e o Alternator carrega a célula do Powah [observed].
 - Livro de quests, 0.7.0 contra 0.8.0, mesmo mundo e mesmo ponto: memória do cliente depois do GC 819 e 820 MB, entrada no servidor em 2 s nas duas. O livro novo abre em menos de 0,1 s [observed: cliente de teste, 31/12/2026].
 - Minério de zinco do Create: 251 blocos em 4 chunks novos e nenhum em 4 chunks antigos [observed].
+
+- Nether, 0.8.0 contra 0.9.0, mesmo mundo, média em cada ponto: antes de 50 a 82 FPS, agora de 44 a 99 na maioria dos biomas. Pântanos de 41 a 73 e selva de 36 a 50, contra 49 na floresta da superfície. Os biomas de cabeça para baixo davam de 22 a 33 e saíram [observed: cliente de teste desenhando pelo processador, 720p, distância 5].
+- Nether novo, memória do cliente depois do GC: de 848 para 924 MB. Gerar 256 chunks do Nether: de 4,3 para uns 6,7 s [observed].
+- Olho do Nether em 200 baús: `keep` 18%, `worship` 27%, `nether_bridge` 35%, tesouro da megafortaleza 10% [observed].
 
 ## Em aberto
 

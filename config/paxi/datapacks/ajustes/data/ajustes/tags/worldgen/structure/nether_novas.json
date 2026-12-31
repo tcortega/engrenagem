@@ -19,6 +19,42 @@
     {
       "id": "nova_structures:donjon",
       "required": false
+    },
+    {
+      "id": "mns:crimson_manor",
+      "required": false
+    },
+    {
+      "id": "mns:warped_citadel",
+      "required": false
+    },
+    {
+      "id": "mns:warped_tower",
+      "required": false
+    },
+    {
+      "id": "mns:nether_tower",
+      "required": false
+    },
+    {
+      "id": "mns:large_house_1",
+      "required": false
+    },
+    {
+      "id": "mns:medium_house",
+      "required": false
+    },
+    {
+      "id": "mns:medium_house_2",
+      "required": false
+    },
+    {
+      "id": "mns:warped_house",
+      "required": false
+    },
+    {
+      "id": "betternether:nether_city",
+      "required": false
     }
   ]
 }

@@ -5,6 +5,19 @@ file = "config/artifacts/common.json5"
 hash = "736bec8c910558091bb749ac7adb013822a253a02f1f70637eb193952768d2b1"
 
 [[files]]
+file = "config/bclib/biomes.json"
+hash = "e8c5973801cd946761c06ecd9bdce869babd6ff0dfdfc427bc83349f937cb50d"
+
+[[files]]
+file = "config/bclib/client.json"
+hash = "2b4fbdec487c955929ebb9685bcd6987e76b223e01d31ba94b62c941513f6ca0"
+preserve = true
+
+[[files]]
+file = "config/bclib/server.json"
+hash = "08c500c5920acffef2fe2eee5672f06670d4624f39f9920101f2b74ef405ebb5"
+
+[[files]]
 file = "config/bettertrims-server.json"
 hash = "78be73d0b9441aab4346eb889aa814d1724f3afe45fbb4b1848e285c39216c3f"
 
@@ -90,7 +103,7 @@ hash = "d781e29a707d9e447d394337a076c8348b95813097ee6f141a7a51be0dd8e4a8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/nether_end.snbt"
-hash = "5f1009056dce806789b0511fed59e52fe208611c3f9c6f9061628135a03c3cd8"
+hash = "73ddec5ad5c4c66c00a6e80f2499687d112ee6e596508f23edd0b26615da2dc5"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
@@ -354,12 +367,48 @@ file = "config/paxi/datapacks/ajustes/data/ajustes/functions/kit_inicial.mcfunct
 hash = "0431dde197a288b8fec5aca7ea34917fee9f0a4888a064bfc72e25c97312cefc"
 
 [[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/arenas_nether.json"
+hash = "b9e27130b3a00329c5158964fc6e985043d5e5d7adbed4eed643321a25ca2009"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/fortalezas_nether.json"
+hash = "4e5cddf1bfcfe7f4ef84efdb044a110e28a85e2a4fc8364a9b6131721a282147"
+
+[[files]]
 file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/gigantes.json"
 hash = "6ddc5c462c7c93f8b8e41659b56c64ee0d559f90cc13c710056296fcb23980da"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/nether_novas.json"
-hash = "ee5ddcc59eb52add81d5dbe71932080e5106f3c0d83f12408942a449d0b78907"
+hash = "2e0acf4e3672a799e42cc25c2ba492a1f6a9ef37ffb39c71852b2850dcece166"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betterfortresses/loot_tables/chests/keep.json"
+hash = "115a92752e3f39b943f83ce5bbc621df9f97df1bf7db93f38509a31f5d80fb96"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betterfortresses/loot_tables/chests/worship.json"
+hash = "15ee900e5b4ee79623b7a09ac1b83f3995ea5139547ef5e28da7edae34be97a2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betternether/worldgen/placed_feature/patch_black_vine.json"
+hash = "0afce345236401c29d7f7b906acd874c4777057f8a578ee5f6a3c526a09ae004"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betternether/worldgen/placed_feature/patch_blooming_vine.json"
+hash = "c7dfbc9978f1052bcc1269c87479939806dd076170f4c3c47a807012086c46b4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betternether/worldgen/placed_feature/patch_eye_vine.json"
+hash = "ca9df4250fb45947c1187a06113aa6221f0660873cf17c97650f83b23f50ac4a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betternether/worldgen/placed_feature/patch_golden_vine.json"
+hash = "239f37210306285d1ffa29961486b5c1ab9077a0df68d43c7720c44b29674970"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/betternether/worldgen/placed_feature/patch_golden_vine_sparse.json"
+hash = "2cc942897785d5a5a3f9e5a3386222bfeb27ea5bb703906eb9edea34d4759e4b"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/abandoned_temple/abandoned_temple_map.json"
@@ -416,6 +465,78 @@ hash = "5d2e8aa4044f018e389ed6df9d6c027e159472a4e96f9c3a462c0c28754292f2"
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/minecraft/tags/blocks/mineable/pickaxe.json"
 hash = "168887615a18f91c5df0e037fd6b0d87644036a2fb0fa702528064ed582dae40"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/dragon_arena/mid.json"
+hash = "69e56acb8e3f22976cb4516d843a5f13668d1643fedd2c498d7700e367017bf8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/hanging_spire/vault.json"
+hash = "ca903bdc44d726bbf31d45311e5e30de5dc975f50b2e9aa4d7b874074062b3ab"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/houses.json"
+hash = "358f9b88efb38a017801e642190893c5b1b22e4f9911ae2daaa2d1b309581293"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/large_arena/treasure.json"
+hash = "f3aa3f8f093fc410a2215dab5dcce68e8fac633a56d19be7cc9ae3decef9af33"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/mega_fortress/intact_gold_treasure.json"
+hash = "845ff21ed36daa71a53a86778ca3b45e2585c6ea665ea402ba4f0201c01fca55"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/mega_fortress/intact_treasure.json"
+hash = "f274e5536c0636c4ef63eb276322b590ca7be9a2e8a1b8626e21abf7bb4b0ff7"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/mega_fortress/ravaged_treasure.json"
+hash = "704ae0a56bfbf92bc7e0129bb495cff99ba9501f5ba33bc6a7381d4a4fafad8f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/mega_fortress/ruined.json"
+hash = "257fbbfd6f0ad4953c63eff2e80739a3efb579383fcc9e75b7b8bf0dd9e13bce"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/nether_tower/barrel.json"
+hash = "98cc2c21eb3efbf6bf3d633ada6807982846e461c42c647f71c039a6464b12b2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/nether_tower/top.json"
+hash = "7270731975020ae6cb5553c553c4e08ef31d7bf54146b10cc28057238f2b2d1b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/small_arena/gold_treasure.json"
+hash = "cd4d16c72cf16264c30fedc6292992656799cba761dea7878e42be1024d31bd6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/small_arena/rare.json"
+hash = "9c193a73158f87e932c85150242865c8c8a370370c3edbcd6e729cb63a2ca841"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/treasure.json"
+hash = "3c61dbb765cfdb690bc79ea11df651eaa94802d0c368b4f7faf28659748228dd"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/uncommon.json"
+hash = "bac1327548a0bf3b35809b6d434f1e9e05900e9611eef0164b4d14bffcfb93c4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/warped_citadel/treasure.json"
+hash = "b857c80b369d2254316c831c206bdb639fe490ec3f423bfc0f0d3ff24c55062f"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/warped_citadel/vault.json"
+hash = "e0f00d73afa2c11937bc0a79fd7dab52cadf6121225072384c6a2d94dcd0abfb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/warped_tower/barrel.json"
+hash = "88c768e49967eb09bd41f872f41280f6385a7cd7fda8ad798911103141902081"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/mns/loot_tables/chests/warped_tower/top.json"
+hash = "358f9b88efb38a017801e642190893c5b1b22e4f9911ae2daaa2d1b309581293"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/nova_structures/loot_tables/chests/conduit_ruin/conduit_ruin_big.json"
@@ -1341,8 +1462,18 @@ hash = "d37398ef80a4645987209f96d9d1ddf390ba06f2546b6ce246d3ccd197054417"
 metafile = true
 
 [[files]]
+file = "mods/bclib.pw.toml"
+hash = "d4ce9716372379ffb868b7e52c72045acc0b94a74141c861a15306f322ee012f"
+metafile = true
+
+[[files]]
 file = "mods/better-trim-tooltips.pw.toml"
 hash = "c538e03aae4f6895c3a43fc3be25f2360d787dbb4ecb1460d1636b344b3ee5ea"
+metafile = true
+
+[[files]]
+file = "mods/betternether.pw.toml"
+hash = "84d4484087732b9f2dc1596766993296934409377a743253c3ebd936a7476ea4"
 metafile = true
 
 [[files]]
@@ -1576,6 +1707,11 @@ hash = "6c6bb72abb3e8e200ebe76ccb039def972055e87405d836df1f9a2c872aef035"
 metafile = true
 
 [[files]]
+file = "mods/mns-moogs-nether-structures.pw.toml"
+hash = "2cd6590710398ba9e5e8d1d9cd04c3b5922c84a97f073ca700089457d08469b2"
+metafile = true
+
+[[files]]
 file = "mods/modernfix.pw.toml"
 hash = "0d438cc5a467aae6a9aa439a4547f990dfbaa4dc4e7bf5dbabf6d6e839411e83"
 metafile = true
@@ -1583,6 +1719,11 @@ metafile = true
 [[files]]
 file = "mods/modmenu.pw.toml"
 hash = "d7145fd1bd8b4bb6a3b84652a96a68870fb3ab32230f27520bb9362fd17ec39f"
+metafile = true
+
+[[files]]
+file = "mods/moogs-structure-lib.pw.toml"
+hash = "bf85750694c5e43b663294dd1b88560167a9e5014c4f645a7dfd88fc04b4ba34"
 metafile = true
 
 [[files]]
@@ -1773,6 +1914,11 @@ metafile = true
 [[files]]
 file = "mods/yungs-better-mineshafts.pw.toml"
 hash = "5add00a6b0f928d4a2ed9fd34f55fc533332f237d3d76c728c918b2c74e31d1a"
+metafile = true
+
+[[files]]
+file = "mods/yungs-better-nether-fortresses.pw.toml"
+hash = "81856f95f3e0d336c755d5415580094924b53d3a86ed042e6dbf2deeec448f72"
 metafile = true
 
 [[files]]

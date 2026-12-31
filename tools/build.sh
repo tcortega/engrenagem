@@ -10,6 +10,7 @@ V=$(sed -n 's/^version = "\(.*\)"/\1/p' pack.toml)
 S=dist/server; mkdir -p "$S/mods"
 python3 tools/sync-mods.py "$S/mods" server
 python3 -I tools/maps.py "$S/mods"
+python3 -I tools/nether.py "$S/mods"
 python3 -I tools/tiers.py "$S/mods"
 python3 -I tools/ipn-hints.py "$S/mods"
 python3 tools/quests.py

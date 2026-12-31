@@ -1,0 +1,16 @@
+{
+  "force_include": {
+    "NETHER": [],
+    "END_LAND": [],
+    "END_VOID": [],
+    "END_CENTER": [],
+    "END_BARRENS": []
+  },
+  "force_exclude": {
+    "NETHER": [
+      "betternether:upside_down_forest",
+      "betternether:upside_down_forest_cleared"
+    ],
+    "END": []
+  }
+}

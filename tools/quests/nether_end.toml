@@ -12,7 +12,7 @@ altura = 0.9
 [[faixa]]
 arquivo = "end"
 texto = "End"
-pos = [2.0, 4.6]
+pos = [2.0, 7.6]
 altura = 0.9
 
 [[quest]]
@@ -39,11 +39,11 @@ titulo = "Fortaleza"
 sub = "Blaze, fungo e esqueleto Wither"
 icone = "minecraft:nether_bricks"
 texto = """
-Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles.
+A fortaleza agora é bem maior, com salas, torres e baús diferentes. Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles.
 
 Um dos olhos do portal, o Olho do Nether, está nos baús daqui.
 """
-tarefas = ["struct:minecraft:fortress|Entre em uma fortaleza|minecraft:nether_bricks", "minecraft:nether_wart*4"]
+tarefas = ["struct:#ajustes:fortalezas_nether|Entre em uma fortaleza|minecraft:nether_bricks", "minecraft:nether_wart*4"]
 premios = ["minecraft:blaze_rod*4", "xp:200"]
 depois = ["chegada"]
 
@@ -67,10 +67,10 @@ id = "donjon"
 antigo = "aventura/donjon"
 pos = [4, 1]
 titulo = "Vizinhança do inferno"
-sub = "Vila, porto, posto ou fortaleza"
+sub = "Tem gente morando aqui"
 icone = "minecraft:crimson_stem"
 texto = """
-O Nether daqui também tem gente morando. Procure uma **vila** ou um **posto** de piglin, um **porto** ou uma **torre fortificada**. Qualquer um serve.
+O Nether daqui também tem gente morando. Procure uma **vila** ou um **posto** de piglin, um **porto**, uma **mansão**, uma **torre** ou uma **casa** perdida. Qualquer um serve.
 
 Existe ainda um donjon, a maior masmorra de lá. É tão raro que, se achar um, tire print.
 
@@ -110,8 +110,116 @@ premios = ["minecraft:soul_sand*4", "xp:400"]
 depois = ["netherite"]
 
 [[quest]]
+id = "biomas"
+pos = [2, 3]
+titulo = "Esse Nether mudou"
+sub = "Selva, pântano e recife de osso"
+icone = "betternether:nether_grass"
+texto = """
+São vinte biomas novos, cada um com suas plantas. Eles só existem em **área que ninguém visitou ainda**. Perto do portal antigo continua tudo vermelho.
+
+A [naturescompass:naturescompass] funciona aqui. Escolha um bioma e siga a agulha.
+"""
+tarefas = ["bioma:#betternether:biome|Entre em um bioma novo do Nether|betternether:nether_grass"]
+premios = ["minecraft:golden_carrot*8", "xp:150"]
+depois = ["chegada"]
+
+[[quest]]
+id = "cincinnasita"
+pos = [4, 3]
+titulo = "O amarelo que presta"
+sub = "Nome difícil, metal fácil"
+icone = "betternether:cincinnasite_ingot"
+texto = """
+O minério é amarelo, pede picareta de **ferro** e vai na fornalha. As ferramentas usam cabo de [betternether:nether_reed_stem], não graveto.
+
+A armadura protege mais que a de ferro e menos que a de diamante. Boa para quem chegou aqui sem nada.
+"""
+tarefas = ["betternether:cincinnasite_ingot*8"]
+premios = ["betternether:cincinnasite_ingot*8", "xp:150"]
+depois = ["biomas"]
+
+[[quest]]
+id = "rubi"
+pos = [6, 3]
+titulo = "Rubi do Nether"
+sub = "Quase diamante"
+icone = "betternether:nether_ruby"
+texto = """
+Só sai com picareta de **diamante**. A armadura fica um pouco abaixo da de diamante, e a espada um pouco acima.
+
+O melhor vem depois: com um **molde de rubi flamejante**, dos baús da [[nether_end/cidade_velha|cidade abandonada]], e um [minecraft:sculk_catalyst], a espada passa a de netherite em dano.
+"""
+tarefas = ["betternether:nether_ruby*4"]
+premios = ["betternether:nether_ruby*4", "xp:250"]
+depois = ["cincinnasita"]
+
+[[quest]]
+id = "naga"
+tipo = "opcional"
+pos = [2, 5]
+titulo = "Cobra de caveira"
+sub = "Naga"
+icone = "minecraft:bone"
+texto = """
+Ela mora em quase todo bioma novo e atira de longe.
+
+Às vezes larga uma caveira de **esqueleto Wither**. É outro jeito de juntar as três.
+"""
+tarefas = ["mob:betternether:naga*5"]
+premios = ["minecraft:bone_block*8", "xp:200"]
+depois = ["biomas"]
+
+[[quest]]
+id = "cidade_velha"
+pos = [4, 5]
+titulo = "Cidade abandonada"
+sub = "Os donos não voltaram"
+icone = "betternether:cincinnasite_bricks"
+texto = """
+Casas de tijolo no meio do nada, com biblioteca e muito baú.
+
+É daqui que saem os **moldes de ferraria** para melhorar cincinnasita e rubi.
+"""
+tarefas = ["struct:betternether:nether_city|Entre em uma cidade do Nether|betternether:cincinnasite_bricks"]
+premios = ["betternether:cincinnasite_ingot*12", "xp:300"]
+depois = ["biomas"]
+
+[[quest]]
+id = "mega"
+tipo = "opcional"
+pos = [6, 1]
+titulo = "Megafortaleza"
+sub = "A fortaleza da fortaleza"
+icone = "minecraft:chiseled_nether_bricks"
+texto = """
+Tem sala de TNT, biblioteca, sala do tesouro e gerador de monstro em vários cantos. Leve tocha, bloco e um amigo.
+
+Fica longe: conte com uns 2 mil blocos entre uma e outra.
+"""
+tarefas = ["struct:mns:mega_fortress|Entre em uma megafortaleza|minecraft:chiseled_nether_bricks"]
+premios = ["minecraft:golden_apple*3", "xp:500"]
+depois = ["donjon"]
+
+[[quest]]
+id = "arena"
+tipo = "opcional"
+pos = [8, 1]
+titulo = "Arena"
+sub = "O público também quer te matar"
+icone = "minecraft:iron_sword"
+texto = """
+Três tamanhos, todos com gerador de monstro e baú de tesouro. Quebre os geradores antes de olhar os baús.
+
+A maior é a **arena do dragão**, a mais rara das três e a única com chance de maçã dourada encantada.
+"""
+tarefas = ["struct:#ajustes:arenas_nether|Entre em uma arena do Nether|minecraft:iron_sword"]
+premios = ["minecraft:golden_apple*4", "xp:600"]
+depois = ["mega"]
+
+[[quest]]
 id = "portal"
-pos = [0, 7]
+pos = [0, 10]
 titulo = "Abrir o portal"
 sub = "Doze olhos, todos diferentes"
 icone = "minecraft:end_portal_frame"
@@ -125,7 +233,7 @@ premios = ["minecraft:ender_pearl*8", "xp:500"]
 
 [[quest]]
 id = "cidade"
-pos = [2, 7]
+pos = [2, 10]
 titulo = "Cidade do End"
 sub = "Asas e caixas"
 icone = "minecraft:elytra"
@@ -141,7 +249,7 @@ depois = ["portal"]
 [[quest]]
 id = "shulker"
 tipo = "opcional"
-pos = [4, 6]
+pos = [4, 9]
 titulo = "Caixa de shulker"
 icone = "minecraft:shulker_box"
 texto = """
@@ -154,7 +262,7 @@ depois = ["cidade"]
 [[quest]]
 id = "bafo"
 tipo = "opcional"
-pos = [4, 8]
+pos = [4, 11]
 titulo = "Engarrafe o bafo"
 icone = "minecraft:dragon_breath"
 texto = """

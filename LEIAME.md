@@ -85,7 +85,7 @@ O backup roda uma vez por dia, em `backups/`, e guarda 7 dias.
 ### Em host pago
 
 Escolha Java 17 e pelo menos 6 GB de RAM.
-Envie o conteúdo de `engrenagem-server-0.8.0.zip` e use `fabric-server.jar` como arquivo de início.
+Envie o conteúdo de `engrenagem-server-0.9.0.zip` e use `fabric-server.jar` como arquivo de início.
 A whitelist vem ligada: adicione os nicks com `whitelist add NICK` no console.
 
 ## Mexer no pack

@@ -6,7 +6,7 @@ Roda antes do `packwiz refresh`, que mantem a marca e refaz os hashes.
 import re
 from pathlib import Path
 
-PRESERVAR = ["config/inventoryprofilesnext/inventoryprofiles.json"]
+PRESERVAR = ["config/inventoryprofilesnext/inventoryprofiles.json", "config/bclib/client.json"]
 index = Path(__file__).resolve().parent.parent / "index.toml"
 texto = index.read_text()
 for f in PRESERVAR:

@@ -7,7 +7,7 @@ icon: "minecraft:blaze_rod"
 id: "6B7CC6061F90C9F9"
 images: [
 { height: 0.9d, image: "engrenagem:textures/quests/nether.png", order: -1, rotation: 0.0d, width: 2.4333d, x: 3.0d, y: -2.4d }
-{ height: 0.9d, image: "engrenagem:textures/quests/end.png", order: -1, rotation: 0.0d, width: 1.3000d, x: 2.0d, y: 4.6d }
+{ height: 0.9d, image: "engrenagem:textures/quests/end.png", order: -1, rotation: 0.0d, width: 1.3000d, x: 2.0d, y: 7.6d }
 ]
 order_index: 14
 quest_links: [
@@ -45,14 +45,14 @@ x: 2.0d
 y: -1.0d
 subtitle: "Blaze, fungo e esqueleto Wither"
 description: [
-"Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles."
+"A fortaleza agora é bem maior, com salas, torres e baús diferentes. Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles."
 ""
 "Um dos olhos do portal, o Olho do Nether, está nos baús daqui."
 ]
 icon: "minecraft:nether_bricks"
 dependencies: ["5B17F86AC2B323DB"]
 tasks: [
-{ id: "019A3BE049E84E6D", type: "structure", structure: "minecraft:fortress", title: "Entre em uma fortaleza", icon: "minecraft:nether_bricks" }
+{ id: "019A3BE049E84E6D", type: "structure", structure: "#ajustes:fortalezas_nether", title: "Entre em uma fortaleza", icon: "minecraft:nether_bricks" }
 { id: "4F0C1075A5ECCE20", type: "item", item: "minecraft:nether_wart", count: 4L }
 ]
 rewards: [
@@ -86,9 +86,9 @@ id: "621C016822CFE220"
 title: "Vizinhança do inferno"
 x: 4.0d
 y: 1.0d
-subtitle: "Vila, porto, posto ou fortaleza"
+subtitle: "Tem gente morando aqui"
 description: [
-"[\"\", \"O Nether daqui também tem gente morando. Procure uma \", {\"text\": \"vila\", \"color\": \"yellow\"}, \" ou um \", {\"text\": \"posto\", \"color\": \"yellow\"}, \" de piglin, um \", {\"text\": \"porto\", \"color\": \"yellow\"}, \" ou uma \", {\"text\": \"torre fortificada\", \"color\": \"yellow\"}, \". Qualquer um serve.\"]"
+"[\"\", \"O Nether daqui também tem gente morando. Procure uma \", {\"text\": \"vila\", \"color\": \"yellow\"}, \" ou um \", {\"text\": \"posto\", \"color\": \"yellow\"}, \" de piglin, um \", {\"text\": \"porto\", \"color\": \"yellow\"}, \", uma \", {\"text\": \"mansão\", \"color\": \"yellow\"}, \", uma \", {\"text\": \"torre\", \"color\": \"yellow\"}, \" ou uma \", {\"text\": \"casa\", \"color\": \"yellow\"}, \" perdida. Qualquer um serve.\"]"
 ""
 "Existe ainda um donjon, a maior masmorra de lá. É tão raro que, se achar um, tire print."
 ""
@@ -146,10 +146,166 @@ rewards: [
 ]
 }
 {
+id: "5ED00F2442BA8EE6"
+title: "Esse Nether mudou"
+x: 2.0d
+y: 3.0d
+subtitle: "Selva, pântano e recife de osso"
+description: [
+"[\"\", \"São vinte biomas novos, cada um com suas plantas. Eles só existem em \", {\"text\": \"área que ninguém visitou ainda\", \"color\": \"yellow\"}, \". Perto do portal antigo continua tudo vermelho.\"]"
+""
+"[\"\", \"A \", {\"translate\": \"item.naturescompass.naturescompass\", \"color\": \"gold\"}, \" funciona aqui. Escolha um bioma e siga a agulha.\"]"
+]
+icon: "betternether:nether_grass"
+dependencies: ["5B17F86AC2B323DB"]
+tasks: [
+{ id: "42E17741B5E3F0A2", type: "biome", biome: "#betternether:biome", title: "Entre em um bioma novo do Nether", icon: "betternether:nether_grass" }
+]
+rewards: [
+{ id: "5FAB994ABC091029", type: "item", item: "minecraft:golden_carrot", count: 8 }
+{ id: "692572038AD4EDB8", type: "xp", xp: 150 }
+]
+}
+{
+id: "7419D313CB3A52D6"
+title: "O amarelo que presta"
+x: 4.0d
+y: 3.0d
+subtitle: "Nome difícil, metal fácil"
+description: [
+"[\"\", \"O minério é amarelo, pede picareta de \", {\"text\": \"ferro\", \"color\": \"yellow\"}, \" e vai na fornalha. As ferramentas usam cabo de \", {\"translate\": \"block.betternether.nether_reed_stem\", \"color\": \"gold\"}, \", não graveto.\"]"
+""
+"A armadura protege mais que a de ferro e menos que a de diamante. Boa para quem chegou aqui sem nada."
+]
+icon: "betternether:cincinnasite_ingot"
+dependencies: ["5ED00F2442BA8EE6"]
+tasks: [
+{ id: "4059DEB95C71B710", type: "item", item: "betternether:cincinnasite_ingot", count: 8L }
+]
+rewards: [
+{ id: "2FB9BDA24B01DD34", type: "item", item: "betternether:cincinnasite_ingot", count: 8 }
+{ id: "36809BC9CF582B3B", type: "xp", xp: 150 }
+]
+}
+{
+id: "2609FA2AF6649034"
+title: "Rubi do Nether"
+x: 6.0d
+y: 3.0d
+subtitle: "Quase diamante"
+description: [
+"[\"\", \"Só sai com picareta de \", {\"text\": \"diamante\", \"color\": \"yellow\"}, \". A armadura fica um pouco abaixo da de diamante, e a espada um pouco acima.\"]"
+""
+"[\"\", \"O melhor vem depois: com um \", {\"text\": \"molde de rubi flamejante\", \"color\": \"yellow\"}, \", dos baús da \", {\"text\": \"cidade abandonada\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"14F4657D86B72989\"}}, \", e um \", {\"translate\": \"block.minecraft.sculk_catalyst\", \"color\": \"gold\"}, \", a espada passa a de netherite em dano.\"]"
+]
+icon: "betternether:nether_ruby"
+dependencies: ["7419D313CB3A52D6"]
+tasks: [
+{ id: "3AD247E57AE29358", type: "item", item: "betternether:nether_ruby", count: 4L }
+]
+rewards: [
+{ id: "427DE8ABBCA75D6F", type: "item", item: "betternether:nether_ruby", count: 4 }
+{ id: "70FA27FD96EFF9CF", type: "xp", xp: 250 }
+]
+}
+{
+id: "61A84EBA76634003"
+title: "Cobra de caveira"
+x: 2.0d
+y: 5.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Naga"
+description: [
+"Ela mora em quase todo bioma novo e atira de longe."
+""
+"[\"\", \"Às vezes larga uma caveira de \", {\"text\": \"esqueleto Wither\", \"color\": \"yellow\"}, \". É outro jeito de juntar as três.\"]"
+]
+icon: "minecraft:bone"
+dependencies: ["5ED00F2442BA8EE6"]
+optional: true
+tasks: [
+{ id: "11427AE754DDD400", type: "kill", entity: "betternether:naga", value: 5L }
+]
+rewards: [
+{ id: "53E985D831B92334", type: "item", item: "minecraft:bone_block", count: 8 }
+{ id: "2198862E1BB01A1A", type: "xp", xp: 200 }
+]
+}
+{
+id: "14F4657D86B72989"
+title: "Cidade abandonada"
+x: 4.0d
+y: 5.0d
+subtitle: "Os donos não voltaram"
+description: [
+"Casas de tijolo no meio do nada, com biblioteca e muito baú."
+""
+"[\"\", \"É daqui que saem os \", {\"text\": \"moldes de ferraria\", \"color\": \"yellow\"}, \" para melhorar cincinnasita e rubi.\"]"
+]
+icon: "betternether:cincinnasite_bricks"
+dependencies: ["5ED00F2442BA8EE6"]
+tasks: [
+{ id: "551F4F02EB81C8CC", type: "structure", structure: "betternether:nether_city", title: "Entre em uma cidade do Nether", icon: "betternether:cincinnasite_bricks" }
+]
+rewards: [
+{ id: "494249796C8C9D72", type: "item", item: "betternether:cincinnasite_ingot", count: 12 }
+{ id: "1A0EE650687E3D87", type: "xp", xp: 300 }
+]
+}
+{
+id: "49A825B617BDBEC6"
+title: "Megafortaleza"
+x: 6.0d
+y: 1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "A fortaleza da fortaleza"
+description: [
+"Tem sala de TNT, biblioteca, sala do tesouro e gerador de monstro em vários cantos. Leve tocha, bloco e um amigo."
+""
+"Fica longe: conte com uns 2 mil blocos entre uma e outra."
+]
+icon: "minecraft:chiseled_nether_bricks"
+dependencies: ["621C016822CFE220"]
+optional: true
+tasks: [
+{ id: "20DC29225DB595AF", type: "structure", structure: "mns:mega_fortress", title: "Entre em uma megafortaleza", icon: "minecraft:chiseled_nether_bricks" }
+]
+rewards: [
+{ id: "0566B7738F9091B7", type: "item", item: "minecraft:golden_apple", count: 3 }
+{ id: "0B602EC7DBC33DE2", type: "xp", xp: 500 }
+]
+}
+{
+id: "3C1C4C944569D952"
+title: "Arena"
+x: 8.0d
+y: 1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "O público também quer te matar"
+description: [
+"Três tamanhos, todos com gerador de monstro e baú de tesouro. Quebre os geradores antes de olhar os baús."
+""
+"[\"\", \"A maior é a \", {\"text\": \"arena do dragão\", \"color\": \"yellow\"}, \", a mais rara das três e a única com chance de maçã dourada encantada.\"]"
+]
+icon: "minecraft:iron_sword"
+dependencies: ["49A825B617BDBEC6"]
+optional: true
+tasks: [
+{ id: "2093E35AC23FF933", type: "structure", structure: "#ajustes:arenas_nether", title: "Entre em uma arena do Nether", icon: "minecraft:iron_sword" }
+]
+rewards: [
+{ id: "02954CA540E16E65", type: "item", item: "minecraft:golden_apple", count: 4 }
+{ id: "6CA667DB8E54152C", type: "xp", xp: 600 }
+]
+}
+{
 id: "3545029DB824654B"
 title: "Abrir o portal"
 x: 0.0d
-y: 7.0d
+y: 10.0d
 subtitle: "Doze olhos, todos diferentes"
 description: [
 "O portal recusa olho repetido e recusa o olho de ender comum. Se achar um comum preso em um quadro, tire com a mão."
@@ -169,7 +325,7 @@ rewards: [
 id: "208F3ECB1675280D"
 title: "Cidade do End"
 x: 2.0d
-y: 7.0d
+y: 10.0d
 subtitle: "Asas e caixas"
 description: [
 "Depois do dragão, jogue uma pérola no portalzinho que aparece na ilha."
@@ -191,7 +347,7 @@ rewards: [
 id: "1B836AA22ABCCA72"
 title: "Caixa de shulker"
 x: 4.0d
-y: 6.0d
+y: 9.0d
 shape: "rsquare"
 size: 0.9d
 description: [
@@ -212,7 +368,7 @@ rewards: [
 id: "181507640A3F58C6"
 title: "Engarrafe o bafo"
 x: 4.0d
-y: 8.0d
+y: 11.0d
 shape: "rsquare"
 size: 0.9d
 description: [

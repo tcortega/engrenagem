@@ -1,0 +1,16 @@
+{
+  "values": [
+    {
+      "id": "mns:small_arena",
+      "required": false
+    },
+    {
+      "id": "mns:large_arena",
+      "required": false
+    },
+    {
+      "id": "mns:dragon_arena",
+      "required": false
+    }
+  ]
+}

@@ -82,3 +82,4 @@ Ela só vale depois de reiniciar o servidor.
 | 0.6.0 | Comforts, NetherPortalFix, Polymorph, End Remastered e YUNG's de End, monumento e cabana de bruxa | sim, junto com os jogadores |
 | 0.7.0 | Create com Crafts & Additions, New Age, Copycats+ e Steam 'n' Rails | sim, junto com os jogadores |
 | 0.8.0 | livro de quests novo, nenhum mod novo | sim, junto com os jogadores |
+| 0.9.0 | Nether novo: BetterNether, Moog's Nether Structures e YUNG's Better Nether Fortresses | sim, junto com os jogadores |

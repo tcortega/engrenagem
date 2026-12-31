@@ -1,6 +1,6 @@
 # Livro de quests
 
-O livro tem 367 quests em 20 abas, escritas em `tools/quests/`.
+O livro tem 374 quests em 20 abas, escritas em `tools/quests/`.
 `tools/quests.py` transforma isso em `config/ftbquests/quests/` e em conquistas invisíveis no datapack `ajustes`.
 
 ## Como mudar
@@ -51,7 +51,7 @@ depois = ["bau"]
 | `feito:nome` | cumpre o gatilho de `conquistas.toml` |
 | `mob:mod:mob*10` | mata, contando a partir de agora |
 | `struct:mod:estrutura` ou `struct:#mod:tag` | entra na estrutura |
-| `dim:`, `ver:`, `usar:`, `stat:` | entra na dimensão, olha, clica no bloco, chega no número |
+| `dim:`, `bioma:`, `ver:`, `usar:`, `stat:` | entra na dimensão ou no bioma, olha, clica no bloco, chega no número |
 | `ok:Texto` | clica. Use só quando não der para detectar |
 
 ## Regras do conteúdo
