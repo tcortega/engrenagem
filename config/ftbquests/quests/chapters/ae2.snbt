@@ -92,6 +92,8 @@ shape: "rsquare"
 size: 0.9d
 description: [
 "Um bloco de certus que brota pode morar na sua base. O Acelerador de Crescimento encostado nele, com energia, faz os cristais nascerem bem mais rápido."
+""
+"[\"\", \"Para levar o bloco, quebre com \", {\"text\": \"Toque Suave\", \"color\": \"yellow\"}, \". Sem ele, o bloco piora um nível.\"]"
 ]
 icon: "ae2:growth_accelerator"
 dependencies: ["13970853F99ECEB9"]

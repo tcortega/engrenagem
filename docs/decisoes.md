@@ -47,6 +47,7 @@
 - **Textos do Create**: `config/paxi/resourcepacks/ajustes` dá nome a três categorias do Crafts & Additions que apareciam com o código no EMI.
 - **Livro de quests**: refeito na 0.8.0, com uma campanha em cinco atos e uma aba por mod. O progresso antigo continua valendo. Como escrever: `docs/quests.md`.
 - **Tradução do FTB Quests**: a do mod cobre 141 de 583 textos. O resource pack `ajustes` completa os que o jogador vê.
+- **Drusa de certus infalível**: sai inteira com Toque Suave desde a 0.10.1. No AE2 original ela sempre piora um nível, e as outras três já saíam inteiras [observed: loot tables do AE2 15.4.12].
 - **Botões do Inventory Profiles Next**: escondidos na tela da waystone, onde cobriam a engrenagem.
 - **Kit inicial**: ferramentas de madeira e 10 pães.
 

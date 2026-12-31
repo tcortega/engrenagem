@@ -84,3 +84,4 @@ Ela só vale depois de reiniciar o servidor.
 | 0.8.0 | livro de quests novo, nenhum mod novo | sim, junto com os jogadores |
 | 0.9.0 | Nether novo: BetterNether, Moog's Nether Structures e YUNG's Better Nether Fortresses | sim, junto com os jogadores |
 | 0.10.0 | End novo, Bosses of Mass Destruction, Things, Mutant Monsters, Friends & Foes, Supplementaries, Ping Wheel, Magnum Torch, EMI Loot, EMI Trades e EMI Ores | sim, junto com os jogadores |
+| 0.10.1 | a drusa de certus infalível do AE2 sai inteira com Toque Suave | sim, junto com os jogadores |

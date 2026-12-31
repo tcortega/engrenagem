@@ -11,6 +11,7 @@ S=dist/server; mkdir -p "$S/mods"
 python3 tools/sync-mods.py "$S/mods" server
 python3 -I tools/maps.py "$S/mods"
 python3 -I tools/dimensoes.py "$S/mods"
+python3 -I tools/certus.py "$S/mods"
 python3 -I tools/tiers.py "$S/mods"
 python3 -I tools/ipn-hints.py "$S/mods"
 python3 tools/quests.py

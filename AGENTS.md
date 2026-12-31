@@ -42,6 +42,7 @@ Não edite à mão. Mude o gerador e rode `tools/build.sh`.
 | `ajustes/data/tiered/` | `tools/tiers.py` |
 | loot tables com mapa em `ajustes/data/` | `tools/maps.py` |
 | loot do Nether e do End e `ajustes/data/betternether/` | `tools/dimensoes.py` |
+| `ajustes/data/ae2/` | `tools/certus.py` |
 | `config/inventoryprofilesnext/integrationHints/` | `tools/ipn-hints.py` |
 | `mods/Tierify-*.jar` | `tools/tierify-nome.py` |
 | `ajustes/assets/emi_loot/lang/pt_br.json`, só os nomes de baú | `tools/baus.py`, à mão |

@@ -47,7 +47,7 @@ hash = "a92046579e55c5ed385050c1ff764318979144a2a23d622a0ea5a07c53e07da7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "487adcddf05a8733e0ea38435f91b56b056380ddb9899e9ab65e46cae1c73d9d"
+hash = "c2cee5495ec1b031666b9717b09547712db48030567a73b64dd434f6b65cb6ec"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ato1.snbt"
@@ -209,6 +209,10 @@ preserve = true
 [[files]]
 file = "config/lootr.json"
 hash = "9d907bec96d7923283bd9f78472a40c6b2f76b827dec41434f3cec70ac9bc24a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ae2/loot_tables/blocks/flawless_budding_quartz.json"
+hash = "b14f74e993909bc2afea784c4ccb0034478ca8bfb4bf4e1a00c7a8bb80294ac4"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/kit_inicial.json"
@@ -1269,6 +1273,14 @@ hash = "b8b522b19fcb90fb2824c09593a3f7c12f520a1732a74f97978c704e38061eff"
 [[files]]
 file = "config/paxi/datapacks/ajustes/pack.mcmeta"
 hash = "d7de03984cdee65a7c4a1a1d943299bcc5774070cc7dfda37aa26d80542256ba"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/ae2/lang/en_us.json"
+hash = "2c8c7e1e723474d41c9ee6a2d59b08fbeb5fe623f389ac4ebabc3c4b1fab8bd1"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/ae2/lang/pt_br.json"
+hash = "87ada00d8de33296909d7477a9b12af0754af6111f4434e7262207b97e5efcab"
 
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/betterend/lang/pt_br.json"

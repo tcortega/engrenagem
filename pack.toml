@@ -1,12 +1,12 @@
 name = "Engrenagem"
 author = "Antonio"
-version = "0.10.0"
+version = "0.10.1"
 pack-format = "packwiz:1.1.0"
 
 [index]
 file = "index.toml"
 hash-format = "sha256"
-hash = "53180f8153965bc21feb6b51cb384f8c2a9a164cda9b8cb25f8e6a0cc608cfc1"
+hash = "b2ac3d8b4fbcfa4d05d76fca2ecc95f1d3d8fe33e5752d3e5ac27f169a8b75cd"
 
 [versions]
 fabric = "0.19.5"

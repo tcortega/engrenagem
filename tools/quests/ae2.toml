@@ -77,6 +77,8 @@ titulo = "Horta de cristal"
 icone = "ae2:growth_accelerator"
 texto = """
 Um bloco de certus que brota pode morar na sua base. O Acelerador de Crescimento encostado nele, com energia, faz os cristais nascerem bem mais rápido.
+
+Para levar o bloco, quebre com **Toque Suave**. Sem ele, o bloco piora um nível.
 """
 tarefas = ["ae2:growth_accelerator"]
 premios = ["ae2:certus_quartz_crystal*16", "xp:120"]
