@@ -58,6 +58,9 @@ jobs:
           MAGNO_SERVIDOR: ${{ secrets.MAGNO_SERVIDOR }}
           MAGNO_ENDERECO: ${{ secrets.MAGNO_ENDERECO }}
         run: |
+          # o log e publico: o GitHub esconde host:porta, isto esconde tambem so o host e so a porta
+          echo "::add-mask::${MAGNO_ENDERECO%:*}"
+          echo "::add-mask::${MAGNO_ENDERECO##*:}"
           extra=()
           if [ "$SIMULAR" = true ]; then extra=(--dry-run); fi
           codigo=0

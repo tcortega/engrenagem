@@ -29,7 +29,11 @@ Não volte para uma versão antiga depois que alguém jogou na nova: blocos dos 
 ## Painel da MagnoHost
 
 - A API do painel responde para as máquinas do GitHub [observed: 401 sem chave, três vezes, 31/12/2026].
-- Vagas de backup e limite de envio: [unknown] até a primeira simulação com a chave.
+- Há 2 vagas de backup, e o deploy usa uma [observed: API, 31/12/2026].
+- Limite de envio: [unknown] até a primeira atualização de verdade.
+- O servidor liga pelo `server.jar`, não pelo `fabric-server.jar` do zip [observed: comando de início no painel, 31/12/2026].
+Por isso, trocar a versão do Fabric Loader exige trocar o `server.jar` à mão no painel.
+- Diferença no `config/zenith/enchantments.cfg` é normal: o Zenith acrescenta os encantamentos dos outros mods quando liga [observed: 31/12/2026].
 
 ## Regras do deploy
 
