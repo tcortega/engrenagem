@@ -1,0 +1,266 @@
+titulo = "&61. &fSobreviver"
+icone = "minecraft:iron_sword"
+foco = "ferro"
+sub = ["Do primeiro pão até a primeira dungeon"]
+
+[[faixa]]
+arquivo = "ato1"
+texto = "Ato 1: Sobreviver"
+pos = [6.5, -3.2]
+altura = 1
+
+[[quest]]
+id = "oi"
+antigo = "comeco/oi"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Bem-vindo à Engrenagem"
+sub = "Leia essa aqui, é rapidinho"
+icone = "create:cogwheel"
+texto = """
+Este livro é o mapa do pack. Abre com {key.ftbquests.quests}.
+
+A **Campanha** são cinco atos, do zero até o fim do jogo. Perdido? O próximo passo está nela.
+As outras abas ensinam cada mod no detalhe. Nada fica trancado, pode ir na ordem que quiser.
+
+Quando uma quest termina, clique no prêmio do lado direito para pegar. Ele não cai sozinho.
+"""
+tarefas = ["ok:Bora"]
+premios = ["minecraft:bread*8", "minecraft:torch*16"]
+
+[[quest]]
+id = "emi"
+pos = [2, 0]
+titulo = "Como se faz isso?"
+sub = "A tecla mais importante do jogo é R"
+icone = "minecraft:crafting_table"
+texto = """
+Abra o inventário. A lista na direita é o EMI, com tudo que existe no pack.
+
+Com o mouse em cima de qualquer item, **R** mostra como faz e **U** mostra onde usa.
+Pesquisar **@create** lista só as coisas do Create. Funciona com qualquer mod.
+
+Aqui no livro também: clique no item de uma tarefa e a receita abre.
+"""
+tarefas = ["minecraft:crafting_table"]
+premios = ["xp:20"]
+depois = ["oi"]
+
+[[quest]]
+id = "arvore"
+pos = [4, 0]
+titulo = "Uma machadada só"
+sub = "A árvore cai inteira"
+icone = "minecraft:stone_axe"
+texto = """
+Com um machado, quebre o tronco de baixo e a árvore toda vem junto.
+
+Quer tirar só um bloco? Faça agachado, com {key.sneak}.
+Cuidado com casa de madeira encostada em árvore. Você foi avisado.
+"""
+tarefas = ["tem:#minecraft:logs*32|Tenha 32 troncos iguais|minecraft:oak_log"]
+premios = ["minecraft:apple*6", "xp:20"]
+depois = ["emi"]
+
+[[quest]]
+id = "comida"
+pos = [4, 1.8]
+titulo = "Colher sem replantar"
+sub = "Clique com o direito na plantação madura"
+icone = "minecraft:wheat"
+texto = """
+Botão direito na plantação madura colhe e já deixa a semente no lugar.
+
+Passe o mouse em uma comida para ver quanto ela enche. A barra também mostra a saturação, que é o que segura a fome de verdade.
+"""
+tarefas = ["minecraft:bread*16"]
+premios = ["minecraft:bone_meal*16", "xp:20"]
+depois = ["arvore"]
+
+[[quest]]
+id = "dormir"
+pos = [4, -1.8]
+titulo = "Cama de bolso"
+sub = "Três lãs e acabou o problema de noite"
+icone = "comforts:sleeping_bag_red"
+texto = """
+O saco de dormir funciona em qualquer lugar e **não muda onde você renasce**. Perfeito para viagem.
+
+Use no chão e você já deita. Quando acorda, ele volta para o inventário.
+A rede é o contrário: pula o dia. Ela precisa de duas [comforts:rope_and_nail] na parede para pendurar.
+"""
+tarefas = ["tem:#comforts:sleeping_bags|Faça um saco de dormir|comforts:sleeping_bag_red"]
+premios = ["minecraft:torch*32", "xp:20"]
+depois = ["arvore"]
+
+[[quest]]
+id = "mapa"
+tipo = "dica"
+pos = [2, -1.8]
+titulo = "Onde fica a minha casa mesmo?"
+sub = "Mapa, pontos e como não se perder"
+icone = "minecraft:filled_map"
+texto = """
+{gui.xaero_open_map} abre o mapa do mundo, que vai se desenhando enquanto você anda.
+{gui.xaero_new_waypoint} marca um ponto onde você está. Ele aparece na tela mesmo de longe.
+
+Marque a base **agora**. Todo mundo acha que vai lembrar.
+"""
+tarefas = ["ok:Marquei a base"]
+premios = ["minecraft:compass"]
+depois = ["emi"]
+
+[[quest]]
+id = "morte"
+antigo = "comeco/morte"
+tipo = "dica"
+pos = [2, 1.8]
+titulo = "Morreu? Calma"
+sub = "Ninguém perde nada, se voltar lá"
+icone = "yigd:grave"
+texto = """
+Tudo que estava com você vai para um túmulo no lugar da morte. O chat mostra onde ele ficou.
+Volte lá e clique nele com o botão direito: os itens voltam para você.
+
+O túmulo não some. Mas **depois de uma hora os amigos já podem abrir**. Escolha bem os amigos.
+"""
+tarefas = ["ok:Tranquilo"]
+premios = ["minecraft:cooked_beef*8"]
+depois = ["emi"]
+
+[[quest]]
+id = "ferro"
+antigo = "comeco/ferro"
+pos = [6, 0]
+titulo = "Idade do ferro"
+sub = "E do cobre, que aqui presta"
+icone = "minecraft:iron_ingot"
+texto = """
+Quase tudo no pack começa com esses dois.
+
+Guarde também o estanho, o chumbo e o zinco que aparecer. Agora parece lixo, no Ato 2 é ouro.
+"""
+tarefas = ["minecraft:iron_ingot*16", "minecraft:copper_ingot*16"]
+premios = ["minecraft:coal*16", "xp:50"]
+depois = ["arvore"]
+
+[[quest]]
+id = "mochila"
+antigo = "comeco/mochila"
+pos = [8, -1.8]
+titulo = "Mochila nas costas"
+sub = "27 espaços a mais, de graça"
+icone = "travelersbackpack:standard"
+texto = """
+Vista a mochila e abra com {key.travelersbackpack.inventory}. Para vestir, segure ela e clique com o direito.
+
+Ela tem espaço para melhorias do lado direito: ímã, bancada, fornalha e por aí vai.
+As mochilas de bicho e de bloco têm poder. A do Blaze, por exemplo, tira o dano de queda.
+
+Os detalhes estão em [[base/mochila2|Armazenamento]].
+"""
+tarefas = ["tem:#travelersbackpack:custom_travelers_backpack|Tenha uma mochila|travelersbackpack:standard"]
+premios = ["travelersbackpack:blank_upgrade*2", "xp:50"]
+depois = ["ferro"]
+
+[[quest]]
+id = "armadura"
+pos = [8, 0]
+titulo = "Vestido para apanhar"
+sub = "Conjunto completo de ferro, ou melhor"
+icone = "minecraft:iron_chestplate"
+texto = """
+As dungeons daqui são bem maiores que as normais. De couro você não passa da porta.
+
+Repare que cada peça feita vem com uma **qualidade** no nome. É sorte, e sempre ajuda. Dá para tentar de novo depois, em [[equipar/qualidade|Equipamento]].
+"""
+tarefas = [
+ "tem:minecraft:iron_helmet,minecraft:diamond_helmet,minecraft:netherite_helmet|Capacete de ferro ou melhor|minecraft:iron_helmet",
+ "tem:minecraft:iron_chestplate,minecraft:diamond_chestplate,minecraft:netherite_chestplate|Peitoral de ferro ou melhor|minecraft:iron_chestplate",
+ "tem:minecraft:iron_leggings,minecraft:diamond_leggings,minecraft:netherite_leggings|Calça de ferro ou melhor|minecraft:iron_leggings",
+ "tem:minecraft:iron_boots,minecraft:diamond_boots,minecraft:netherite_boots|Botas de ferro ou melhor|minecraft:iron_boots",
+]
+premios = ["minecraft:shield", "minecraft:golden_apple", "xp:80"]
+depois = ["ferro"]
+
+[[quest]]
+id = "waystone"
+antigo = "comeco/waystone"
+pos = [8, 1.8]
+titulo = "Pedra que teleporta"
+sub = "A maioria das vilas tem uma"
+icone = "fwaystones:waystone"
+texto = """
+Clique em uma waystone para descobrir ela. Depois, de qualquer waystone você vai para todas as que já descobriu, por 1 nível de XP.
+
+Leve uma para a base: a receita pede [fwaystones:abyss_watcher], esmeralda e obsidiana.
+"""
+tarefas = ["usar:#fwaystones:waystones|Use uma waystone|fwaystones:waystone"]
+premios = ["minecraft:ender_pearl*2", "xp:50"]
+depois = ["ferro"]
+
+[[quest]]
+id = "bau"
+antigo = "aventura/bau"
+pos = [10, 1.8]
+titulo = "Cada um com seu baú"
+sub = "Não precisa correr na frente do amigo"
+icone = "lootr:lootr_chest"
+texto = """
+Baú de estrutura é individual. Vocês dois abrem o mesmo baú e **cada um acha um loot diferente**.
+
+Então chame todo mundo antes de sair abrindo. E não quebre o baú: quem vier depois também tem direito.
+"""
+tarefas = ["adv:lootr:1chest|Abra um baú de estrutura|lootr:lootr_chest"]
+premios = ["minecraft:iron_nugget*32", "xp:50"]
+depois = ["armadura", "waystone"]
+qualquer = true
+
+[[quest]]
+id = "dungeon"
+antigo = "aventura/mina"
+pos = [10, 0]
+titulo = "Primeira dungeon"
+sub = "Zumbi, esqueleto ou aranha, você escolhe"
+icone = "minecraft:mossy_cobblestone"
+texto = """
+As salas de spawner viraram dungeons de verdade, com corredor, armadilha e bem mais baú.
+
+* Leve tocha, bloco e comida. Muita tocha.
+* Quebre o spawner por último se quiser XP, primeiro se quiser viver.
+* Volte com a mochila vazia, não com ela cheia de terra.
+"""
+tarefas = ["struct:#betterdungeons:better_dungeons|Entre em uma dungeon"]
+premios = ["minecraft:golden_apple", "xp:100"]
+depois = ["armadura"]
+
+[[quest]]
+id = "diamante"
+pos = [10, -1.8]
+titulo = "Azul é a cor mais bonita"
+sub = "Fundo, muito fundo"
+icone = "minecraft:diamond"
+texto = """
+Diamante aparece mais perto do fundo do mundo. Desça até o Y negativo e abra túnel.
+
+Com o encantamento Vein Mining, o veio inteiro quebra de uma vez. Ele sai na mesa, em livro e em baú.
+"""
+tarefas = ["minecraft:diamond*5"]
+premios = ["minecraft:obsidian*4", "xp:80"]
+depois = ["armadura", "mochila"]
+
+[[quest]]
+id = "marco"
+tipo = "marco"
+pos = [13, 0]
+titulo = "Sobrevivente"
+sub = "Fim do Ato 1"
+icone = "minecraft:totem_of_undying"
+texto = """
+Você come, dorme, viaja e bate em zumbi. Já é mais do que muita gente.
+
+Falta uma coisa: parar de fazer tudo na mão. O [[ato2|Ato 2]] resolve.
+"""
+tarefas = ["stat:minecraft:mob_kills*50|Mate 50 mobs, contando os de antes|minecraft:iron_sword"]
+premios = ["escolha:marco1", "caixa:ato1", "xp:200"]
+depois = ["dungeon", "diamante", "bau"]

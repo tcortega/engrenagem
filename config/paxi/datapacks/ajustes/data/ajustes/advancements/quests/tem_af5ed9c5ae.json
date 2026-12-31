@@ -1,0 +1,44 @@
+{
+ "criteria": {
+  "n36": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "powah:reactor_starter",
+       "powah:reactor_basic",
+       "powah:reactor_hardened",
+       "powah:reactor_blazing",
+       "powah:reactor_niotic"
+      ],
+      "count": {
+       "min": 36
+      }
+     }
+    ]
+   }
+  },
+  "n4": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "create:steam_engine"
+      ],
+      "count": {
+       "min": 4
+      }
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "n36",
+   "n4"
+  ]
+ ]
+}

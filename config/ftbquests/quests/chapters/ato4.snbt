@@ -1,0 +1,199 @@
+{
+autofocus_id: "7377CF1565F0EBFA"
+default_quest_shape: ""
+filename: "ato4"
+group: "2E649695A763555F"
+icon: "ae2:controller"
+id: "5A74A3A9B6AB535C"
+images: [
+{ height: 1.0d, image: "engrenagem:textures/quests/ato4.png", order: -1, rotation: 0.0d, width: 8.9259d, x: 5.25d, y: -3.4d }
+]
+order_index: 3
+quest_links: [
+
+]
+quests: [
+{
+id: "30A2B97DDA4BCAD4"
+title: "Caiu do céu"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Meteorito, a porta do AE2"
+description: [
+"O Applied Energistics troca todos os seus baús por um terminal com busca. E depois ele fabrica as coisas para você."
+""
+"Começa com um meteorito: dentro dele estão as quatro prensas. A bússola carregada aponta para o mais perto."
+"[\"\", \"O caminho todo está na aba \", {\"text\": \"Applied Energistics\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1081222EC66CD764\"}}, \".\"]"
+]
+icon: "ae2:meteorite_compass"
+dependencies: ["4FE4DDD8192044E8"]
+tasks: [
+{ id: "4B0013979F319590", type: "item", item: "ae2:logic_processor_press" }
+{ id: "260265E4CB65CE88", type: "item", item: "ae2:calculation_processor_press" }
+{ id: "5346628C790F9852", type: "item", item: "ae2:engineering_processor_press" }
+{ id: "73A4EF7010DC1FF5", type: "item", item: "ae2:silicon_press" }
+]
+rewards: [
+{ id: "3194E98C6A0D8671", type: "item", item: "ae2:certus_quartz_crystal", count: 16 }
+{ id: "6109AC75D30FB2E9", type: "xp", xp: 200 }
+]
+}
+{
+id: "03BCBA41C2402545"
+title: "Tudo em uma tela"
+x: 2.5d
+y: 0.0d
+description: [
+"Energia, um drive, uma célula e um terminal. É só isso para a primeira rede."
+""
+"Depois encoste um Storage Bus no controlador de gavetas e o que está lá aparece junto."
+]
+icon: "ae2:crafting_terminal"
+dependencies: ["30A2B97DDA4BCAD4"]
+tasks: [
+{ id: "745170E8A95CC984", type: "item", item: "ae2:drive" }
+{ id: "5F96291C61ECA706", type: "advancement", advancement: "ajustes:quests/tem_4df1d689c3", criterion: "", title: "Tenha um terminal de fabricação", icon: "ae2:crafting_terminal" }
+]
+rewards: [
+{ id: "040DF89494F432C4", type: "item", item: "ae2:fluix_glass_cable", count: 16 }
+{ id: "1B52F96CB8A83891", type: "xp", xp: 250 }
+]
+}
+{
+id: "58C07F5EB5113A27"
+title: "Mob por encomenda"
+x: 2.5d
+y: -2.0d
+description: [
+"Um spawner, umas placas que empurram e espinho no fim. Você fica olhando."
+""
+"[\"\", \"O projeto completo está em \", {\"text\": \"Farm de mobs\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"48CF701F30AD11D3\"}}, \".\"]"
+]
+icon: "spikyspikes:diamond_spike"
+dependencies: ["30A2B97DDA4BCAD4"]
+tasks: [
+{ id: "1FC68CA31D400789", type: "advancement", advancement: "ajustes:quests/tem_269d2048aa", criterion: "", title: "Tenha espinhos de ferro ou melhor", icon: "spikyspikes:diamond_spike" }
+]
+rewards: [
+{ id: "5AA895F7071BB8E8", type: "item", item: "darkutils:vector_plate", count: 8 }
+{ id: "2E19365A701E8661", type: "xp", xp: 200 }
+]
+}
+{
+id: "376DAACE80B0DAC4"
+title: "Energia de gente grande"
+x: 2.5d
+y: 2.0d
+subtitle: "Reator ou motor a vapor"
+description: [
+"O gerador a carvão já não dá conta. Dois jeitos bons:"
+""
+"[\"\", \"* \", {\"text\": \"Reator do Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3A2C5D9F0FC2A36C\"}}, \": 36 blocos, urânio e água.\"]"
+"[\"\", \"* \", {\"text\": \"Motor a vapor do Create\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"22D305A013FEF550\"}}, \": caldeira, fogo e muito latão.\"]"
+]
+icon: "powah:reactor_starter"
+dependencies: ["30A2B97DDA4BCAD4"]
+tasks: [
+{ id: "178070E1C6A1FC92", type: "advancement", advancement: "ajustes:quests/tem_af5ed9c5ae", criterion: "", title: "36 blocos de reator ou 4 motores a vapor", icon: "powah:reactor_starter" }
+]
+rewards: [
+{ id: "3B4985A5C9C115ED", type: "item", item: "powah:uraninite", count: 8 }
+{ id: "535DBBB86377D7BB", type: "xp", xp: 250 }
+]
+}
+{
+id: "12BFD4599F572342"
+title: "Alto-forno de verdade"
+x: 5.0d
+y: 2.0d
+description: [
+"Aço, titânio, tungstênio. Tudo que é bom daqui para frente passa por ele."
+""
+"[\"\", \"É uma estrutura de vários blocos, e a máquina mostra onde vai cada um. Veja em \", {\"text\": \"Tech Reborn\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7FA1F381470ABD91\"}}, \".\"]"
+]
+icon: "techreborn:industrial_blast_furnace"
+dependencies: ["376DAACE80B0DAC4"]
+tasks: [
+{ id: "196B928C2F3EF5D9", type: "item", item: "techreborn:steel_ingot", count: 16L }
+]
+rewards: [
+{ id: "786D4C567BC8720B", type: "item", item: "techreborn:advanced_circuit", count: 4 }
+{ id: "73CDB87EDF2537C0", type: "xp", xp: 250 }
+]
+}
+{
+id: "7377CF1565F0EBFA"
+title: "Faz para mim"
+x: 5.0d
+y: 0.0d
+subtitle: "A rede aprende receitas"
+description: [
+"Você grava a receita uma vez. Depois clica no item e pede quantos quer."
+""
+"Precisa de: molde gravado, Pattern Provider, Molecular Assembler encostado nele e um Crafting Storage."
+]
+icon: "ae2:molecular_assembler"
+dependencies: ["03BCBA41C2402545"]
+tasks: [
+{ id: "300B0FE67D506A0E", type: "item", item: "ae2:pattern_provider" }
+{ id: "627A588CBFAF925D", type: "item", item: "ae2:molecular_assembler" }
+{ id: "66B7D2363741361A", type: "advancement", advancement: "ajustes:quests/tem_d7bf1b9d78", criterion: "", title: "Tenha um Crafting Storage", icon: "ae2:1k_crafting_storage" }
+]
+rewards: [
+{ id: "419E0B219B5F65EC", type: "item", item: "ae2:blank_pattern", count: 16 }
+{ id: "0012F35D06A743C6", type: "xp", xp: 300 }
+]
+}
+{
+id: "17B91C5B9F14DEC6"
+title: "Nunca mais acaba"
+x: 7.5d
+y: 0.0d
+subtitle: "Estoque mínimo automático"
+description: [
+"Diga ao ME Requester \"quero sempre 64 disto\". Quando baixar, ele manda fazer."
+""
+"Ótimos candidatos: processadores, cabo, tocha e vidro."
+]
+icon: "merequester:requester"
+dependencies: ["7377CF1565F0EBFA"]
+tasks: [
+{ id: "7A82688CF0486BC2", type: "item", item: "merequester:requester" }
+]
+rewards: [
+{ id: "65CC5CB78935A6A3", type: "item", item: "ae2:engineering_processor", count: 8 }
+{ id: "7FCDC2FC7A47A233", type: "xp", xp: 250 }
+]
+}
+{
+id: "224E682C0CF412B2"
+title: "Olha, sem as mãos"
+x: 10.5d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Fim do Ato 4"
+description: [
+"Peça algo grande para a rede, vá pegar um café e volte com ele pronto. Isso é o Ato 4."
+""
+"[\"\", \"Sobrou só o mais difícil. O \", {\"text\": \"Ato 5\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2924B38CEAC3EF22\"}}, \" tem dragão.\"]"
+]
+icon: "ae2:crafting_accelerator"
+dependencies: ["17B91C5B9F14DEC6", "58C07F5EB5113A27", "12BFD4599F572342"]
+tasks: [
+{ id: "22F6931A91E0A2D1", type: "item", item: "ae2:item_storage_cell_16k" }
+{ id: "798647BA2FDBB19A", type: "item", item: "ae2:controller" }
+{ id: "2E248F202BF4E1AA", type: "item", item: "ae2:crafting_accelerator" }
+]
+rewards: [
+{ id: "089FAD296583FB7B", type: "choice", table_id: 6395786473760724849L, exclude_from_claim_all: true }
+{ id: "6CCC57A1DBF0C20D", type: "random", table_id: 5297893739855050451L }
+{ id: "15087DB04FF70B7D", type: "xp", xp: 800 }
+]
+}
+]
+subtitle: ["Se você ainda faz na mão, está fazendo errado"]
+title: "&64. &fAutomatizar tudo"
+}

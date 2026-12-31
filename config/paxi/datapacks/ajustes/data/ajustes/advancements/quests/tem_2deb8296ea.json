@@ -1,0 +1,33 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "travelersbackpack:spider",
+       "travelersbackpack:blaze",
+       "travelersbackpack:bat",
+       "travelersbackpack:squid",
+       "travelersbackpack:ghast",
+       "travelersbackpack:magma_cube",
+       "travelersbackpack:lapis",
+       "travelersbackpack:enderman",
+       "travelersbackpack:creeper",
+       "travelersbackpack:cactus",
+       "travelersbackpack:bee",
+       "travelersbackpack:ocelot",
+       "travelersbackpack:cow",
+       "travelersbackpack:chicken",
+       "travelersbackpack:pumpkin",
+       "travelersbackpack:cake",
+       "travelersbackpack:dragon",
+       "travelersbackpack:wither"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

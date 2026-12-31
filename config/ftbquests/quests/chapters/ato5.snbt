@@ -1,0 +1,200 @@
+{
+autofocus_id: "4B1CF75FE3C81395"
+default_quest_shape: ""
+filename: "ato5"
+group: "2E649695A763555F"
+icon: "minecraft:dragon_head"
+id: "2924B38CEAC3EF22"
+images: [
+{ height: 1.0d, image: "engrenagem:textures/quests/ato5.png", order: -1, rotation: 0.0d, width: 4.2593d, x: 5.25d, y: -3.4d }
+]
+order_index: 4
+quest_links: [
+
+]
+quests: [
+{
+id: "283A6552C302D28B"
+title: "Doze olhos diferentes"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "O olho comum não abre mais o portal"
+description: [
+"[\"\", \"Existem \", {\"text\": \"16 olhos\", \"color\": \"yellow\"}, \" pelo mundo e o portal pede 12 diferentes.\"]"
+"Uns estão em baú de estrutura, outros caem de mob, e tem os que se fabricam ou compram."
+""
+"[\"\", \"Jogue qualquer um para achar a fortaleza. A lista com a origem de cada um está em \", {\"text\": \"Coleções\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"665F400EB66BAD24\"}}, \".\"]"
+""
+"Divida com a turma: cada um caça uns, e no fim junta."
+]
+icon: "endrem:old_eye"
+dependencies: ["224E682C0CF412B2"]
+tasks: [
+{ id: "735719C8E81957B9", type: "advancement", advancement: "minecraft:story/follow_ender_eye", criterion: "", title: "Entre na fortaleza do portal", icon: "minecraft:end_portal_frame" }
+]
+rewards: [
+{ id: "5520507F451C46AA", type: "item", item: "minecraft:ender_pearl", count: 8 }
+{ id: "13CE304F9C7B6E48", type: "xp", xp: 500 }
+]
+}
+{
+id: "79332B66A00748B9"
+title: "Três cabeças"
+x: 2.5d
+y: -2.0d
+subtitle: "Luta embaixo da terra, por favor"
+description: [
+"[\"\", \"Longe da base. \", {\"text\": \"Muito\", \"color\": \"yellow\"}, \" longe da base.\"]"
+""
+"Lutar em túnel estreito impede ele de voar. Com metade da vida ele fica imune a flecha, então vá de espada."
+"A estrela dele vira farol, olho do Wither e melhoria do AE2 e do Powah."
+]
+icon: "minecraft:wither_skeleton_skull"
+dependencies: ["283A6552C302D28B"]
+tasks: [
+{ id: "34995FF48D1BFF64", type: "kill", entity: "minecraft:wither", value: 1L }
+]
+rewards: [
+{ id: "630B7B6B9929D876", type: "item", item: "minecraft:netherite_scrap", count: 2 }
+{ id: "35E6ADD6BA13E369", type: "xp", xp: 600 }
+]
+}
+{
+id: "70838A7F2B36AB83"
+title: "Mesa no nível 100"
+x: 2.5d
+y: 2.0d
+subtitle: "O máximo que existe"
+description: [
+"Eterna 50, que é o topo. Precisa das estantes do End ou das de sculk."
+""
+"[\"\", \"Os números de cada estante estão em \", {\"text\": \"Encantamentos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3D5D4E62DFC0BF8B\"}}, \".\"]"
+]
+icon: "zenith:draconic_endshelf"
+dependencies: ["7BA7F7A97234EE56"]
+tasks: [
+{ id: "6287DBEC6AF54BD7", type: "advancement", advancement: "zenith:enchanting/100ench", criterion: "", title: "Encante no nível 100", icon: "minecraft:enchanting_table" }
+]
+rewards: [
+{ id: "64210596691A250E", type: "item", item: "minecraft:experience_bottle", count: 48 }
+{ id: "3B8EAA87EE4A1DA6", type: "xp", xp: 500 }
+]
+}
+{
+id: "7BA7F7A97234EE56"
+title: "O dragão"
+x: 2.5d
+y: 0.0d
+subtitle: "Mudou de casa e de humor"
+description: [
+"[\"\", \"A ilha central é outra. Tem uma torre no meio, e o dragão \", {\"text\": \"só aparece quando alguém chega perto dela\", \"color\": \"yellow\"}, \".\"]"
+""
+"Quebre os cristais primeiro. Leve blocos, arco e algo contra queda."
+"Mochila de Blaze nas costas tira o dano de queda. É aqui que ela se paga."
+]
+icon: "minecraft:dragon_egg"
+dependencies: ["283A6552C302D28B"]
+tasks: [
+{ id: "38DAA1DC08C644E6", type: "advancement", advancement: "minecraft:end/kill_dragon", criterion: "", title: "Mate o dragão", icon: "minecraft:dragon_head" }
+]
+rewards: [
+{ id: "49C5B790D0C4F86C", type: "item", item: "minecraft:shulker_shell", count: 2 }
+{ id: "5C7BAB92DB7E5801", type: "xp", xp: 1000 }
+]
+}
+{
+id: "590A5F510DB031E8"
+title: "Não faça barulho"
+x: 5.0d
+y: -2.0d
+subtitle: "Ou faça, e aguente"
+description: [
+"O Warden bate mais forte que o dragão. Ele aparece na Cidade Ancestral depois de alguns gritos do sculk."
+""
+"Ele solta o tentáculo que faz as estantes de sculk, as melhores que existem."
+]
+icon: "minecraft:sculk_shrieker"
+dependencies: ["79332B66A00748B9"]
+tasks: [
+{ id: "6352AB72145BF010", type: "kill", entity: "minecraft:warden", value: 1L }
+]
+rewards: [
+{ id: "4DF73423D92655C6", type: "item", item: "minecraft:echo_shard", count: 4 }
+{ id: "2F4959693721BF07", type: "xp", xp: 800 }
+]
+}
+{
+id: "4B1CF75FE3C81395"
+title: "Armadura Quântica"
+x: 5.0d
+y: 0.0d
+subtitle: "Voar, correr, não morrer"
+description: [
+"[\"\", \"O fim da linha do Tech Reborn. O peitoral \", {\"text\": \"voa\", \"color\": \"yellow\"}, \".\"]"
+""
+"Ela funciona com energia. Sem carga, é uma fantasia cara. Um Player Transmitter do Powah carrega ela à distância."
+]
+icon: "techreborn:quantum_chestplate"
+dependencies: ["7BA7F7A97234EE56"]
+tasks: [
+{ id: "54A479A367BCC0C4", type: "item", item: "techreborn:quantum_chestplate" }
+]
+rewards: [
+{ id: "2E18216D3D441CDF", type: "xp", xp: 1500 }
+]
+}
+{
+id: "6984367BE2E8F5DD"
+title: "Zerou"
+x: 7.5d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Fim do Ato 5"
+description: [
+"Dragão, Wither, Warden, mesa no máximo e armadura voadora."
+""
+"Não tem mais nada no mundo que assuste você. Fora o preço da conta de luz."
+]
+icon: "minecraft:nether_star"
+dependencies: ["590A5F510DB031E8", "4B1CF75FE3C81395", "70838A7F2B36AB83"]
+tasks: [
+{ id: "244B6DAEFEB9A4D6", type: "checkmark", title: "Fim de jogo" }
+]
+rewards: [
+{ id: "4628EB721F4631E7", type: "choice", table_id: 3197169331534902502L, exclude_from_claim_all: true }
+{ id: "52976A599DB20853", type: "random", table_id: 4139504737566765873L }
+{ id: "7A8AE8FF09F74D97", type: "xp", xp: 2000 }
+]
+}
+{
+id: "696FAB289A1A103A"
+title: "A Engrenagem"
+x: 10.5d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Os cinco atos, completos"
+description: [
+"Você começou com dez pães e uma espada de madeira."
+""
+"[\"\", \"Guarde o troféu em um lugar bonito. E depois vá ver as \", {\"text\": \"secretas\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"56F04F29A81736E4\"}}, \", os \", {\"text\": \"projetos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"114CA4240E10AF03\"}}, \" e as \", {\"text\": \"coleções\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"665F400EB66BAD24\"}}, \", porque o mundo continua.\"]"
+""
+"[\"\", {\"text\": \"Obrigado por jogar.\", \"color\": \"yellow\"}]"
+]
+icon: "create:cogwheel"
+dependencies: ["6984367BE2E8F5DD", "5175D63FA92F9939", "5AD461F579C99EB8", "4FE4DDD8192044E8", "224E682C0CF412B2"]
+tasks: [
+{ id: "1C1E948A0C4E536D", type: "checkmark", title: "Pegar o troféu" }
+]
+rewards: [
+{ id: "7944C24949827F88", type: "item", item: "minecraft:beacon" }
+{ id: "05640228BCD98F6D", type: "item", item: "minecraft:enchanted_golden_apple", count: 2 }
+]
+}
+]
+subtitle: ["Tudo que você aprendeu, de uma vez"]
+title: "&65. &fO fim"
+}

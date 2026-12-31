@@ -41,6 +41,11 @@ jobs:
           python3 tools/instancia-prism.py
           python3 tools/site.py dist/site
           python3 tools/so-o-pack.py dist/site "dist/engrenagem-$V.mrpack" "dist/engrenagem-server-$V.zip"
+      - name: Conferir o livro de quests contra os jars
+        run: |
+          curl -fsS --retry 3 -o "$RUNNER_TEMP/minecraft.jar" https://piston-data.mojang.com/v1/objects/0c3ec587af28e5a785c0b4a7b8a30f9a8f78f838/client.jar
+          echo "56b71336d2b4fdffd197f56595b0da93e32a946f78f382a299b8f4b92758bb0f  $RUNNER_TEMP/minecraft.jar" | sha256sum -c
+          python3 tools/quests.py --conferir dist/server/mods/*.jar "$RUNNER_TEMP/minecraft.jar"
       - name: Testar o deploy contra um painel de mentira
         run: python3 tools/teste/deploy.py
       - name: Testar o atualizador dos jogadores
@@ -55,7 +60,10 @@ jobs:
             sleep 1
           done
           grep 'Done (' "$RUNNER_TEMP/servidor.log" || { tail -60 "$RUNNER_TEMP/servidor.log"; exit 1; }
+          # um id errado derruba o livro inteiro, e o log nao avisa
+          python3 tools/teste/rcon.py "ftbquests reload" | tee /dev/stderr | grep -q 'reloaded from file' || livro=ruim
           python3 tools/teste/rcon.py list stop
+          [ "${livro:-}" != ruim ]
           wait
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with: { name: servidor, path: dist/servidor.json, retention-days: 7 }

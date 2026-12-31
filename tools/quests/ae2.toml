@@ -1,0 +1,273 @@
+titulo = "Applied Energistics 2"
+icone = "ae2:controller"
+foco = "rede"
+sub = ["Todos os baús em uma tela. E depois a tela faz os itens"]
+
+[[faixa]]
+arquivo = "cristal"
+texto = "Cristais e prensas"
+pos = [2, -3.8]
+altura = 0.9
+
+[[faixa]]
+arquivo = "rede"
+texto = "A rede"
+pos = [10, -3.8]
+altura = 0.9
+
+[[faixa]]
+arquivo = "autocraft"
+texto = "Autocraft"
+pos = [6.0, 5.3]
+altura = 0.9
+
+[[quest]]
+id = "certus"
+antigo = "ae2/certus"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Siga a bússola"
+sub = "Existe um meteorito perto de você"
+icone = "ae2:meteorite_compass"
+texto = """
+O AE2 guarda tudo digitalmente, com busca, e fabrica por conta própria. É o melhor mod de base que existe.
+
+Ligue energia no [ae2:charger|Carregador] e coloque uma **bússola** nele. Ela passa a apontar para o meteorito mais próximo.
+
+Dúvida em qualquer item do AE2? Segure {key.ae2.guide} em cima dele.
+"""
+tarefas = ["ae2:charger", "ae2:meteorite_compass"]
+premios = ["minecraft:torch*32", "xp:80"]
+
+[[quest]]
+id = "prensas"
+antigo = "ae2/prensas"
+pos = [2, 1]
+titulo = "As quatro prensas"
+icone = "ae2:logic_processor_press"
+texto = """
+No centro do meteorito tem um bloco diferente. Quebre ele e leve as prensas.
+
+Se faltar alguma, procure outro meteorito. Uma prensa se **copia** no Inscriber com um bloco de ferro, então o amigo não precisa achar as dele.
+"""
+tarefas = ["ae2:logic_processor_press", "ae2:calculation_processor_press", "ae2:engineering_processor_press", "ae2:silicon_press"]
+premios = ["ae2:sky_stone_block*16", "xp:200"]
+depois = ["certus"]
+
+[[quest]]
+id = "carregado"
+antigo = "ae2/carregado"
+pos = [2, -1]
+titulo = "Certus carregado"
+icone = "ae2:charged_certus_quartz_crystal"
+texto = """
+O cristal nasce nos blocos que brotam dentro do meteorito. **Não quebre o bloco que brota**, só os cristais já crescidos.
+
+Coloque o cristal no Carregador, e ele começa a brilhar.
+"""
+tarefas = ["ae2:charged_certus_quartz_crystal*4"]
+premios = ["ae2:certus_quartz_crystal*8", "xp:50"]
+depois = ["certus"]
+
+[[quest]]
+id = "crescer"
+tipo = "opcional"
+pos = [2, -2.4]
+titulo = "Horta de cristal"
+icone = "ae2:growth_accelerator"
+texto = """
+Um bloco de certus que brota pode morar na sua base. O Acelerador de Crescimento encostado nele, com energia, faz os cristais nascerem bem mais rápido.
+"""
+tarefas = ["ae2:growth_accelerator"]
+premios = ["ae2:certus_quartz_crystal*16", "xp:120"]
+depois = ["carregado"]
+
+[[quest]]
+id = "fluix"
+antigo = "ae2/fluix"
+pos = [4, -1]
+titulo = "Fluix"
+sub = "Receita: jogar tudo na água"
+icone = "ae2:fluix_crystal"
+texto = """
+Jogue juntos na água: um certus **carregado**, um redstone e um quartzo do Nether. Espere um pouquinho e saem dois.
+
+Não é bancada, é uma poça mesmo.
+"""
+tarefas = ["ae2:fluix_crystal*8"]
+premios = ["minecraft:quartz*16", "xp:80"]
+depois = ["carregado"]
+
+[[quest]]
+id = "inscriber"
+antigo = "ae2/inscriber"
+pos = [4, 1]
+titulo = "Fábrica de processador"
+icone = "ae2:inscriber"
+texto = """
+Primeiro imprima: prensa em cima, material no meio. Lógica usa **ouro**, cálculo usa **certus**, engenharia usa **diamante**.
+Depois junte a impressão, redstone e silício impresso.
+
+Quatro Inscribers em linha resolvem a vida.
+"""
+tarefas = ["ae2:inscriber", "ae2:logic_processor*4"]
+premios = ["ae2:silicon*16", "xp:100"]
+depois = ["prensas"]
+
+[[quest]]
+id = "rede"
+antigo = "ae2/rede"
+pos = [7, 0]
+titulo = "Sua primeira rede"
+sub = "Quatro peças e um cabo"
+icone = "ae2:crafting_terminal"
+texto = """
+* [ae2:energy_acceptor|Receptor]: a energia entra aqui.
+* [ae2:drive|Unidade ME]: segura as células.
+* [ae2:item_storage_cell_1k|Célula]: o "HD".
+* [ae2:crafting_terminal|Terminal]: a tela, com bancada junto.
+
+Ligue tudo com cabo de fluix. Sem controlador, a rede aguenta **8 aparelhos**.
+"""
+tarefas = ["ae2:energy_acceptor", "ae2:drive", "ae2:item_storage_cell_1k", "ae2:crafting_terminal"]
+premios = ["ae2:fluix_glass_cable*16", "xp:250"]
+depois = ["fluix", "inscriber"]
+
+[[quest]]
+id = "bus"
+antigo = "ae2/bus"
+pos = [9, -1]
+titulo = "As gavetas entram na rede"
+icone = "ae2:storage_bus"
+texto = """
+Encoste um Storage Bus no **controlador de gavetas**. Tudo que está nelas aparece no terminal, sem gastar célula.
+
+Dica de ouro: deixe pedra, ferro e carvão nas gavetas, e as mil tralhas diferentes nas células. Uma célula só aceita **63 tipos** de item.
+"""
+tarefas = ["ae2:storage_bus"]
+premios = ["storagedrawers:upgrade_template*4", "xp:100"]
+depois = ["rede"]
+
+[[quest]]
+id = "controller"
+antigo = "ae2/controller"
+pos = [9, 1]
+titulo = "Controlador e canais"
+sub = "O assunto que assusta, em três linhas"
+icone = "ae2:controller"
+texto = """
+Cada aparelho gasta **um canal**.
+Cabo fino leva 8. Cabo denso leva 32.
+Cada face do controlador solta 32.
+
+Apareceu "sem canal"? Puxe outro cabo de outra face. É só isso mesmo.
+"""
+tarefas = ["ae2:controller"]
+premios = ["ae2:fluix_smart_cable*8", "xp:200"]
+depois = ["rede"]
+
+[[quest]]
+id = "wireless"
+antigo = "ae2/wireless"
+pos = [11, -1]
+titulo = "Terminal sem fio"
+icone = "ae2:wireless_crafting_terminal"
+texto = """
+Ligue ele à rede colocando no espaço do Ponto de Acesso. Abre com {key.ae2.wireless_terminal}.
+
+O alcance é pequeno no começo. Os reforços vão no Ponto de Acesso.
+"""
+tarefas = ["ae2:wireless_crafting_terminal", "ae2:wireless_access_point"]
+premios = ["ae2:wireless_booster*4", "xp:250"]
+depois = ["controller"]
+
+[[quest]]
+id = "64k"
+antigo = "ae2/64k"
+tipo = "opcional"
+pos = [11, 1]
+titulo = "Célula de 64k"
+sub = "Espaço não é mais problema"
+icone = "ae2:item_storage_cell_64k"
+texto = """
+Cabe muito mais, mas ainda são 63 tipos. Várias células menores às vezes valem mais que uma grande.
+"""
+tarefas = ["ae2:item_storage_cell_64k"]
+premios = ["xp:400"]
+depois = ["controller"]
+
+[[quest]]
+id = "infinito"
+tipo = "opcional"
+pos = [13, -1]
+titulo = "Sem limite de distância"
+icone = "ae2wtlib:quantum_bridge_card"
+texto = """
+Com esta carta no terminal e um anel quântico na base, ele funciona de **qualquer lugar**, até de outra dimensão.
+"""
+tarefas = ["ae2wtlib:quantum_bridge_card"]
+premios = ["minecraft:ender_pearl*8", "xp:500"]
+depois = ["wireless"]
+
+[[quest]]
+id = "autocraft"
+antigo = "ae2/autocraft"
+pos = [4, 7.5]
+titulo = "Ensine uma receita"
+icone = "ae2:pattern_provider"
+texto = """
+* Grave a receita em um **molde em branco**, no terminal de codificação.
+* Coloque o molde no Pattern Provider.
+* Encoste um Molecular Assembler nele.
+* O Crafting Storage é o cérebro: sem ele o pedido não começa.
+
+Depois é só clicar no item e dizer quantos.
+"""
+tarefas = ["ae2:pattern_encoding_terminal", "ae2:pattern_provider", "ae2:molecular_assembler", "tem:ae2:1k_crafting_storage,ae2:4k_crafting_storage,ae2:16k_crafting_storage,ae2:64k_crafting_storage,ae2:256k_crafting_storage|Um Crafting Storage|ae2:1k_crafting_storage"]
+premios = ["ae2:blank_pattern*16", "xp:300"]
+depois = ["controller"]
+sem_linha = true
+
+[[quest]]
+id = "maquina"
+antigo = "ae2/maquina"
+pos = [6, 7.5]
+titulo = "A rede usa suas máquinas"
+sub = "Tech Reborn, Create, todas"
+icone = "techreborn:alloy_smelter"
+texto = """
+Encoste o Pattern Provider na máquina e grave um molde de **processamento**, com o que entra e o que sai.
+
+O resultado precisa **voltar para a rede**. Um Import Bus na saída resolve. Esquecer isso trava o pedido para sempre.
+"""
+tarefas = ["ae2:import_bus", "ae2:pattern_provider*2"]
+premios = ["ae2:blank_pattern*16", "xp:300"]
+depois = ["autocraft"]
+
+[[quest]]
+id = "requester"
+antigo = "ae2/requester"
+pos = [8, 6.7]
+titulo = "Estoque mínimo"
+icone = "merequester:requester"
+texto = """
+Escolha o item, a quantidade que quer ter e o tamanho de cada pedido. Baixou, ele fabrica.
+
+Comece por processadores e cabos. Você nunca mais vai fazer um na mão.
+"""
+tarefas = ["merequester:requester"]
+premios = ["ae2:engineering_processor*4", "xp:250"]
+depois = ["maquina"]
+
+[[quest]]
+id = "rapido"
+tipo = "opcional"
+pos = [8, 8.3]
+titulo = "Vários ao mesmo tempo"
+icone = "ae2:crafting_accelerator"
+texto = """
+O Co-processador ao lado do Crafting Storage faz mais etapas de uma vez. E as cartas de aceleração vão dentro do Molecular Assembler.
+"""
+tarefas = ["ae2:crafting_accelerator*2", "ae2:speed_card*4"]
+premios = ["xp:250"]
+depois = ["maquina"]

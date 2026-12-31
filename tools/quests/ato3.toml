@@ -1,0 +1,158 @@
+titulo = "&63. &fFicar perigoso"
+icone = "minecraft:netherite_sword"
+foco = "gema"
+sub = ["Até agora o mob batia em você. Vamos inverter"]
+
+[[faixa]]
+arquivo = "ato3"
+texto = "Ato 3: Ficar perigoso"
+pos = [5.25, -3.4]
+altura = 1
+
+[[quest]]
+id = "nether"
+antigo = "aventura/nether"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Desça para o Nether"
+icone = "minecraft:netherrack"
+texto = """
+Você precisa de duas coisas de lá: **quartzo**, para o AE2, e **blaze**, para quase todo o resto.
+
+Leve uma peça de ouro na armadura para os piglins, e bloco para fechar buraco.
+O quartzo está em toda parte. O blaze só nasce na fortaleza. Mais em [[nether_end|Nether e End]].
+"""
+tarefas = ["dim:minecraft:the_nether", "minecraft:blaze_rod*6", "minecraft:quartz*32"]
+premios = ["minecraft:golden_apple*2", "xp:150"]
+depois = ["ato2/marco"]
+
+[[quest]]
+id = "mesa"
+pos = [2.5, -2]
+titulo = "Mesa no nível 60"
+sub = "O dobro do Minecraft normal"
+icone = "zenith:hellshelf"
+texto = """
+Estantes do Nether e do oceano passam do limite das comuns.
+
+Troque as 15 comuns por [zenith:hellshelf] ou [zenith:seashelf] e melhore. Passo a passo em [[encantar/hell|Encantamentos]].
+"""
+tarefas = ["adv:zenith:enchanting/60ench|Encante no nível 60|minecraft:enchanting_table"]
+premios = ["minecraft:experience_bottle*16", "minecraft:lapis_lazuli*24"]
+depois = ["nether"]
+
+[[quest]]
+id = "afixo"
+pos = [2.5, 0]
+titulo = "Item com nome estranho"
+sub = "Cor no nome quer dizer coisa boa"
+icone = "zenith:salvaging_table"
+texto = """
+Mob e baú às vezes dão equipamento com **raridade**: comum, incomum, raro, épico e mítico. Cada um traz bônus extras.
+
+Não serviu? A mesa de desmanche transforma em material. **Nunca jogue fora.**
+Tudo sobre isso em [[equipar|Equipamento]].
+"""
+tarefas = ["zenith:salvaging_table"]
+premios = ["zenith:common_material*8", "xp:120"]
+depois = ["nether"]
+
+[[quest]]
+id = "gema"
+pos = [5, 0]
+titulo = "Gema no soquete"
+icone = "zenith:gem_cutting_table"
+texto = """
+Gema dá bônus quando está encaixada em um item com **soquete**. A mesma gema faz coisas diferentes na espada, no peitoral e na picareta.
+
+Encaixe na bancada de ferraria. Leia a gema antes: ela diz o que faz em cada peça.
+"""
+tarefas = ["adv:zenith:affix/socket|Encaixe uma gema|zenith:gem_dust"]
+premios = ["zenith:gem_dust*6", "xp:150"]
+depois = ["afixo"]
+
+[[quest]]
+id = "reforja"
+pos = [5, 2]
+titulo = "Escolher a sorte"
+icone = "zenith:simple_reforging_table"
+texto = """
+A mesa de reforja põe raridade em um item comum, ou sorteia de novo a que ele tem.
+Você vê três opções antes de pagar.
+
+A mesa simples vai até **raro**. Já é um salto enorme.
+"""
+tarefas = ["zenith:simple_reforging_table"]
+premios = ["zenith:uncommon_material*4", "zenith:gem_dust*4", "xp:120"]
+depois = ["afixo", "diamante"]
+
+[[quest]]
+id = "diamante"
+pos = [2.5, 2]
+titulo = "Armadura de diamante"
+icone = "minecraft:diamond_chestplate"
+texto = """
+Peça de diamante com soquete e bônus é outra vida. Junte a melhor de cada tipo.
+
+Sem diamante? Vein Mining com Fortuna, lá embaixo.
+"""
+tarefas = [
+ "tem:minecraft:diamond_chestplate,minecraft:netherite_chestplate,techreborn:nano_chestplate|Peitoral de diamante ou melhor|minecraft:diamond_chestplate",
+ "tem:minecraft:diamond_leggings,minecraft:netherite_leggings,techreborn:nano_leggings|Calça de diamante ou melhor|minecraft:diamond_leggings",
+]
+premios = ["minecraft:diamond*2", "xp:120"]
+depois = ["nether"]
+
+[[quest]]
+id = "trim"
+pos = [5, -2]
+titulo = "Enfeite que funciona"
+sub = "Trim aqui não é só bonito"
+icone = "minecraft:sentry_armor_trim_smithing_template"
+texto = """
+O **material** do enfeite dá bônus de verdade. Ferro acelera a mineração, redstone acelera a corrida, ouro acalma piglin.
+
+Lista completa em [[equipar/trim|Equipamento]].
+"""
+tarefas = ["adv:minecraft:adventure/trim_with_any_armor_pattern|Ponha um trim em uma armadura|minecraft:sentry_armor_trim_smithing_template"]
+premios = ["minecraft:diamond*2", "xp:100"]
+depois = ["mesa"]
+
+[[quest]]
+id = "gigante"
+antigo = "aventura/gigante"
+pos = [7.5, 0]
+titulo = "Aquele castelo ali"
+sub = "Hora de bater na porta"
+icone = "minecraft:mossy_stone_bricks"
+texto = """
+Navio voador, forte, coliseu, palácio. São enormes, cheias de mob e com o melhor loot do mundo normal.
+
+* Vá em dupla.
+* Leve um [fwaystones:local_void|Vazio Local] para fugir.
+* Entre por cima quando der.
+
+A lista está em [[explorar|Exploração]].
+"""
+tarefas = ["struct:#ajustes:gigantes|Entre em uma estrutura gigante|minecraft:mossy_stone_bricks"]
+premios = ["minecraft:golden_apple*3", "xp:200"]
+depois = ["gema"]
+
+[[quest]]
+id = "marco"
+antigo = "aventura/boss"
+tipo = "marco"
+pos = [10.5, 0]
+titulo = "Caçador de chefe"
+sub = "Fim do Ato 3"
+icone = "minecraft:wither_skeleton_skull"
+texto = """
+Às vezes um **chefe errante** aparece por perto, com aviso na tela e um brilho que se vê de longe. Ele é um mob comum com vida, bônus e um item raro garantido.
+
+Eles nascem a céu aberto, e no Nether com mais frequência. Ande pelo mundo que um acha você.
+
+Depois dele, o [[ato4|Ato 4]]: a base trabalhando sozinha.
+"""
+tarefas = ["adv:zenith:affix/boss|Mate um chefe errante|minecraft:wither_skeleton_skull"]
+premios = ["escolha:marco3", "caixa:ato3", "xp:500"]
+depois = ["gigante", "trim", "reforja"]

@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "zenith:infused_hellshelf",
+       "zenith:infused_seashelf"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

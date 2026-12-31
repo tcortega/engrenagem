@@ -1,0 +1,162 @@
+titulo = "Bumblezone"
+icone = "the_bumblezone:honey_crystal"
+foco = "labirinto"
+sub = ["Uma dimensão dentro da colmeia. Sim, você leu certo"]
+
+[[faixa]]
+arquivo = "bumblezone"
+texto = "O mundo das abelhas"
+pos = [6.0, -2.4]
+altura = 0.9
+
+[[quest]]
+id = "entrar"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Entre na colmeia"
+sub = "Jogue uma pérola nela"
+icone = "minecraft:bee_nest"
+texto = """
+Jogue uma **pérola do End** em um ninho ou colmeia e você vai parar lá dentro. Um mundo inteiro de favo e mel.
+
+Para sair, caia no fundo ou suba até o teto. Ninguém morre com isso.
+
+Leve comida e **não leve fogo**.
+"""
+tarefas = ["adv:the_bumblezone:teleportation/teleport_to_bumblezone_pearl|Entre com uma pérola|minecraft:ender_pearl"]
+premios = ["minecraft:honey_bottle*4", "xp:150"]
+
+[[quest]]
+id = "ira"
+tipo = "dica"
+pos = [2, 1.4]
+titulo = "Não irrite as abelhas"
+sub = "Quebrou favo, pegou mel, arrumou briga"
+icone = "minecraft:bee_spawn_egg"
+texto = """
+Mexer no mel delas dá **Ira da Colmeia**, e aí vem o enxame.
+
+Alimente as abelhas e você ganha **Proteção da Colmeia**, e elas defendem você. Flor, garrafa de mel, água com açúcar: elas aceitam quase tudo que é doce.
+"""
+tarefas = ["adv:the_bumblezone:effects/getting_protection|Ganhe a proteção delas|minecraft:honey_bottle"]
+premios = ["minecraft:poppy*16", "xp:120"]
+depois = ["entrar"]
+
+[[quest]]
+id = "mel"
+pos = [2, -1]
+titulo = "Cristal de mel"
+icone = "the_bumblezone:honey_crystal_shards"
+texto = """
+Brilha, enfeita e vira escudo, bússola e canhão. Cresce nas cavernas de lá.
+"""
+tarefas = ["the_bumblezone:honey_crystal_shards*8"]
+premios = ["minecraft:honeycomb*16", "xp:80"]
+depois = ["entrar"]
+
+[[quest]]
+id = "lanca"
+pos = [4, -1]
+titulo = "Lança de Ferrão"
+sub = "Envenena de longe"
+icone = "the_bumblezone:stinger_spear"
+texto = """
+Um ferrão e dois gravetos. Dá para **arremessar** como tridente, e ela envenena.
+
+Aceita Veneno Potente e Neurotoxinas, que chega a paralisar.
+"""
+tarefas = ["the_bumblezone:stinger_spear"]
+premios = ["the_bumblezone:bee_stinger*8", "xp:120"]
+depois = ["mel"]
+
+[[quest]]
+id = "armadura"
+tipo = "opcional"
+pos = [4, 1.4]
+titulo = "Fantasia de abelha"
+sub = "Cada peça faz uma coisa"
+icone = "the_bumblezone:bumble_bee_chestplate_1"
+texto = """
+* **Peitoral:** voa um pouquinho.
+* **Botas:** agarram na parede.
+* **Calça:** junta pólen.
+* **Capacete:** enxerga abelhas de longe.
+
+Você fica ridículo. Vale a pena.
+"""
+tarefas = ["tem:the_bumblezone:bumble_bee_chestplate_1,the_bumblezone:bumble_bee_chestplate_2,the_bumblezone:honey_bee_leggings_1,the_bumblezone:honey_bee_leggings_2,the_bumblezone:carpenter_bee_boots_1,the_bumblezone:carpenter_bee_boots_2,the_bumblezone:stingless_bee_helmet_1,the_bumblezone:stingless_bee_helmet_2|Uma peça de abelha|the_bumblezone:bumble_bee_chestplate_1"]
+premios = ["minecraft:honey_block*8", "xp:200"]
+depois = ["ira"]
+
+[[quest]]
+id = "labirinto"
+pos = [6, 0]
+titulo = "Labirinto de Células"
+sub = "É aqui que está a próxima pista"
+icone = "the_bumblezone:honey_compass"
+texto = """
+A **Bússola de Mel** aponta para um labirinto. Entre com a Proteção da Colmeia ligada, senão vira picadinho.
+
+Nos casulos de mel lá dentro aparece uma bússola rara, que aponta para o **trono**.
+"""
+tarefas = ["adv:the_bumblezone:structures/enter_cell_maze|Entre no labirinto|the_bumblezone:honey_compass"]
+premios = ["minecraft:golden_apple*2", "xp:300"]
+depois = ["lanca", "ira"]
+
+[[quest]]
+id = "rainha"
+pos = [8, 0]
+titulo = "Diante da Rainha"
+sub = "Seja educado"
+icone = "minecraft:honey_block"
+texto = """
+Siga a bússola rara até o Pilar do Trono. Clique nela e ela faz **trocas**: coloque itens na mão e veja o que ela devolve.
+
+Ela também tem uma lista de pedidos, o Desejo da Rainha.
+"""
+tarefas = ["adv:the_bumblezone:the_queens_desire/the_beginning|Conheça a Rainha|minecraft:honey_block"]
+premios = ["the_bumblezone:royal_jelly_bottle*2", "xp:400"]
+depois = ["labirinto"]
+
+[[quest]]
+id = "besouro"
+tipo = "opcional"
+pos = [8, 1.8]
+titulo = "Abelhão de montaria"
+icone = "minecraft:saddle"
+texto = """
+O Beehemoth é um abelhão que dá para **domar e montar voando**. Use **baldes de mel** até ele gostar de você e coloque uma sela.
+"""
+tarefas = ["adv:the_bumblezone:beehemoth/tamed_beehemoth|Dome um Beehemoth|minecraft:saddle"]
+premios = ["minecraft:honey_bottle*16", "xp:300"]
+depois = ["rainha"]
+
+[[quest]]
+id = "desejo"
+pos = [10, 0]
+titulo = "O Desejo da Rainha"
+sub = "A maior missão do mod"
+icone = "the_bumblezone:essence_of_the_bees"
+texto = """
+São vários pedidos: criar abelha, beber mel, matar traça, atirar ferrão. Abra as conquistas com {key.advancements} e procure a aba dela.
+
+Cumpriu todos? Clique nela de novo. O prêmio é a **Essência das Abelhas**.
+"""
+tarefas = ["adv:the_bumblezone:the_queens_desire/journeys_end|Cumpra todos os desejos|the_bumblezone:essence_of_the_bees"]
+premios = ["minecraft:diamond*8", "xp:1500"]
+depois = ["rainha"]
+
+[[quest]]
+id = "santuario"
+pos = [12, 0]
+titulo = "Santuários Eternos"
+sub = "Seis provas, seis poderes"
+icone = "the_bumblezone:essence_raging"
+texto = """
+Com a Essência consumida, os santuários abrem para você. Cada cor é uma prova diferente, e cada uma dá uma essência com poder próprio.
+
+São difíceis, e as melhores lutas do pack.
+"""
+tarefas = ["adv:the_bumblezone:structures/enter_sempiternal_sanctum|Entre em um santuário|the_bumblezone:essence_raging"]
+premios = ["minecraft:enchanted_golden_apple", "xp:1500"]
+depois = ["desejo"]

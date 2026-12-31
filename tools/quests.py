@@ -1,165 +1,488 @@
 #!/usr/bin/env python3
-"""Gera config/ftbquests/quests. Fonte das quests: edite aqui, nao no SNBT.
-Quest: chave, x, y, titulo, texto, tarefas, recompensas, dependencias.
-Tarefa/recompensa: "mod:item", "mod:item*8", "xp:50", "ok:texto", "adv:id", "mob:id*3", "dim:id", "struct:id"."""
-import hashlib, json, re, shutil
+"""Gera o livro de quests a partir de tools/quests/*.toml. O formato esta em docs/quests.md.
+
+quests.py                          gera config/ftbquests/quests e as conquistas invisiveis
+quests.py --conferir <jars...>     confere itens, mobs, conquistas, nomes e teclas nos jars (mods e minecraft)
+quests.py --lista premios|textos   imprime tudo de uma vez, para revisar
+"""
+import hashlib, io, json, re, shutil, sys, tomllib, zipfile
 from pathlib import Path
 
-OUT = Path(__file__).resolve().parent.parent / "config/ftbquests/quests"
-NAME = re.search(r'^name = "(.*)"', (Path(__file__).parent.parent / "pack.toml").read_text(), re.M)[1]
+RAIZ = Path(__file__).resolve().parent.parent
+FONTE = RAIZ / "tools/quests"
+OUT = RAIZ / "config/ftbquests/quests"
+PACK = RAIZ / "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests"
+TITULOS = RAIZ / "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests"
 s = lambda v: json.dumps(v, ensure_ascii=False)
-qid = lambda k: f"{int(hashlib.sha256(k.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF:016X}"
+num = lambda k: int(hashlib.sha256(k.encode()).hexdigest()[:16], 16) & 0x7FFFFFFFFFFFFFFF
+qid = lambda k: f"{num(k):016X}"
 
-def entry(raw, key, reward):
-    kind, _, rest = raw.partition(":")
-    name, _, n = rest.partition("*")
-    f = {"id": s(qid(key))}
-    if kind == "xp":
-        f |= {"type": s("xp"), "xp": name}
-    elif kind == "ok":
-        f |= {"type": s("checkmark"), "title": s(rest)}
-    elif kind == "adv":
-        f |= {"type": s("advancement"), "advancement": s(name), "criterion": s("")}
-    elif kind == "mob":
-        f |= {"type": s("kill"), "entity": s(name), "value": f"{n or 1}L"}
-    elif kind == "dim":
-        f |= {"type": s("dimension"), "dimension": s(name)}
-    elif kind == "struct":
-        f |= {"type": s("structure"), "structure": s(name)}
+# aparencia por tipo de quest: forma e tamanho
+TIPOS = {"normal": ("", 1), "inicio": ("gear", 1.6), "marco": ("hexagon", 1.8), "dica": ("diamond", .9), "opcional": ("rsquare", .9),
+         "secreta": ("pentagon", 1), "contrato": ("octagon", 1.2), "projeto": ("gear", 1.5), "peca": ("rsquare", .8)}
+FALHAS = []
+
+
+def erro(onde, msg):
+    FALHAS.append(f"{onde}: {msg}")
+
+
+# ---------- leitura ----------
+
+def carregar():
+    ler = lambda f: tomllib.loads((FONTE / f).read_text())
+    livro = ler("livro.toml")
+    abas = {}
+    for nome in [a for g in livro["grupo"] for a in g["abas"]]:
+        if not (FONTE / f"{nome}.toml").exists():
+            erro(nome, "falta o arquivo da aba")
+            for g in livro["grupo"]:
+                g["abas"] = [a for a in g["abas"] if a != nome]
+            continue
+        aba = ler(f"{nome}.toml")
+        aba["nome"] = nome
+        for q in aba["quest"]:
+            q["aba"] = nome
+            q["chave"] = f"{nome}/{q['id']}"
+        abas[nome] = aba
+    return livro, abas, ler("premios.toml")["tabela"], ler("conquistas.toml")
+
+
+def ids(abas):
+    """chave atual -> chave que da o ID. Quest que mudou de aba guarda a chave antiga em `antigo`."""
+    return {q["chave"]: q.get("antigo", q["chave"]) for a in abas.values() for q in a["quest"]}
+
+
+# ---------- texto ----------
+
+MARCA = re.compile(r"\[\[([^|\]]+)\|([^\]]+)\]\]|\[([a-z0-9_]+:[a-z0-9_/.]+)(?:\|([^\]]+))?\]|\{([a-z0-9_.:]+)\}|\*\*(.+?)\*\*")
+NOMES = {}  # mod:item -> chave de traducao que nao segue o padrao
+CITADOS = {"item": {}, "tecla": {}}
+
+
+def nome_do(item, chaves=None):
+    if item in NOMES:
+        return NOMES[item]
+    ns, _, p = item.partition(":")
+    p = p.replace("/", ".")
+    if chaves is None:
+        return None
+    return next((k for k in (f"block.{ns}.{p}", f"item.{ns}.{p}", f"entity.{ns}.{p}") if k in chaves), None)
+
+
+def texto(t, onde, IDS):
+    """Uma linha do toml -> texto do FTB Quests. So vira JSON quando tem marca."""
+    if re.search("[\u2013\u2014]", t) or " - " in t:
+        erro(onde, f"traco no texto: {t[:60]}")
+    if not MARCA.search(t):
+        return t.replace("&", "\\&")
+    partes, fim = [""], 0
+    for m in MARCA.finditer(t):
+        if m.start() > fim:
+            partes.append(t[fim:m.start()])
+        alvo, rotulo, item, apelido, tecla, forte = m.groups()
+        if alvo:
+            if alvo in IDS:
+                alvo = qid(IDS[alvo])
+            elif "/" not in alvo and (FONTE / f"{alvo}.toml").exists():
+                alvo = qid(alvo)
+            else:
+                erro(onde, f"link para {alvo}, que nao existe")
+            partes.append({"text": rotulo, "color": "aqua", "underlined": True, "clickEvent": {"action": "change_page", "value": alvo}})
+        elif item:
+            CITADOS["item"].setdefault(item, onde)
+            if apelido:
+                partes.append({"text": apelido, "color": "gold"})
+            else:
+                partes.append({"translate": TRADUCAO.get(item, item), "color": "gold"})
+        elif tecla:
+            CITADOS["tecla"].setdefault(tecla, onde)
+            partes.append({"keybind": tecla, "color": "green"})
+        else:
+            partes.append({"text": forte, "color": "yellow"})
+        fim = m.end()
+    if fim < len(t):
+        partes.append(t[fim:])
+    return s(partes)
+
+
+# ---------- tarefas e premios ----------
+
+ESPECIAIS = ("xp", "ok", "adv", "feito", "tem", "usar", "mob", "dim", "struct", "bioma", "stat", "ver", "entrega", "escolha", "caixa", "time")
+CRITERIOS = {}  # conquistas invisiveis geradas
+
+
+def conquista(tipo, resto, onde, prontas):
+    if tipo == "feito":
+        if resto not in prontas:
+            erro(onde, f"conquista {resto} nao esta em conquistas.toml")
+            return "ajustes:quests/x"
+        if any(isinstance(c, dict) and "qualquer" in c for c in prontas[resto].values()):
+            erro(onde, f"em conquistas.toml, qualquer = true fica em [{resto}], nao no criterio")
+        CRITERIOS[resto] = {"criteria": {n: {"trigger": c["trigger"], "conditions": json.loads(c.get("conditions", "{}"))} for n, c in prontas[resto].items() if isinstance(c, dict)}}
+        if prontas[resto].get("qualquer"):
+            CRITERIOS[resto]["requirements"] = [list(CRITERIOS[resto]["criteria"])]
+        return f"ajustes:quests/{resto}"
+    nome = f"{tipo}_{hashlib.sha256(resto.encode()).hexdigest()[:10]}"
+    if tipo == "tem":  # cada quantidade vira um criterio, e basta um deles
+        grupos = {}
+        for parte in [resto] if resto.startswith("#") else resto.split(","):
+            item, _, n = parte.partition("*")
+            grupos.setdefault(n, []).append(item)
+        criterios = {}
+        for n, itens in grupos.items():
+            item = {"tag": itens[0][1:]} if itens[0].startswith("#") else {"items": itens}
+            criterios[f"n{n or 1}"] = {"trigger": "minecraft:inventory_changed", "conditions": {"items": [item | ({"count": {"min": int(n)}} if n else {})]}}
+        CRITERIOS[nome] = {"criteria": criterios} | ({"requirements": [list(criterios)]} if len(criterios) > 1 else {})
     else:
-        f |= {"type": s("item"), "item": s(f"{kind}:{name}")}
+        bloco = {"tag": resto[1:]} if resto.startswith("#") else {"blocks": resto.split(",")}
+        CRITERIOS[nome] = {"criteria": {"a": {"trigger": "minecraft:item_used_on_block",
+                                             "conditions": {"location": [{"condition": "minecraft:location_check", "predicate": {"block": bloco}}]}}}}
+    return f"ajustes:quests/{nome}"
+
+
+def item_snbt(item):
+    return s(item)
+
+
+def tarefa(bruto, chave, onde, prontas, IDS):
+    corpo, *extra = bruto.split("|")
+    tipo, _, resto = corpo.partition(":")
+    f = {"id": s(qid(chave))}
+    consome = tipo == "entrega"
+    if consome:
+        tipo, _, resto = resto.partition(":")
+    nome, _, n = resto.partition("*")
+    if consome or tipo not in ESPECIAIS:
+        f |= {"type": s("item"), "item": item_snbt(f"{tipo}:{nome}")}
         if n:
-            f["count"] = n if reward else f"{n}L"
+            f["count"] = f"{n}L"
+        if consome:
+            f["consume_items"] = "true"
+    elif tipo == "ok":
+        f |= {"type": s("checkmark"), "title": s(resto)}
+    elif tipo == "adv":
+        f |= {"type": s("advancement"), "advancement": s(resto), "criterion": s("")}
+    elif tipo in ("feito", "tem", "usar"):
+        f |= {"type": s("advancement"), "advancement": s(conquista(tipo, resto, onde, prontas)), "criterion": s("")}
+        if not extra:
+            erro(onde, f"{corpo} precisa de |titulo")
+    elif tipo == "mob":
+        f |= {"type": s("kill"), "entity": s(nome), "value": f"{n or 1}L"}
+    elif tipo == "dim":
+        f |= {"type": s("dimension"), "dimension": s(resto)}
+    elif tipo == "struct":
+        f |= {"type": s("structure"), "structure": s(resto)}
+    elif tipo == "bioma":
+        f |= {"type": s("biome"), "biome": s(resto)}
+    elif tipo == "stat":
+        f |= {"type": s("stat"), "stat": s(nome), "value": n or 1}
+    elif tipo == "ver":
+        f |= {"type": s("observation"), "observe_type": 1 if resto.startswith("#") else 0, "timer": "0L", "to_observe": s(resto.lstrip("#"))}
+    else:
+        erro(onde, f"tarefa desconhecida: {bruto}")
+    if extra:
+        f["title"] = s(texto(extra[0], onde, IDS))
+    if len(extra) > 1:
+        f["icon"] = item_snbt(extra[1])
     return "{ " + ", ".join(f"{k}: {v}" for k, v in f.items()) + " }"
 
-def quest(ch, q):
-    key, x, y, title, text, tasks, rewards, deps = q
-    k = f"{ch}/{key}"
-    f = {"id": s(qid(k)), "title": s(title), "x": f"{float(x)}d", "y": f"{float(y)}d"}
-    f["description"] = "[" + ", ".join(s(p) for p in text.split("\n")) + "]"
+
+def premio(bruto, chave, onde, tabelas):
+    f = {"id": s(qid(chave))} if chave else {}
+    if bruto.startswith("time:"):
+        f["team_reward"] = "true"
+        bruto = bruto[5:]
+    tipo, _, resto = bruto.partition(":")
+    nome, _, n = resto.partition("*")
+    if tipo == "xp":
+        f |= {"type": s("xp"), "xp": nome}
+    elif tipo in ("escolha", "caixa"):
+        if resto not in tabelas:
+            erro(onde, f"tabela {resto} nao existe")
+        f |= {"type": s("choice" if tipo == "escolha" else "random"), "table_id": f"{num('tabela/' + resto)}L"}
+        if tipo == "escolha":
+            f["exclude_from_claim_all"] = "true"
+    elif tipo in ESPECIAIS:
+        erro(onde, f"premio desconhecido: {bruto}")
+    else:
+        if chave:
+            f["type"] = s("item")
+        f["item"] = item_snbt(f"{tipo}:{nome}")
+        if n:
+            f["count"] = n
+    return f
+
+
+linha = lambda f: "{ " + ", ".join(f"{k}: {v}" for k, v in f.items()) + " }"
+
+
+# ---------- montagem ----------
+
+def quest(q, IDS, tabelas, prontas):
+    onde, base = q["chave"], IDS[q["chave"]]
+    forma, tam = TIPOS[q.get("tipo", "normal")]
+    forma, tam = q.get("forma", forma), q.get("tamanho", tam)
+    x, y = q["pos"]
+    f = {"id": s(qid(base)), "title": s(texto(q["titulo"], onde, IDS)), "x": f"{float(x)}d", "y": f"{float(y)}d"}
+    if forma:
+        f["shape"] = s(forma)
+    if tam != 1:
+        f["size"] = f"{float(tam)}d"
+    if q.get("sub"):
+        f["subtitle"] = s(texto(q["sub"], onde, IDS))
+    if q.get("texto"):
+        f["description"] = "[\n" + "\n".join(s("{@pagebreak}" if p == "---" else texto(p, onde, IDS)) for p in q["texto"].strip().split("\n")) + "\n]"
+    if q.get("icone"):
+        f["icon"] = item_snbt(q["icone"])
+    deps = [d if "/" in d else f"{q['aba']}/{d}" for d in q.get("depois", [])]
+    for d in deps:
+        if d not in IDS:
+            erro(onde, f"depende de {d}, que nao existe")
     if deps:
-        f["dependencies"] = "[" + ", ".join(s(qid(d if "/" in d else f"{ch}/{d}")) for d in deps) + "]"
-    f["tasks"] = "[\n" + "\n".join(entry(t, f"{k}/t{i}", False) for i, t in enumerate(tasks)) + "\n]"
-    f["rewards"] = "[\n" + "\n".join(entry(r, f"{k}/r{i}", True) for i, r in enumerate(rewards)) + "\n]"
+        f["dependencies"] = "[" + ", ".join(s(qid(IDS.get(d, d))) for d in deps) + "]"
+    if q.get("minimo"):  # bastam N das dependencias
+        f["min_required_dependencies"] = str(q["minimo"])
+    if q.get("qualquer"):  # basta uma das dependencias
+        f["dependency_requirement"] = s("one_completed")
+    if q.get("tipo") == "secreta":
+        f["invisible"] = "true"
+    if q.get("tipo") in ("opcional", "dica", "peca", "secreta"):
+        f["optional"] = "true"
+    if q.get("repete"):  # horas
+        f |= {"can_repeat": "true", "repeat_cooldown": int(q["repete"] * 3600)}
+        if any(not p.startswith("time:") for p in q.get("premios", [])):
+            erro(onde, "quest que repete so pode ter premio do time (time:), senao so o primeiro recebe")
+    if q.get("sem_linha"):
+        f["hide_dependency_lines"] = "true"
+    if q.get("travada"):  # so conta depois das dependencias
+        f["progression_mode"] = s("linear")
+    if q.get("some"):  # aparece quando as dependencias terminam
+        f["hide_until_deps_complete"] = "true"
+    f["tasks"] = "[\n" + "\n".join(tarefa(t, f"{base}/t{i}", onde, prontas, IDS) for i, t in enumerate(q["tarefas"])) + "\n]"
+    f["rewards"] = "[\n" + "\n".join(linha(premio(r, f"{base}/r{i}", onde, tabelas)) for i, r in enumerate(q.get("premios", []))) + "\n]"
     return "{\n" + "\n".join(f"{a}: {b}" for a, b in f.items()) + "\n}"
 
-CH = {}
-CH["comeco"] = ("Começo e Armazenamento", "minecraft:chest", [
- ("oi", 0, 0, "Bem-vindos!", "Abra o inventário: a lista à direita é o EMI, com todas as receitas.\nR mostra como fazer um item, U mostra onde ele é usado.\nCada aba deste livro é um assunto. Dá para seguir na ordem que quiser.\nJ abre este livro.", ["ok:Entendi"], ["minecraft:bread*8", "minecraft:torch*16"], []),
- ("ferro", 2, 0, "Primeiro ferro", "Quase tudo aqui começa com ferro e cobre. Guarde estanho e chumbo também.", ["minecraft:iron_ingot*16", "minecraft:copper_ingot*16"], ["xp:50"], ["oi"]),
- ("mochila", 2, -2, "Mochila", "A Standard Backpack abre com o botão direito. Vestida nas costas, abre com B.\nEla aceita upgrades de tamanho, coleta automática, ímã e bancada.", ["travelersbackpack:standard"], ["travelersbackpack:blank_upgrade*2", "xp:50"], ["oi"]),
- ("mochila2", 4, -2, "Mochila maior", "De 27 para 45 espaços, e o que está dentro fica.\nNa bancada de ferraria: couro, mochila e Iron Tier Upgrade, nessa ordem.\nDepois vêm ouro, diamante e netherite.", ["travelersbackpack:iron_tier_upgrade"], ["xp:80"], ["mochila", "ferro"]),
- ("ima", 6, -2, "Ímã", "Puxa os itens do chão para a mochila.", ["travelersbackpack:magnet_upgrade"], ["xp:80"], ["mochila2"]),
- ("bau", 4, 0, "Baú com upgrade", "Faça o Blank Chest Upgrade e depois o de cobre.\nAgache e clique com o direito em um baú já colocado: ele cresce e mantém os itens.\nBaú duplo se separa: faça uma metade de cada vez.", ["ironchests:copper_chest_upgrade"], ["ironchests:blank_chest_upgrade*2", "xp:50"], ["ferro"]),
- ("bau2", 6, 0, "Baú de ferro", "Os próximos níveis são ferro, ouro, diamante e obsidiana.", ["ironchests:iron_chest_upgrade"], ["xp:80"], ["bau"]),
- ("gaveta", 4, 2, "Gavetas", "Uma gaveta guarda muito de um item só. É perfeita para cobblestone e minério.\nClique com o botão direito para guardar e com o esquerdo para tirar.", ["storagedrawers:oak_full_drawers_1"], ["xp:50"], ["ferro"]),
- ("gaveta2", 6, 2, "Gaveta turbinada", "Os Storage Upgrades multiplicam a capacidade. O de cobre custa só 2 lingotes e um template.", ["storagedrawers:copper_storage_upgrade"], ["storagedrawers:upgrade_template*2", "xp:50"], ["gaveta"]),
- ("controle", 8, 2, "Drawer Controller", "Junta várias gavetas encostadas em um ponto só. Mais tarde, o AE2 consegue ler tudo por ele.", ["storagedrawers:controller"], ["xp:120"], ["gaveta2"]),
- ("waystone", 2, 2, "Waystone", "Ative waystones pelo mundo e viaje entre elas pagando 1 nível.\nVilas costumam ter uma. Dá para fazer a sua também.", ["ok:Ativei uma waystone"], ["minecraft:ender_pearl*2", "xp:50"], ["oi"]),
- ("veio", 0, 2, "Vein Mining", "O encantamento Vein Mining quebra o veio inteiro, ou a árvore inteira.\nFique em pé: agachado, quebra um bloco só.", ["ok:Entendi"], ["xp:30"], ["oi"]),
- ("morte", 0, -2, "Morreu?", "Seus itens ficam em um túmulo no lugar da morte. Volte lá e pegue de volta.", ["ok:Entendi"], ["minecraft:cooked_beef*8"], ["oi"]),
-])
-CH["techreborn"] = ("Tech Reborn", "techreborn:industrial_grinder", [
- ("treetap", 0, 0, "Seringueira", "Procure a Rubber Tree. Use o treetap nos pontos de resina do tronco para tirar sap.\nPlante algumas perto da base.", ["techreborn:treetap", "techreborn:sap*8"], ["techreborn:rubber_sapling*2", "xp:50"], []),
- ("borracha", 2, 0, "Borracha e cabos", "Asse o sap para virar borracha. Ela isola os cabos de cobre.", ["techreborn:rubber*6", "techreborn:insulated_copper_cable*3"], ["xp:50"], ["treetap"]),
- ("refinado", 2, 2, "Ferro refinado", "Asse o lingote de ferro mais uma vez. É a base das primeiras máquinas.", ["techreborn:refined_iron_ingot*8"], ["xp:50"], []),
- ("circuito", 4, 0, "Circuito eletrônico", "Você vai precisar de muitos.", ["techreborn:electronic_circuit"], ["minecraft:redstone*16", "xp:50"], ["borracha", "refinado"]),
- ("frame", 4, 2, "Machine Frame", "Oito ferros refinados. O corpo de toda máquina básica.", ["techreborn:basic_machine_frame"], ["xp:50"], ["refinado"]),
- ("gerador", 6, 2, "Primeira energia", "O Solid Fuel Generator queima carvão.\nQuem preferir pode começar pelo Furnator, do Powah.", ["techreborn:solid_fuel_generator"], ["minecraft:coal*16", "xp:80"], ["frame", "circuito"]),
- ("grinder", 8, 1, "Grinder", "Um bloco de minério vira 2 brutos. Minere com Toque Suave para levar o bloco inteiro.", ["techreborn:grinder"], ["xp:100"], ["gerador"]),
- ("forno", 8, 3, "Fornalha elétrica", "Assa sem gastar carvão.", ["techreborn:electric_furnace"], ["xp:80"], ["gerador"]),
- ("extrator", 8, -1, "Extractor", "Rende 3 borrachas por sap, contra 1 da fornalha.", ["techreborn:extractor"], ["xp:80"], ["gerador"]),
- ("liga", 10, 2, "Alloy Smelter", "Mistura metais. Cobre com estanho vira bronze.", ["techreborn:alloy_smelter", "techreborn:bronze_ingot*4"], ["xp:100"], ["grinder", "forno"]),
- ("wrench", 10, 4, "Wrench", "Agachado, ela desmonta máquinas sem perder nada.", ["techreborn:wrench"], ["xp:50"], ["liga"]),
- ("bateria", 6, 4, "Guardar energia", "O Low Voltage SU segura a sobra do gerador.", ["techreborn:low_voltage_su"], ["xp:80"], ["gerador"]),
- ("drill", 6, -2, "Furadeira", "Carregue na bateria ou em uma máquina de carga e saia minerando.", ["techreborn:basic_drill"], ["xp:80"], ["circuito"]),
- ("adv", 12, 2, "Circuito avançado", "Abre o segundo nível de máquinas.", ["techreborn:advanced_circuit*4", "techreborn:advanced_machine_frame"], ["xp:150"], ["liga"]),
- ("ibf", 14, 1, "Industrial Blast Furnace", "É um multibloco. Abra a máquina e aperte o H: ele mostra no mundo onde vai cada bloco.\nFaz aço, titânio e tungstênio, conforme o calor.", ["techreborn:industrial_blast_furnace"], ["xp:250"], ["adv"]),
- ("igrind", 14, 3, "Industrial Grinder", "Outro multibloco. Mói minério e ainda solta subprodutos.", ["techreborn:industrial_grinder"], ["xp:250"], ["adv"]),
- ("auto", 12, 4, "Auto Crafting Table", "Monta sozinha uma receita fixa. Boa antes do autocraft do AE2.", ["techreborn:auto_crafting_table"], ["xp:100"], ["adv"]),
- ("quantum", 16, 0, "Quantum Suit", "O peitoral voa. Mas voar gasta muita energia, então leve bateria.", ["techreborn:quantum_chestplate"], ["xp:500"], ["ibf"]),
- ("fusao", 16, 2, "Fusão", "O reator de fusão é o topo da energia do Tech Reborn.", ["techreborn:fusion_control_computer"], ["xp:1000"], ["ibf", "igrind"]),
-])
-CH["powah"] = ("Powah", "powah:reactor_starter", [
- ("pasta", 0, 0, "Dielectric Paste", "Carvão, argila e lava. É a cola de tudo no Powah.", ["powah:dielectric_paste*8"], ["minecraft:clay_ball*8", "xp:30"], []),
- ("casing", 2, 0, "Dielectric Casing", "O corpo das máquinas.", ["powah:dielectric_casing"], ["xp:50"], ["pasta"]),
- ("furnator", 4, -1, "Furnator", "Gera energia com carvão.\nA energia do Powah também alimenta o Tech Reborn e o AE2.", ["powah:furnator_starter"], ["minecraft:coal*16", "xp:80"], ["casing"]),
- ("magmator", 4, 1, "Magmator", "Gera energia com lava.", ["powah:magmator_starter"], ["xp:80"], ["casing"]),
- ("solar", 4, 3, "Painel solar", "Pouca energia, mas de graça. Precisa ver o céu.", ["powah:solar_panel_starter"], ["xp:80"], ["casing"]),
- ("cabo", 6, 0, "Cabos e célula", "O cabo leva a energia e a Energy Cell guarda.", ["powah:energy_cable_starter*4", "powah:energy_cell_starter"], ["xp:80"], ["furnator"]),
- ("orb", 8, 0, "Energizing Orb", "Ligue o Energizing Rod no orb com a wrench do Powah e dê energia para o rod.\nColoque ferro e ouro no orb para fazer Energized Steel.", ["powah:energizing_orb", "powah:energizing_rod_starter", "powah:steel_energized"], ["xp:150"], ["cabo"]),
- ("blazing", 10, -1, "Cristal Blazing", "Blaze powder energizado.", ["powah:crystal_blazing"], ["xp:150"], ["orb"]),
- ("niotic", 12, -1, "Cristal Niotic", "Diamante energizado.", ["powah:crystal_niotic"], ["xp:200"], ["blazing"]),
- ("reator", 10, 1, "Reator", "Com 36 blocos de reator na mão, coloque um em uma área livre de 3x3 com 4 de altura. Ele se monta sozinho.\nEle usa uraninite. Controle a temperatura com água.", ["powah:uraninite*8", "powah:reactor_starter*36"], ["xp:400"], ["orb"]),
- ("player", 12, 1, "Energia sem fio", "O Player Transmitter carrega o que está no seu inventário, de longe.", ["powah:player_transmitter_starter"], ["xp:250"], ["reator"]),
- ("gate", 10, 3, "Ender Gate", "Manda energia para outro lugar sem cabo.", ["powah:ender_gate_starter"], ["xp:200"], ["orb"]),
-])
-CH["create"] = ("Create", "create:cogwheel", [
- ("liga", 0, 0, "Andesite Alloy", "Andesito com pepita de ferro ou de zinco. É a base de tudo no Create.\nO minério de zinco só aparece em área nova do mapa, abaixo da altura 70.", ["create:andesite_alloy*16"], ["minecraft:andesite*16", "xp:50"], []),
- ("ponder", 0, 2, "Não sabe usar?", "Passe o mouse em um item do Create e segure W: abre uma animação mostrando como ele funciona.", ["ok:Entendi"], ["xp:30"], []),
- ("roda", 2, 0, "Primeira rotação", "O Create gira em vez de usar cabo. A roda de água gira com água corrente encostada nela.\nShafts e cogwheels levam o giro até as máquinas.", ["create:water_wheel", "create:shaft*8", "create:cogwheel*4"], ["create:andesite_alloy*8", "xp:80"], ["liga"]),
- ("goggles", 2, 2, "Óculos de engenheiro", "Com eles no rosto, olhe para uma máquina e veja a velocidade e quanto stress ela usa.\nSe o stress passar do limite, tudo para.", ["create:goggles"], ["xp:50"], ["liga"]),
- ("prensa", 4, 0, "Mechanical Press", "Transforma lingote em chapa. O item pode ficar no chão, em um Depot ou em uma esteira.", ["create:mechanical_press", "create:depot"], ["xp:80"], ["roda"]),
- ("mixer", 4, 2, "Mechanical Mixer", "Mistura itens e líquidos em um Basin.", ["create:mechanical_mixer", "create:basin"], ["xp:80"], ["roda"]),
- ("energia", 4, -2, "Giro vira energia", "O Alternator transforma rotação em energia, que serve para o Powah e o resto das máquinas.\nO Electric Motor faz o contrário.", ["createaddition:alternator"], ["xp:120"], ["roda"]),
- ("burner", 6, 2, "Blaze Burner", "Clique com o Empty Blaze Burner em um blaze para prender ele. Com combustível, ele esquenta o Basin.", ["create:blaze_burner"], ["xp:120"], ["mixer"]),
- ("latao", 8, 1, "Latão", "Cobre e zinco no mixer, com um Blaze Burner aceso embaixo do Basin.\nO latão do Tech Reborn também serve.", ["create:brass_ingot*8"], ["xp:120"], ["burner", "prensa"]),
- ("precisao", 10, 0, "Precision Mechanism", "É montado em etapas, na linha de montagem. Veja a sequência no EMI.", ["create:precision_mechanism"], ["xp:250"], ["latao"]),
- ("trem", 10, 2, "Trem", "Coloque trilhos e uma Train Station, e monte o trem por ela.", ["create:track*32", "create:track_station"], ["xp:250"], ["latao"]),
-])
-CH["ae2"] = ("Applied Energistics 2", "ae2:controller", [
- ("certus", 0, 0, "Certus Quartz", "Meteoritos têm certus e as prensas do Inscriber.\nCarregue uma bússola no Charger para achar o mais próximo.", ["ae2:charger", "ae2:meteorite_compass"], ["xp:80"], []),
- ("carregado", 2, 0, "Certus carregado", "Coloque certus no Charger com energia.", ["ae2:charged_certus_quartz_crystal*4"], ["xp:50"], ["certus"]),
- ("fluix", 4, 0, "Fluix", "Jogue na água, juntos: certus carregado, redstone e quartzo do Nether.", ["ae2:fluix_crystal*8"], ["minecraft:quartz*8", "xp:80"], ["carregado"]),
- ("prensas", 2, 2, "As quatro prensas", "Ficam no centro dos meteoritos.", ["ae2:logic_processor_press", "ae2:calculation_processor_press", "ae2:engineering_processor_press", "ae2:silicon_press"], ["xp:200"], ["certus"]),
- ("inscriber", 4, 2, "Inscriber", "Faz os processadores. Quatro em linha já dão conta do começo.", ["ae2:inscriber", "ae2:logic_processor*4"], ["ae2:silicon*8", "xp:100"], ["prensas"]),
- ("rede", 6, 1, "Sua primeira rede", "Energy Acceptor recebe a energia, Drive segura as células e o terminal mostra tudo.\nSem controller, a rede funciona com até 8 canais.", ["ae2:energy_acceptor", "ae2:drive", "ae2:item_storage_cell_1k", "ae2:crafting_terminal"], ["ae2:fluix_glass_cable*8", "xp:250"], ["fluix", "inscriber"]),
- ("bus", 8, -1, "Baús na rede", "Encoste um Storage Bus no Drawer Controller ou em um baú.\nTudo o que está lá aparece no terminal.", ["ae2:storage_bus"], ["xp:100"], ["rede"]),
- ("controller", 8, 1, "ME Controller", "Cada face do controller dá 32 canais em cabo denso.", ["ae2:controller"], ["xp:200"], ["rede"]),
- ("autocraft", 10, 1, "Autocraft", "Grave a receita em um Blank Pattern, coloque no Pattern Provider e encoste um Molecular Assembler.\nO Crafting Storage faz o papel de processador da rede.", ["ae2:pattern_provider", "ae2:molecular_assembler", "ae2:1k_crafting_storage", "ae2:pattern_encoding_terminal"], ["ae2:blank_pattern*8", "xp:300"], ["controller"]),
- ("maquina", 12, 0, "Autocraft com máquinas", "Encoste o Pattern Provider em uma máquina do Tech Reborn e use um processing pattern.\nO resultado precisa voltar para a rede. Um Import Bus resolve.", ["ok:Automatizei uma máquina"], ["xp:300"], ["autocraft"]),
- ("requester", 12, 2, "ME Requester", "Mantém um estoque mínimo e manda fabricar sozinho quando falta.", ["merequester:requester"], ["xp:250"], ["autocraft"]),
- ("wireless", 10, -1, "Terminal sem fio", "Acesse a rede de qualquer lugar perto de um Wireless Access Point.", ["ae2:wireless_crafting_terminal", "ae2:wireless_access_point"], ["xp:250"], ["controller"]),
- ("64k", 10, 3, "Célula de 64k", "Espaço não é mais problema.", ["ae2:item_storage_cell_64k"], ["xp:400"], ["controller"]),
-])
-CH["magia"] = ("Encantamentos e Trims", "minecraft:enchanting_table", [
- ("mesa", 0, 0, "Mesa nova", "A mesa usa três números: Eterna é o nível, Quanta é a variação e Arcana é a raridade.\nCada estante muda um deles. Passe o mouse na estante para ver.", ["minecraft:enchanting_table"], ["minecraft:lapis_lazuli*16", "xp:80"], []),
- ("hell", 2, -1, "Hellshelf", "Estante do Nether.", ["zenith:hellshelf*4"], ["xp:150"], ["mesa"]),
- ("sea", 2, 1, "Seashelf", "Estante do oceano.", ["zenith:seashelf*4"], ["xp:150"], ["mesa"]),
- ("infusao", 4, 0, "Infusão", "Alguns itens são feitos na própria mesa, com os números certos.\nO EMI mostra quais números cada receita pede.", ["zenith:infused_hellshelf"], ["xp:250"], ["hell", "sea"]),
- ("biblioteca", 6, 0, "Biblioteca", "Guarda livros encantados e devolve no nível que você quiser.", ["zenith:library"], ["xp:300"], ["infusao"]),
- ("trim", 0, 3, "Armor trim com efeito", "Aqui o material do trim dá bônus. Ferro acelera a mineração, redstone a corrida e ouro acalma piglins.\nPasse o mouse na armadura para ver o efeito.", ["adv:minecraft:adventure/trim_with_any_armor_pattern"], ["xp:150"], []),
- ("trim2", 2, 3, "Coleção de trims", "Junte moldes de estruturas diferentes. O More Armor Trims adiciona vários.", ["adv:minecraft:adventure/trim_with_all_exclusive_armor_patterns"], ["xp:1000"], ["trim"]),
-])
-CH["aventura"] = ("Exploração e Bosses", "minecraft:filled_map", [
- ("bau", 0, 0, "Baú de cada um", "Baús de estrutura são individuais. Os dois podem abrir o mesmo baú e pegar o próprio loot.", ["ok:Entendi"], ["xp:30"], []),
- ("mina", 2, -1, "Dungeon de zumbi", "As dungeons foram refeitas e estão bem maiores.", ["struct:betterdungeons:zombie_dungeon"], ["minecraft:golden_apple", "xp:150"], ["bau"]),
- ("donjon", 6, 1, "Donjon", "Fica no Nether, em florestas carmesim. Vá em dupla.", ["struct:nova_structures:donjon"], ["minecraft:golden_apple", "xp:300"], ["nether"]),
- ("manor", 2, 1, "Mansão dos illagers", "Aparece em florestas escuras. Leve arco e escudo.", ["struct:nova_structures:illager_manor"], ["minecraft:emerald*8", "xp:300"], ["bau"]),
- ("gigante", 0, 1, "Estruturas gigantes", "Castelos, navios, fortes e torres enormes, cheios de mobs e de baús.\nLeve comida, blocos e uma cama. Vá em dupla.", ["ok:Conquistei uma"], ["minecraft:golden_apple", "xp:300"], ["bau"]),
- ("artefato", 8, 0, "Artefatos", "Itens raros de vestir, cada um com um poder. Estão em baús e em acampamentos embaixo da terra.\nCuidado: alguns baús são mimics.\nAs Digging Claws mineram mais rápido e o Golden Hook dá mais XP. Clique com o direito para vestir.", ["ok:Achei um artefato"], ["xp:200"], []),
- ("afixo", 0, 3, "Itens com afixo", "Alguns mobs e baús dão equipamento com raridade e bônus.\nO que não servir vai para a Salvaging Table e vira material.", ["zenith:gem_dust", "zenith:salvaging_table"], ["xp:150"], []),
- ("gema", 2, 3, "Gemas", "Gemas entram em sockets do equipamento. Junte duas iguais na Gem Cutting Table para melhorar.", ["zenith:gem_cutting_table"], ["xp:150"], ["afixo"]),
- ("boss", 4, 3, "Chefes errantes", "De vez em quando um chefe aparece na superfície, com aviso na tela e brilhando.\nEle larga um item com afixo. Só enfrente se estiver bem equipado.", ["ok:Derrotei um chefe"], ["zenith:gem_dust*4", "xp:300"], ["afixo"]),
- ("reforja", 6, 3, "Reforja", "Troca os bônus do item por outros, gastando material e níveis.", ["zenith:simple_reforging_table"], ["xp:200"], ["gema"]),
- ("nether", 4, -1, "Nether", "Precisa de quartzo para o AE2 e de blaze para o resto.", ["dim:minecraft:the_nether"], ["xp:100"], ["mina"]),
- ("olhos", 6, -1, "Doze olhos", "O olho de ender comum não abre mais o portal. São 16 olhos especiais e o portal pede 12 diferentes.\nBaús: templo do deserto, templo da selva, porão do iglu, posto de saqueadores, tesouro enterrado, mina, mansão, fortaleza e bastião do Nether.\nMobs: Wither, guardião ancião, evoker, bruxa e cavalo esqueleto.\nOutros: um clérigo mestre vende, um se faz com corais e conduíte, e um pode vir ao encantar.\nJogue qualquer um deles para achar o portal.", ["ok:Juntei os 12"], ["xp:500"], ["nether"]),
- ("dragao", 8, -1, "The End", "Mate o dragão.\nNo centro da ilha tem uma torre: ele só aparece quando alguém chega perto dela.", ["adv:minecraft:end/kill_dragon"], ["xp:1000"], ["olhos"]),
-])
 
-def check(ids):
-    """Confere se todo item citado existe nos jars (ids = conjunto mod:item)."""
-    return sorted({f"{r.split('*')[0]}" for _, _, qs in CH.values() for q in qs for r in q[5] + q[6]
-                   if r.split(":")[0] not in ("xp", "ok", "adv", "mob", "dim", "struct")} - ids)
+def montar(livro, abas, tabelas, prontas):
+    """Devolve {caminho relativo: conteudo} do livro inteiro."""
+    IDS, saida = ids(abas), {}
+    grupos = [f"\t\t{{ id: {s(qid('grupo/' + g['id']))}, title: {s(g['titulo'])} }}" for g in livro["grupo"]]
+    saida["chapter_groups.snbt"] = "{\n\tchapter_groups: [\n" + "\n".join(grupos) + "\n\t]\n}\n"
+    d = {"default_autoclaim_rewards": s("disabled"), "default_consume_items": "false", "default_quest_shape": s("circle"), "default_reward_team": "false",
+         "detection_delay": 20, "drop_book_on_death": "false", "drop_loot_crates": "false", "grid_scale": "0.5d", "icon": item_snbt(livro["icone"]),
+         "pause_game": "false", "progression_mode": s("flexible"), "show_lock_icons": "false", "title": s(tomllib.loads((RAIZ / "pack.toml").read_text())["name"]), "version": 13}
+    saida["data.snbt"] = "{\n" + "\n".join(f"\t{k}: {v}" for k, v in d.items()) + "\n}\n"
+    ordem = 0
+    for g in livro["grupo"]:
+        for nome in g["abas"]:
+            a = abas[nome]
+            imgs = []
+            for t in a.get("faixa", []):
+                arq = TITULOS / f"{t['arquivo']}.png"
+                if not arq.exists():
+                    erro(nome, f"falta a imagem {arq.name}, rode tools/titulos.py")
+                    continue
+                w, h = png(arq)
+                alt = t.get("altura", .7)
+                imgs.append(f"{{ height: {float(alt)}d, image: {s('engrenagem:textures/quests/' + t['arquivo'] + '.png')}, order: -1, rotation: 0.0d, width: {alt * w / h:.4f}d, x: {float(t['pos'][0])}d, y: {float(t['pos'][1])}d }}")
+            corpo = "\n".join(quest(q, IDS, tabelas, prontas) for q in a["quest"])
+            links = "\n".join(f"{{ id: {s(qid(f'{nome}/link/' + l['para']))}, linked_quest: {s(qid(IDS[l['para']]))}, x: {float(l['pos'][0])}d, y: {float(l['pos'][1])}d, size: {float(l.get('tamanho', 1))}d }}" for l in a.get("atalho", []))
+            foco = f"autofocus_id: {s(qid(IDS[nome + '/' + a['foco']]))}\n" if a.get("foco") else ""
+            sub = "[" + ", ".join(s(x) for x in a.get("sub", [])) + "]"
+            saida[f"chapters/{nome}.snbt"] = (
+                f"{{\n{foco}default_quest_shape: \"\"\nfilename: {s(nome)}\ngroup: {s(qid('grupo/' + g['id']))}\nicon: {item_snbt(a['icone'])}\nid: {s(qid(nome))}\n"
+                f"images: [\n" + "\n".join(imgs) + f"\n]\norder_index: {ordem}\nquest_links: [\n{links}\n]\nquests: [\n{corpo}\n]\nsubtitle: {sub}\ntitle: {s(a['titulo'])}\n}}\n")
+            ordem += 1
+    for i, (nome, t) in enumerate(tabelas.items()):
+        itens = []
+        for bruto in t["itens"]:
+            corpo, _, peso = (x.strip() for x in bruto.partition("@"))
+            f = premio(corpo, "", f"tabela {nome}", tabelas)
+            if peso:
+                f["weight"] = f"{float(peso)}f"
+            itens.append(linha(f))
+        saida[f"reward_tables/{nome}.snbt"] = (f"{{\nicon: {item_snbt(t['icone'])}\nid: {s(qid('tabela/' + nome))}\nloot_size: {t.get('sorteios', 1)}\norder_index: {i}\n"
+                                               "rewards: [\n" + "\n".join(itens) + f"\n]\ntitle: {s(t['titulo'])}\nuse_title: true\n}}\n")
+    return saida
+
+
+def png(arq):
+    b = arq.read_bytes()[16:24]
+    return int.from_bytes(b[:4], "big"), int.from_bytes(b[4:], "big")
+
+
+def estrutura(abas):
+    """Problemas que nao dependem dos jars: IDs, dependencias, ciclos, posicoes, textos."""
+    IDS, visto = ids(abas), {}
+    for k, v in IDS.items():
+        if v in visto:
+            erro(k, f"mesmo ID de {visto[v]}")
+        visto[v] = k
+    deps = {q["chave"]: [d if "/" in d else f"{q['aba']}/{d}" for d in q.get("depois", [])] for a in abas.values() for q in a["quest"]}
+    estado = {}
+
+    def anda(k, caminho):
+        if estado.get(k) == 1:
+            erro(k, "dependencia em circulo: " + " > ".join(caminho + [k]))
+        if k in estado or k not in deps:
+            return
+        estado[k] = 1
+        for d in deps[k]:
+            anda(d, caminho + [k])
+        estado[k] = 2
+
+    for k in deps:
+        anda(k, [])
+    for a in abas.values():
+        qs = [(q["chave"], *q["pos"], q.get("tamanho", TIPOS[q.get("tipo", "normal")][1])) for q in a["quest"]]
+        qs += [("atalho " + l["para"], *l["pos"], l.get("tamanho", 1)) for l in a.get("atalho", [])]
+        for i, (k, x, y, t) in enumerate(qs):
+            for k2, x2, y2, t2 in qs[i + 1:]:
+                if max(abs(x - x2), abs(y - y2)) < (t + t2) / 2 + .1:
+                    erro(k, f"em cima de {k2}")
+        for q in a["quest"]:
+            if not q["tarefas"]:
+                erro(q["chave"], "sem tarefa")
+            if len(q.get("texto", "")) > 900:
+                erro(q["chave"], f"texto longo: {len(q['texto'])} letras")
+    antigas = {l for l in (FONTE / "antigas.txt").read_text().split("\n") if l and l[0] != "#"}
+    return sorted(antigas - set(IDS.values()))
+
+
+# ---------- conferencia nos jars ----------
+
+def indice(jars):
+    nomes, dados = {}, set()
+
+    def abre(z):
+        for n in z.namelist():
+            if re.fullmatch(r"assets/[^/]+/lang/en_us\.json", n):
+                try:
+                    nomes.update(json.loads(z.read(n), strict=False))
+                except ValueError:
+                    pass
+            elif n.startswith("data/") and n.endswith(".json"):
+                dados.add(n[5:-5])
+            elif m := re.fullmatch(r"assets/([^/]+)/models/item/(.+)\.json", n):
+                dados.add(f"modelo/{m[1]}:{m[2]}")
+            elif n.startswith("META-INF/jars/") and n.endswith(".jar"):
+                abre(zipfile.ZipFile(io.BytesIO(z.read(n))))
+    for j in jars:
+        abre(zipfile.ZipFile(j))
+    return nomes, dados
+
+
+TRADUCAO = json.loads((FONTE / "nomes.json").read_text()) if (FONTE / "nomes.json").exists() else {}
+
+
+# teclas que o jogo registra de verdade: R e U do EMI, por exemplo, nao sao, e vao escritas no texto
+TECLAS = set("""key.attack key.use key.sneak key.sprint key.inventory key.drop key.pickItem key.swapOffhand key.togglePerspective
+key.advancements key.ftbquests.quests key.ae2.wireless_terminal key.ae2.guide key.techreborn.suitNightVision key.techreborn.quantumSuitSprint
+key.travelersbackpack.inventory key.travelersbackpack.cycle_tool gui.xaero_minimap_settings gui.xaero_new_waypoint gui.xaero_waypoints_key
+gui.xaero_enlarge_map gui.xaero_open_map key.zenith.toggle_radial_mining key.ponder.ponder""".split())
+DESLIGADAS = ("zenith:spawner/", "zenith:village/")
+DADOS = PACK.parents[2]
+
+
+def conferir(jars, abas, tabelas, prontas):
+    nomes, dados = indice(jars)
+    existe = lambda i: nome_do(i, nomes) is not None or f"modelo/{i}" in dados
+    dados = dados | {str(f.relative_to(DADOS).with_suffix("")) for f in DADOS.rglob("*.json")}
+    onde_dado = lambda i, pasta: f"{i.partition(':')[0]}/{pasta}/{i.partition(':')[2]}" in dados
+    usados = {}
+    for a in abas.values():
+        usados.setdefault(a["icone"], a["nome"])
+        for q in a["quest"]:
+            k = q["chave"]
+            if q.get("icone"):
+                usados.setdefault(q["icone"], k)
+            for t in q["tarefas"]:
+                corpo, *extra = t.split("|")
+                if len(extra) > 1:
+                    usados.setdefault(extra[1], k)
+                tipo, _, resto = corpo.partition(":")
+                nome = resto.partition("*")[0]
+                if tipo == "entrega":
+                    usados.setdefault(nome, k)
+                elif tipo == "adv" and (not onde_dado(nome, "advancements") or nome.startswith(DESLIGADAS)):
+                    erro(k, f"conquista {nome} nao existe ou esta desligada na nossa config")
+                elif tipo == "mob" and f"entity.{nome.replace(':', '.')}" not in nomes:
+                    erro(k, f"mob {nome} nao existe")
+                elif tipo == "struct" and not onde_dado(nome.lstrip("#"), "tags/worldgen/structure" if nome[0] == "#" else "worldgen/structure"):
+                    erro(k, f"estrutura {nome} nao existe")
+                elif tipo == "bioma" and not onde_dado(nome.lstrip("#"), "tags/worldgen/biome" if nome[0] == "#" else "worldgen/biome"):
+                    erro(k, f"bioma {nome} nao existe")
+                elif tipo in ("tem", "usar"):
+                    if nome[0] == "#":
+                        if not any(onde_dado(nome[1:], f"tags/{x}") for x in ("items", "blocks")):
+                            erro(k, f"tag {nome} nao existe")
+                    else:
+                        for i in resto.split(","):
+                            usados.setdefault(i.partition("*")[0], k)
+                elif tipo == "feito":
+                    for i in re.findall(r'"structure": "([^"]+)"', str(prontas.get(nome))):
+                        if not onde_dado(i, "worldgen/structure"):
+                            erro(k, f"estrutura {i} nao existe")
+                elif tipo not in ESPECIAIS:
+                    usados.setdefault(f"{tipo}:{nome}", k)
+            for r in q.get("premios", []):
+                r = r.removeprefix("time:")
+                if r.partition(":")[0] not in ESPECIAIS:
+                    usados.setdefault(r.partition("*")[0], k)
+    for n, t in tabelas.items():
+        usados.setdefault(t["icone"], f"tabela {n}")
+        for r in t["itens"]:
+            if r.partition(":")[0] not in ESPECIAIS:
+                usados.setdefault(re.split(r"[*@ ]", r)[0], f"tabela {n}")
+    for i, k in usados.items():
+        if not existe(i):
+            erro(k, f"item {i} nao existe")
+    for i, k in CITADOS["item"].items():
+        if not existe(i):
+            erro(k, f"item {i}, citado no texto, nao existe")
+        elif TRADUCAO.get(i) not in nomes:
+            erro(k, f"sem nome traduzido para {i}, rode --nomes")
+    for t, k in CITADOS["tecla"].items():
+        if t not in nomes or t not in TECLAS:
+            erro(k, f"tecla {t} nao existe, ou falta em TECLAS")
+    print(f"conferidos {len(usados)} itens e {len(CITADOS['item'])} nomes citados")
+
+
+def main(args):
+    livro, abas, tabelas, prontas = carregar()
+    if args[:1] == ["--nomes"]:  # descobre a chave de traducao dos itens citados
+        nomes, _ = indice(args[1:])
+        montar(livro, abas, tabelas, prontas)
+        FALHAS.clear()
+        (FONTE / "nomes.json").write_text(json.dumps({i: k for i in sorted(CITADOS["item"]) if (k := nome_do(i, nomes))}, indent=0) + "\n")
+        return print("nomes.json refeito")
+    fora = estrutura(abas)
+    saida = montar(livro, abas, tabelas, prontas)
+    if args[:1] == ["--conferir"]:
+        conferir(args[1:], abas, tabelas, prontas)
+    elif args[:1] == ["--lista"]:
+        for a in abas.values():
+            for q in a["quest"]:
+                print(f"{q['chave']} | {q['titulo']} | " + (" ; ".join(q["tarefas"]) + " => " + " ; ".join(q.get("premios", [])) if args[1:] == ["premios"] else q.get("sub", "") + " | " + q.get("texto", "").replace("\n", " / ")))
+        return
+    else:
+        for pasta in (OUT, PACK):
+            shutil.rmtree(pasta, ignore_errors=True)
+            pasta.mkdir(parents=True)
+        for nome, conteudo in saida.items():
+            (OUT / nome).parent.mkdir(exist_ok=True)
+            if ruins := re.findall(r'(?:item|id|type|advancement|entity|structure): "([^"]*[^"\w:/.#][^"]*)"', conteudo):
+                erro(nome, f"id que o jogo nao le: {ruins}")  # um id invalido derruba o livro inteiro
+            (OUT / nome).write_text(conteudo)
+        for nome, c in CRITERIOS.items():
+            (PACK / f"{nome}.json").write_text(json.dumps(c, indent=1, ensure_ascii=False) + "\n")
+        print({n: len(a["quest"]) for n, a in abas.items()}, sum(len(a["quest"]) for a in abas.values()), "quests,", len(CRITERIOS), "conquistas")
+    if fora:
+        print("quests antigas que sairam:", " ".join(fora))
+    if FALHAS:
+        raise SystemExit("\n".join(["problemas no livro:"] + sorted(set(FALHAS))))
+
 
 if __name__ == "__main__":
-    shutil.rmtree(OUT, ignore_errors=True)
-    (OUT / "chapters").mkdir(parents=True)
-    (OUT / "reward_tables").mkdir()
-    (OUT / "chapter_groups.snbt").write_text("{\n\tchapter_groups: [ ]\n}\n")
-    (OUT / "data.snbt").write_text('{\n\tdefault_autoclaim_rewards: "disabled"\n\tdefault_consume_items: false\n\tdefault_quest_shape: "circle"\n\tdefault_reward_team: false\n\tdetection_delay: 20\n\tdrop_book_on_death: false\n\tdrop_loot_crates: false\n\tgrid_scale: 0.5d\n\tpause_game: false\n\tprogression_mode: "flexible"\n\ttitle: "' + NAME + '"\n\tversion: 13\n}\n')
-    for i, (name, (title, icon, qs)) in enumerate(CH.items()):
-        body = "\n".join(quest(name, q) for q in qs)
-        (OUT / f"chapters/{name}.snbt").write_text(
-            f'{{\ndefault_quest_shape: ""\nfilename: {s(name)}\ngroup: ""\nicon: {s(icon)}\nid: {s(qid(name))}\norder_index: {i}\nquest_links: [ ]\nquests: [\n{body}\n]\ntitle: {s(title)}\n}}\n')
-    print({n: len(c[2]) for n, c in CH.items()}, sum(len(c[2]) for c in CH.values()))
+    main(sys.argv[1:])

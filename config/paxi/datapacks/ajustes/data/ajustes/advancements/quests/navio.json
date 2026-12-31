@@ -1,0 +1,41 @@
+{
+ "criteria": {
+  "rider": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:heavenly_rider"
+     }
+    }
+   }
+  },
+  "conqueror": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:heavenly_conqueror"
+     }
+    }
+   }
+  },
+  "challenger": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:heavenly_challenger"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "rider",
+   "conqueror",
+   "challenger"
+  ]
+ ]
+}

@@ -1,0 +1,1504 @@
+titulo = "Coleções"
+icone = "endrem:old_eye"
+foco = "corrupted_eye"
+sub = ["Pegar todos, porque sim"]
+
+[[faixa]]
+arquivo = "olhos"
+texto = "Os 16 olhos"
+pos = [5.3, -1.8]
+altura = 0.9
+
+[[quest]]
+id = "old_eye"
+tipo = "peca"
+pos = [1.7, -0.4]
+titulo = "[endrem:old_eye]"
+icone = "endrem:old_eye"
+texto = """
+Baú do templo do deserto. É raro, então visite vários.
+"""
+tarefas = ["endrem:old_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "rogue_eye"
+tipo = "peca"
+pos = [2.8, -0.4]
+titulo = "[endrem:rogue_eye]"
+icone = "endrem:rogue_eye"
+texto = """
+Baú do templo da selva. Metade deles tem.
+"""
+tarefas = ["endrem:rogue_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "cold_eye"
+tipo = "peca"
+pos = [3.9, -0.4]
+titulo = "[endrem:cold_eye]"
+icone = "endrem:cold_eye"
+texto = """
+Baú no porão do iglu. Dois em cada três têm.
+"""
+tarefas = ["endrem:cold_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "corrupted_eye"
+tipo = "peca"
+pos = [5.0, -0.4]
+titulo = "[endrem:corrupted_eye]"
+icone = "endrem:corrupted_eye"
+texto = """
+Baú do posto de saqueadores.
+"""
+tarefas = ["endrem:corrupted_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "black_eye"
+tipo = "peca"
+pos = [6.1, -0.4]
+titulo = "[endrem:black_eye]"
+icone = "endrem:black_eye"
+texto = """
+Tesouro enterrado. O mapa vem de naufrágio.
+"""
+tarefas = ["endrem:black_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "lost_eye"
+tipo = "peca"
+pos = [7.2, -0.4]
+titulo = "[endrem:lost_eye]"
+icone = "endrem:lost_eye"
+texto = """
+Carrinho com baú, nas minas abandonadas.
+"""
+tarefas = ["endrem:lost_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "magical_eye"
+tipo = "peca"
+pos = [8.3, -0.4]
+titulo = "[endrem:magical_eye]"
+icone = "endrem:magical_eye"
+texto = """
+Biblioteca da mansão da floresta, ou com sorte de um evoker.
+"""
+tarefas = ["endrem:magical_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "nether_eye"
+tipo = "peca"
+pos = [9.4, -0.4]
+titulo = "[endrem:nether_eye]"
+icone = "endrem:nether_eye"
+texto = """
+Baú da fortaleza do Nether.
+"""
+tarefas = ["endrem:nether_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "cursed_eye"
+tipo = "peca"
+pos = [1.7, 0.7]
+titulo = "[endrem:cursed_eye]"
+icone = "endrem:cursed_eye"
+texto = """
+Baú do tesouro do bastião. Metade tem.
+"""
+tarefas = ["endrem:cursed_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "wither_eye"
+tipo = "peca"
+pos = [2.8, 0.7]
+titulo = "[endrem:wither_eye]"
+icone = "endrem:wither_eye"
+texto = """
+O Wither **sempre** solta.
+"""
+tarefas = ["endrem:wither_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "guardian_eye"
+tipo = "peca"
+pos = [3.9, 0.7]
+titulo = "[endrem:guardian_eye]"
+icone = "endrem:guardian_eye"
+texto = """
+Guardião ancião, um em cada três.
+"""
+tarefas = ["endrem:guardian_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "witch_eye"
+tipo = "peca"
+pos = [5.0, 0.7]
+titulo = "[endrem:witch_eye]"
+icone = "endrem:witch_eye"
+texto = """
+Bruxa solta a [endrem:witch_pupil]. Depois é só fabricar.
+"""
+tarefas = ["endrem:witch_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "undead_eye"
+tipo = "peca"
+pos = [6.1, 0.7]
+titulo = "[endrem:undead_eye]"
+icone = "endrem:undead_eye"
+texto = """
+Cavalo esqueleto solta a [endrem:undead_soul]. Depois é só fabricar.
+"""
+tarefas = ["endrem:undead_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "exotic_eye"
+tipo = "peca"
+pos = [7.2, 0.7]
+titulo = "[endrem:exotic_eye]"
+icone = "endrem:exotic_eye"
+texto = """
+Se fabrica. Leva corais e outras coisas do mar.
+"""
+tarefas = ["endrem:exotic_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "evil_eye"
+tipo = "peca"
+pos = [8.3, 0.7]
+titulo = "[endrem:evil_eye]"
+icone = "endrem:evil_eye"
+texto = """
+Um clérigo no nível **mestre** vende.
+"""
+tarefas = ["endrem:evil_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "cryptic_eye"
+tipo = "peca"
+pos = [9.4, 0.7]
+titulo = "[endrem:cryptic_eye]"
+icone = "endrem:cryptic_eye"
+texto = """
+Às vezes vem de brinde ao **encantar** alguma coisa.
+"""
+tarefas = ["endrem:cryptic_eye"]
+premios = ["xp:100"]
+
+[[quest]]
+id = "olhos"
+tipo = "inicio"
+pos = [-1.2, 0.15]
+titulo = "Doze de dezesseis"
+sub = "O portal não aceita repetido"
+icone = "minecraft:end_portal_frame"
+texto = """
+Passe o mouse em cada olho para ver de onde ele vem.
+
+O primeiro que você achar já serve para jogar e seguir até a fortaleza. Mas cuidado, ele pode quebrar.
+"""
+tarefas = ["ok:Começar a caçada"]
+premios = ["minecraft:ender_pearl*2"]
+
+[[quest]]
+id = "doze"
+tipo = "marco"
+pos = [11.8, 0.15]
+titulo = "O portal está ao seu alcance"
+icone = "minecraft:ender_eye"
+texto = """
+Doze olhos diferentes. Agora vá cumprimentar o dragão.
+"""
+tarefas = ["ok:Vamos nessa"]
+premios = ["minecraft:golden_apple*4", "xp:1000"]
+depois = ["old_eye", "rogue_eye", "cold_eye", "corrupted_eye", "black_eye", "lost_eye", "magical_eye", "nether_eye", "cursed_eye", "wither_eye", "guardian_eye", "witch_eye", "undead_eye", "exotic_eye", "evil_eye", "cryptic_eye"]
+minimo = 12
+sem_linha = true
+
+[[faixa]]
+arquivo = "moldes"
+texto = "Moldes de trim"
+pos = [6.8, 2.8]
+altura = 0.9
+
+[[quest]]
+id = "trim_coast"
+tipo = "peca"
+pos = [0.6, 4.2]
+titulo = "Molde Coast"
+icone = "minecraft:coast_armor_trim_smithing_template"
+texto = """
+Baú de naufrágio.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:coast_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_dune"
+tipo = "peca"
+pos = [1.7, 4.2]
+titulo = "Molde Dune"
+icone = "minecraft:dune_armor_trim_smithing_template"
+texto = """
+Templo do deserto.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:dune_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_wild"
+tipo = "peca"
+pos = [2.8, 4.2]
+titulo = "Molde Wild"
+icone = "minecraft:wild_armor_trim_smithing_template"
+texto = """
+Templo da selva.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:wild_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_sentry"
+tipo = "peca"
+pos = [3.9, 4.2]
+titulo = "Molde Sentry"
+icone = "minecraft:sentry_armor_trim_smithing_template"
+texto = """
+Posto de saqueadores e mansões.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:sentry_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_vex"
+tipo = "peca"
+pos = [5.0, 4.2]
+titulo = "Molde Vex"
+icone = "minecraft:vex_armor_trim_smithing_template"
+texto = """
+Mansão da floresta.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:vex_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_ward"
+tipo = "peca"
+pos = [6.1, 4.2]
+titulo = "Molde Ward"
+icone = "minecraft:ward_armor_trim_smithing_template"
+texto = """
+Cidade Ancestral.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:ward_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_silence"
+tipo = "peca"
+pos = [7.2, 4.2]
+titulo = "Molde Silence"
+icone = "minecraft:silence_armor_trim_smithing_template"
+texto = """
+Cidade Ancestral, e é raríssimo.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:silence_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_tide"
+tipo = "peca"
+pos = [8.3, 4.2]
+titulo = "Molde Tide"
+icone = "minecraft:tide_armor_trim_smithing_template"
+texto = """
+Guardião ancião.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:tide_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_rib"
+tipo = "peca"
+pos = [9.4, 4.2]
+titulo = "Molde Rib"
+icone = "minecraft:rib_armor_trim_smithing_template"
+texto = """
+Fortaleza do Nether.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:rib_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_snout"
+tipo = "peca"
+pos = [10.5, 4.2]
+titulo = "Molde Snout"
+icone = "minecraft:snout_armor_trim_smithing_template"
+texto = """
+Bastião.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:snout_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_eye"
+tipo = "peca"
+pos = [0.6, 5.3]
+titulo = "Molde Eye"
+icone = "minecraft:eye_armor_trim_smithing_template"
+texto = """
+Fortaleza do portal do End.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:eye_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_spire"
+tipo = "peca"
+pos = [1.7, 5.3]
+titulo = "Molde Spire"
+icone = "minecraft:spire_armor_trim_smithing_template"
+texto = """
+Cidade do End.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:spire_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_wayfinder"
+tipo = "peca"
+pos = [2.8, 5.3]
+titulo = "Molde Wayfinder"
+icone = "minecraft:wayfinder_armor_trim_smithing_template"
+texto = """
+Escave as ruínas de trilha com um pincel.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:wayfinder_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_raiser"
+tipo = "peca"
+pos = [3.9, 5.3]
+titulo = "Molde Raiser"
+icone = "minecraft:raiser_armor_trim_smithing_template"
+texto = """
+Escave as ruínas de trilha com um pincel.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:raiser_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_shaper"
+tipo = "peca"
+pos = [5.0, 5.3]
+titulo = "Molde Shaper"
+icone = "minecraft:shaper_armor_trim_smithing_template"
+texto = """
+Escave as ruínas de trilha com um pincel.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:shaper_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_host"
+tipo = "peca"
+pos = [6.1, 5.3]
+titulo = "Molde Host"
+icone = "minecraft:host_armor_trim_smithing_template"
+texto = """
+Escave as ruínas de trilha com um pincel.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["minecraft:host_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_beast"
+tipo = "peca"
+pos = [7.2, 5.3]
+titulo = "Molde Beast"
+icone = "more_armor_trims:beast_armor_trim_smithing_template"
+texto = """
+Baú do iglu.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:beast_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_fever"
+tipo = "peca"
+pos = [8.3, 5.3]
+titulo = "Molde Fever"
+icone = "more_armor_trims:fever_armor_trim_smithing_template"
+texto = """
+Portal em ruínas.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:fever_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_greed"
+tipo = "peca"
+pos = [9.4, 5.3]
+titulo = "Molde Greed"
+icone = "more_armor_trims:greed_armor_trim_smithing_template"
+texto = """
+Mina abandonada.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:greed_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_horizon"
+tipo = "peca"
+pos = [10.5, 5.3]
+titulo = "Molde Horizon"
+icone = "more_armor_trims:horizon_armor_trim_smithing_template"
+texto = """
+Escave ruínas de mar frio com um pincel.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:horizon_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_nihility"
+tipo = "peca"
+pos = [0.6, 6.4]
+titulo = "Molde Nihility"
+icone = "more_armor_trims:nihility_armor_trim_smithing_template"
+texto = """
+Quebre spawners.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:nihility_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_origin"
+tipo = "peca"
+pos = [1.7, 6.4]
+titulo = "Molde Origin"
+icone = "more_armor_trims:origin_armor_trim_smithing_template"
+texto = """
+Deixe um sniffer cavar.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:origin_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_parasite"
+tipo = "peca"
+pos = [2.8, 6.4]
+titulo = "Molde Parasite"
+icone = "more_armor_trims:parasite_armor_trim_smithing_template"
+texto = """
+Mate endermites.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:parasite_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_ram"
+tipo = "peca"
+pos = [3.9, 6.4]
+titulo = "Molde Ram"
+icone = "more_armor_trims:ram_armor_trim_smithing_template"
+texto = """
+Mate evokers e devastadores.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:ram_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_storm"
+tipo = "peca"
+pos = [5.0, 6.4]
+titulo = "Molde Storm"
+icone = "more_armor_trims:storm_armor_trim_smithing_template"
+texto = """
+Pesque. É um tesouro.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:storm_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_twilight"
+tipo = "peca"
+pos = [6.1, 6.4]
+titulo = "Molde Twilight"
+icone = "more_armor_trims:twilight_armor_trim_smithing_template"
+texto = """
+Durma perto do seu gato e espere o presente.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:twilight_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "trim_wraith"
+tipo = "peca"
+pos = [7.2, 6.4]
+titulo = "Molde Wraith"
+icone = "more_armor_trims:wraith_armor_trim_smithing_template"
+texto = """
+Mate o Wither.
+
+Para copiar, use o molde e sete diamantes.
+"""
+tarefas = ["more_armor_trims:wraith_armor_trim_smithing_template"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "moldes"
+tipo = "marco"
+pos = [13, 5.3]
+titulo = "Ateliê completo"
+sub = "Todos os moldes"
+icone = "minecraft:netherite_upgrade_smithing_template"
+texto = """
+Todos eles. Você tem problemas, e nós respeitamos.
+"""
+tarefas = ["ok:Todos!"]
+premios = ["minecraft:netherite_ingot*2", "xp:2500"]
+depois = ["trim_coast", "trim_dune", "trim_wild", "trim_sentry", "trim_vex", "trim_ward", "trim_silence", "trim_tide", "trim_rib", "trim_snout", "trim_eye", "trim_spire", "trim_wayfinder", "trim_raiser", "trim_shaper", "trim_host", "trim_beast", "trim_fever", "trim_greed", "trim_horizon", "trim_nihility", "trim_origin", "trim_parasite", "trim_ram", "trim_storm", "trim_twilight", "trim_wraith"]
+sem_linha = true
+
+[[faixa]]
+arquivo = "artefatos"
+texto = "Artefatos"
+pos = [7.3, 8.6]
+altura = 0.9
+
+[[quest]]
+id = "art_umbrella"
+tipo = "peca"
+pos = [0.6, 10.0]
+titulo = "[artifacts:umbrella]"
+icone = "artifacts:umbrella"
+texto = """
+Plana na queda e serve de escudo.
+"""
+tarefas = ["artifacts:umbrella"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_everlasting_beef"
+tipo = "peca"
+pos = [1.7, 10.0]
+titulo = "[artifacts:everlasting_beef]"
+icone = "artifacts:everlasting_beef"
+texto = """
+Come e não acaba.
+"""
+tarefas = ["artifacts:everlasting_beef"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_eternal_steak"
+tipo = "peca"
+pos = [2.8, 10.0]
+titulo = "[artifacts:eternal_steak]"
+icone = "artifacts:eternal_steak"
+texto = """
+A carne eterna, agora assada.
+"""
+tarefas = ["artifacts:eternal_steak"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_plastic_drinking_hat"
+tipo = "peca"
+pos = [3.9, 10.0]
+titulo = "[artifacts:plastic_drinking_hat]"
+icone = "artifacts:plastic_drinking_hat"
+texto = """
+Bebe e come mais rápido.
+"""
+tarefas = ["artifacts:plastic_drinking_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_novelty_drinking_hat"
+tipo = "peca"
+pos = [5.0, 10.0]
+titulo = "[artifacts:novelty_drinking_hat]"
+icone = "artifacts:novelty_drinking_hat"
+texto = """
+O mesmo chapéu, com mais orgulho.
+"""
+tarefas = ["artifacts:novelty_drinking_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_snorkel"
+tipo = "peca"
+pos = [6.1, 10.0]
+titulo = "[artifacts:snorkel]"
+icone = "artifacts:snorkel"
+texto = """
+Respira embaixo d'água.
+"""
+tarefas = ["artifacts:snorkel"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_night_vision_goggles"
+tipo = "peca"
+pos = [7.2, 10.0]
+titulo = "[artifacts:night_vision_goggles]"
+icone = "artifacts:night_vision_goggles"
+texto = """
+Enxerga no escuro.
+"""
+tarefas = ["artifacts:night_vision_goggles"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_villager_hat"
+tipo = "peca"
+pos = [8.3, 10.0]
+titulo = "[artifacts:villager_hat]"
+icone = "artifacts:villager_hat"
+texto = """
+Desconto com aldeão.
+"""
+tarefas = ["artifacts:villager_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_superstitious_hat"
+tipo = "peca"
+pos = [9.4, 10.0]
+titulo = "[artifacts:superstitious_hat]"
+icone = "artifacts:superstitious_hat"
+texto = """
+Mais loot dos mobs.
+"""
+tarefas = ["artifacts:superstitious_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_cowboy_hat"
+tipo = "peca"
+pos = [10.5, 10.0]
+titulo = "[artifacts:cowboy_hat]"
+icone = "artifacts:cowboy_hat"
+texto = """
+Sua montaria corre mais.
+"""
+tarefas = ["artifacts:cowboy_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_anglers_hat"
+tipo = "peca"
+pos = [11.6, 10.0]
+titulo = "[artifacts:anglers_hat]"
+icone = "artifacts:anglers_hat"
+texto = """
+Pesca melhor.
+"""
+tarefas = ["artifacts:anglers_hat"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_lucky_scarf"
+tipo = "peca"
+pos = [0.6, 11.1]
+titulo = "[artifacts:lucky_scarf]"
+icone = "artifacts:lucky_scarf"
+texto = """
+Um nível a mais de Fortuna.
+"""
+tarefas = ["artifacts:lucky_scarf"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_scarf_of_invisibility"
+tipo = "peca"
+pos = [1.7, 11.1]
+titulo = "[artifacts:scarf_of_invisibility]"
+icone = "artifacts:scarf_of_invisibility"
+texto = """
+Some. De verdade.
+"""
+tarefas = ["artifacts:scarf_of_invisibility"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_cross_necklace"
+tipo = "peca"
+pos = [2.8, 11.1]
+titulo = "[artifacts:cross_necklace]"
+icone = "artifacts:cross_necklace"
+texto = """
+Mais tempo sem levar dano depois de apanhar.
+"""
+tarefas = ["artifacts:cross_necklace"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_panic_necklace"
+tipo = "peca"
+pos = [3.9, 11.1]
+titulo = "[artifacts:panic_necklace]"
+icone = "artifacts:panic_necklace"
+texto = """
+Apanhou, correu.
+"""
+tarefas = ["artifacts:panic_necklace"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_shock_pendant"
+tipo = "peca"
+pos = [5.0, 11.1]
+titulo = "[artifacts:shock_pendant]"
+icone = "artifacts:shock_pendant"
+texto = """
+Às vezes solta raio em quem bate em você.
+"""
+tarefas = ["artifacts:shock_pendant"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_flame_pendant"
+tipo = "peca"
+pos = [6.1, 11.1]
+titulo = "[artifacts:flame_pendant]"
+icone = "artifacts:flame_pendant"
+texto = """
+Às vezes queima quem bate em você.
+"""
+tarefas = ["artifacts:flame_pendant"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_thorn_pendant"
+tipo = "peca"
+pos = [7.2, 11.1]
+titulo = "[artifacts:thorn_pendant]"
+icone = "artifacts:thorn_pendant"
+texto = """
+Às vezes devolve o dano.
+"""
+tarefas = ["artifacts:thorn_pendant"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_charm_of_sinking"
+tipo = "peca"
+pos = [8.3, 11.1]
+titulo = "[artifacts:charm_of_sinking]"
+icone = "artifacts:charm_of_sinking"
+texto = """
+Anda normal embaixo d'água.
+"""
+tarefas = ["artifacts:charm_of_sinking"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_cloud_in_a_bottle"
+tipo = "peca"
+pos = [9.4, 11.1]
+titulo = "[artifacts:cloud_in_a_bottle]"
+icone = "artifacts:cloud_in_a_bottle"
+texto = """
+Pulo duplo!
+"""
+tarefas = ["artifacts:cloud_in_a_bottle"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_obsidian_skull"
+tipo = "peca"
+pos = [10.5, 11.1]
+titulo = "[artifacts:obsidian_skull]"
+icone = "artifacts:obsidian_skull"
+texto = """
+Resiste ao fogo por um tempo.
+"""
+tarefas = ["artifacts:obsidian_skull"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_antidote_vessel"
+tipo = "peca"
+pos = [11.6, 11.1]
+titulo = "[artifacts:antidote_vessel]"
+icone = "artifacts:antidote_vessel"
+texto = """
+Efeitos ruins duram bem menos.
+"""
+tarefas = ["artifacts:antidote_vessel"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_universal_attractor"
+tipo = "peca"
+pos = [0.6, 12.2]
+titulo = "[artifacts:universal_attractor]"
+icone = "artifacts:universal_attractor"
+texto = """
+Ímã de vestir.
+"""
+tarefas = ["artifacts:universal_attractor"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_crystal_heart"
+tipo = "peca"
+pos = [1.7, 12.2]
+titulo = "[artifacts:crystal_heart]"
+icone = "artifacts:crystal_heart"
+texto = """
+Mais vida.
+"""
+tarefas = ["artifacts:crystal_heart"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_helium_flamingo"
+tipo = "peca"
+pos = [2.8, 12.2]
+titulo = "[artifacts:helium_flamingo]"
+icone = "artifacts:helium_flamingo"
+texto = """
+Nada no ar por alguns segundos. É uma boia.
+"""
+tarefas = ["artifacts:helium_flamingo"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_chorus_totem"
+tipo = "peca"
+pos = [3.9, 12.2]
+titulo = "[artifacts:chorus_totem]"
+icone = "artifacts:chorus_totem"
+texto = """
+Às vezes teleporta em vez de morrer.
+"""
+tarefas = ["artifacts:chorus_totem"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_digging_claws"
+tipo = "peca"
+pos = [5.0, 12.2]
+titulo = "[artifacts:digging_claws]"
+icone = "artifacts:digging_claws"
+texto = """
+Minera mais rápido.
+"""
+tarefas = ["artifacts:digging_claws"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_feral_claws"
+tipo = "peca"
+pos = [6.1, 12.2]
+titulo = "[artifacts:feral_claws]"
+icone = "artifacts:feral_claws"
+texto = """
+Bate mais rápido.
+"""
+tarefas = ["artifacts:feral_claws"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_power_glove"
+tipo = "peca"
+pos = [7.2, 12.2]
+titulo = "[artifacts:power_glove]"
+icone = "artifacts:power_glove"
+texto = """
+Bate mais forte.
+"""
+tarefas = ["artifacts:power_glove"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_fire_gauntlet"
+tipo = "peca"
+pos = [8.3, 12.2]
+titulo = "[artifacts:fire_gauntlet]"
+icone = "artifacts:fire_gauntlet"
+texto = """
+Soco com fogo.
+"""
+tarefas = ["artifacts:fire_gauntlet"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_pocket_piston"
+tipo = "peca"
+pos = [9.4, 12.2]
+titulo = "[artifacts:pocket_piston]"
+icone = "artifacts:pocket_piston"
+texto = """
+Empurra longe.
+"""
+tarefas = ["artifacts:pocket_piston"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_vampiric_glove"
+tipo = "peca"
+pos = [10.5, 12.2]
+titulo = "[artifacts:vampiric_glove]"
+icone = "artifacts:vampiric_glove"
+texto = """
+Rouba vida.
+"""
+tarefas = ["artifacts:vampiric_glove"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_golden_hook"
+tipo = "peca"
+pos = [11.6, 12.2]
+titulo = "[artifacts:golden_hook]"
+icone = "artifacts:golden_hook"
+texto = """
+Mais XP dos mobs.
+"""
+tarefas = ["artifacts:golden_hook"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_onion_ring"
+tipo = "peca"
+pos = [0.6, 13.3]
+titulo = "[artifacts:onion_ring]"
+icone = "artifacts:onion_ring"
+texto = """
+Come e minera mais rápido por um tempo.
+"""
+tarefas = ["artifacts:onion_ring"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_pickaxe_heater"
+tipo = "peca"
+pos = [1.7, 13.3]
+titulo = "[artifacts:pickaxe_heater]"
+icone = "artifacts:pickaxe_heater"
+texto = """
+O minério já sai assado.
+"""
+tarefas = ["artifacts:pickaxe_heater"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_aqua_dashers"
+tipo = "peca"
+pos = [2.8, 13.3]
+titulo = "[artifacts:aqua_dashers]"
+icone = "artifacts:aqua_dashers"
+texto = """
+Corre em cima da água.
+"""
+tarefas = ["artifacts:aqua_dashers"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_bunny_hoppers"
+tipo = "peca"
+pos = [3.9, 13.3]
+titulo = "[artifacts:bunny_hoppers]"
+icone = "artifacts:bunny_hoppers"
+texto = """
+Pula mais alto e não toma dano de queda.
+"""
+tarefas = ["artifacts:bunny_hoppers"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_kitty_slippers"
+tipo = "peca"
+pos = [5.0, 13.3]
+titulo = "[artifacts:kitty_slippers]"
+icone = "artifacts:kitty_slippers"
+texto = """
+Creeper foge de você.
+"""
+tarefas = ["artifacts:kitty_slippers"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_running_shoes"
+tipo = "peca"
+pos = [6.1, 13.3]
+titulo = "[artifacts:running_shoes]"
+icone = "artifacts:running_shoes"
+texto = """
+Corre mais e sobe bloco.
+"""
+tarefas = ["artifacts:running_shoes"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_snowshoes"
+tipo = "peca"
+pos = [7.2, 13.3]
+titulo = "[artifacts:snowshoes]"
+icone = "artifacts:snowshoes"
+texto = """
+Não afunda na neve.
+"""
+tarefas = ["artifacts:snowshoes"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_steadfast_spikes"
+tipo = "peca"
+pos = [8.3, 13.3]
+titulo = "[artifacts:steadfast_spikes]"
+icone = "artifacts:steadfast_spikes"
+texto = """
+Ninguém empurra você.
+"""
+tarefas = ["artifacts:steadfast_spikes"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_flippers"
+tipo = "peca"
+pos = [9.4, 13.3]
+titulo = "[artifacts:flippers]"
+icone = "artifacts:flippers"
+texto = """
+Nada mais rápido.
+"""
+tarefas = ["artifacts:flippers"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_rooted_boots"
+tipo = "peca"
+pos = [10.5, 13.3]
+titulo = "[artifacts:rooted_boots]"
+icone = "artifacts:rooted_boots"
+texto = """
+Andar na grama mata a fome.
+"""
+tarefas = ["artifacts:rooted_boots"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "art_whoopee_cushion"
+tipo = "peca"
+pos = [11.6, 13.3]
+titulo = "[artifacts:whoopee_cushion]"
+icone = "artifacts:whoopee_cushion"
+texto = """
+Faz exatamente o que você está pensando.
+"""
+tarefas = ["artifacts:whoopee_cushion"]
+premios = ["xp:80"]
+
+[[quest]]
+id = "dez"
+tipo = "marco"
+pos = [14, 10.5]
+titulo = "Dez artefatos"
+icone = "artifacts:crystal_heart"
+texto = """
+Quase um museu. Quase um camelô.
+"""
+tarefas = ["ok:Dez!"]
+premios = ["minecraft:golden_apple*4", "xp:800"]
+depois = ["art_umbrella", "art_everlasting_beef", "art_eternal_steak", "art_plastic_drinking_hat", "art_novelty_drinking_hat", "art_snorkel", "art_night_vision_goggles", "art_villager_hat", "art_superstitious_hat", "art_cowboy_hat", "art_anglers_hat", "art_lucky_scarf", "art_scarf_of_invisibility", "art_cross_necklace", "art_panic_necklace", "art_shock_pendant", "art_flame_pendant", "art_thorn_pendant", "art_charm_of_sinking", "art_cloud_in_a_bottle", "art_obsidian_skull", "art_antidote_vessel", "art_universal_attractor", "art_crystal_heart", "art_helium_flamingo", "art_chorus_totem", "art_digging_claws", "art_feral_claws", "art_power_glove", "art_fire_gauntlet", "art_pocket_piston", "art_vampiric_glove", "art_golden_hook", "art_onion_ring", "art_pickaxe_heater", "art_aqua_dashers", "art_bunny_hoppers", "art_kitty_slippers", "art_running_shoes", "art_snowshoes", "art_steadfast_spikes", "art_flippers", "art_rooted_boots", "art_whoopee_cushion"]
+minimo = 10
+sem_linha = true
+
+[[quest]]
+id = "todos"
+tipo = "marco"
+pos = [14, 12.7]
+titulo = "Museu completo"
+icone = "artifacts:whoopee_cushion"
+texto = """
+Todos. Até a almofada.
+"""
+tarefas = ["ok:Todos!"]
+premios = ["minecraft:netherite_ingot*2", "xp:4000"]
+depois = ["art_umbrella", "art_everlasting_beef", "art_eternal_steak", "art_plastic_drinking_hat", "art_novelty_drinking_hat", "art_snorkel", "art_night_vision_goggles", "art_villager_hat", "art_superstitious_hat", "art_cowboy_hat", "art_anglers_hat", "art_lucky_scarf", "art_scarf_of_invisibility", "art_cross_necklace", "art_panic_necklace", "art_shock_pendant", "art_flame_pendant", "art_thorn_pendant", "art_charm_of_sinking", "art_cloud_in_a_bottle", "art_obsidian_skull", "art_antidote_vessel", "art_universal_attractor", "art_crystal_heart", "art_helium_flamingo", "art_chorus_totem", "art_digging_claws", "art_feral_claws", "art_power_glove", "art_fire_gauntlet", "art_pocket_piston", "art_vampiric_glove", "art_golden_hook", "art_onion_ring", "art_pickaxe_heater", "art_aqua_dashers", "art_bunny_hoppers", "art_kitty_slippers", "art_running_shoes", "art_snowshoes", "art_steadfast_spikes", "art_flippers", "art_rooted_boots", "art_whoopee_cushion"]
+sem_linha = true
+
+[[faixa]]
+arquivo = "mapa"
+texto = "Estruturas gigantes"
+pos = [6.6, 14.8]
+altura = 0.9
+
+[[quest]]
+id = "wda_abandoned_temple"
+tipo = "peca"
+pos = [1.2, 16.2]
+titulo = "Templo Abandonado"
+icone = "minecraft:mossy_cobblestone"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_abandoned_temple|Templo Abandonado|minecraft:mossy_cobblestone"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_aviary"
+tipo = "peca"
+pos = [2.3, 16.2]
+titulo = "Aviário"
+icone = "minecraft:feather"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_aviary|Aviário|minecraft:feather"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_bandit_towers"
+tipo = "peca"
+pos = [3.4, 16.2]
+titulo = "Torres dos Bandidos"
+icone = "minecraft:crossbow"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_bandit_towers|Torres dos Bandidos|minecraft:crossbow"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_bandit_village"
+tipo = "peca"
+pos = [4.5, 16.2]
+titulo = "Vila dos Bandidos"
+icone = "minecraft:campfire"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_bandit_village|Vila dos Bandidos|minecraft:campfire"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_ceryneian_hind"
+tipo = "peca"
+pos = [5.6, 16.2]
+titulo = "Corça de Cerineia"
+icone = "minecraft:gold_block"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_ceryneian_hind|Corça de Cerineia|minecraft:gold_block"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_coliseum"
+tipo = "peca"
+pos = [6.7, 16.2]
+titulo = "Coliseu"
+icone = "minecraft:iron_sword"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_coliseum|Coliseu|minecraft:iron_sword"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_foundry"
+tipo = "peca"
+pos = [7.8, 16.2]
+titulo = "Fundição"
+icone = "minecraft:blast_furnace"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_foundry|Fundição|minecraft:blast_furnace"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_heavenly_challenger"
+tipo = "peca"
+pos = [8.9, 16.2]
+titulo = "Desafiante Celeste"
+icone = "minecraft:white_banner"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_heavenly_challenger|Desafiante Celeste|minecraft:white_banner"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_heavenly_conqueror"
+tipo = "peca"
+pos = [1.2, 17.3]
+titulo = "Conquistador Celeste"
+icone = "minecraft:red_banner"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_heavenly_conqueror|Conquistador Celeste|minecraft:red_banner"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_heavenly_rider"
+tipo = "peca"
+pos = [2.3, 17.3]
+titulo = "Cavaleiro Celeste"
+icone = "minecraft:blue_banner"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_heavenly_rider|Cavaleiro Celeste|minecraft:blue_banner"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_illager_corsair_or_illager_galley"
+tipo = "peca"
+pos = [3.4, 17.3]
+titulo = "Navio dos Illagers"
+icone = "minecraft:oak_boat"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_illager_corsair_or_illager_galley|Navio dos Illagers|minecraft:oak_boat"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_illager_fort"
+tipo = "peca"
+pos = [4.5, 17.3]
+titulo = "Forte dos Illagers"
+icone = "minecraft:iron_axe"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_illager_fort|Forte dos Illagers|minecraft:iron_axe"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_infested_temple"
+tipo = "peca"
+pos = [5.6, 17.3]
+titulo = "Templo Infestado"
+icone = "minecraft:cobweb"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_infested_temple|Templo Infestado|minecraft:cobweb"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_keep_kayra"
+tipo = "peca"
+pos = [6.7, 17.3]
+titulo = "Fortaleza Kayra"
+icone = "minecraft:stone_bricks"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_keep_kayra|Fortaleza Kayra|minecraft:stone_bricks"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_mechanical_nest"
+tipo = "peca"
+pos = [7.8, 17.3]
+titulo = "Ninho Mecânico"
+icone = "minecraft:redstone"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_mechanical_nest|Ninho Mecânico|minecraft:redstone"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_mining_system"
+tipo = "peca"
+pos = [8.9, 17.3]
+titulo = "Complexo de Mineração"
+icone = "minecraft:iron_pickaxe"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_mining_system|Complexo de Mineração|minecraft:iron_pickaxe"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_monasteries"
+tipo = "peca"
+pos = [1.2, 18.4]
+titulo = "Mosteiro"
+icone = "minecraft:bell"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_monasteries|Mosteiro|minecraft:bell"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_mushroom_mines"
+tipo = "peca"
+pos = [2.3, 18.4]
+titulo = "Minas de Cogumelo"
+icone = "minecraft:red_mushroom_block"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_mushroom_mines|Minas de Cogumelo|minecraft:red_mushroom_block"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_plague_asylum"
+tipo = "peca"
+pos = [3.4, 18.4]
+titulo = "Asilo da Praga"
+icone = "minecraft:poisonous_potato"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_plague_asylum|Asilo da Praga|minecraft:poisonous_potato"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_scorched_mines"
+tipo = "peca"
+pos = [4.5, 18.4]
+titulo = "Minas Queimadas"
+icone = "minecraft:magma_block"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_scorched_mines|Minas Queimadas|minecraft:magma_block"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_shiraz_palace"
+tipo = "peca"
+pos = [5.6, 18.4]
+titulo = "Palácio de Shiraz"
+icone = "minecraft:chiseled_sandstone"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_shiraz_palace|Palácio de Shiraz|minecraft:chiseled_sandstone"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_thornborn_towers"
+tipo = "peca"
+pos = [6.7, 18.4]
+titulo = "Torres de Espinho"
+icone = "minecraft:rose_bush"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_thornborn_towers|Torres de Espinho|minecraft:rose_bush"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_typhon"
+tipo = "peca"
+pos = [7.8, 18.4]
+titulo = "Tífon"
+icone = "minecraft:prismarine"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_typhon|Tífon|minecraft:prismarine"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "wda_undead_pirate_ship"
+tipo = "peca"
+pos = [8.9, 18.4]
+titulo = "Navio Pirata Morto-vivo"
+icone = "minecraft:skeleton_skull"
+texto = """
+Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você.
+"""
+tarefas = ["adv:dungeons_arise:find_undead_pirate_ship|Navio Pirata Morto-vivo|minecraft:skeleton_skull"]
+premios = ["minecraft:emerald*3", "xp:100"]
+
+[[quest]]
+id = "gigantes"
+tipo = "marco"
+pos = [12, 17.3]
+titulo = "Turista profissional"
+sub = "Doze gigantes visitadas"
+icone = "minecraft:filled_map"
+texto = """
+Metade delas. A outra metade ainda está por aí, esperando.
+"""
+tarefas = ["ok:Doze!"]
+premios = ["minecraft:diamond*8", "xp:1500"]
+depois = ["wda_abandoned_temple", "wda_aviary", "wda_bandit_towers", "wda_bandit_village", "wda_ceryneian_hind", "wda_coliseum", "wda_foundry", "wda_heavenly_challenger", "wda_heavenly_conqueror", "wda_heavenly_rider", "wda_illager_corsair_or_illager_galley", "wda_illager_fort", "wda_infested_temple", "wda_keep_kayra", "wda_mechanical_nest", "wda_mining_system", "wda_monasteries", "wda_mushroom_mines", "wda_plague_asylum", "wda_scorched_mines", "wda_shiraz_palace", "wda_thornborn_towers", "wda_typhon", "wda_undead_pirate_ship"]
+minimo = 12
+sem_linha = true

@@ -1,0 +1,21 @@
+{
+ "criteria": {
+  "n3": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "spikyspikes:iron_spike",
+       "spikyspikes:golden_spike",
+       "spikyspikes:diamond_spike"
+      ],
+      "count": {
+       "min": 3
+      }
+     }
+    ]
+   }
+  }
+ }
+}

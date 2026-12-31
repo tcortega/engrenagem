@@ -1,0 +1,18 @@
+{
+icon: "minecraft:chest"
+id: "76AA6C4CF3871D65"
+loot_size: 3
+order_index: 3
+rewards: [
+{ item: "minecraft:gold_ingot", count: 24, weight: 4.0f }
+{ item: "minecraft:redstone", count: 64, weight: 4.0f }
+{ item: "minecraft:lapis_lazuli", count: 48, weight: 3.0f }
+{ item: "techreborn:tin_ingot", count: 24, weight: 3.0f }
+{ item: "create:zinc_ingot", count: 24, weight: 3.0f }
+{ item: "minecraft:diamond", count: 4, weight: 2.0f }
+{ item: "minecraft:experience_bottle", count: 24, weight: 3.0f }
+{ item: "minecraft:slime_ball", count: 12, weight: 2.0f }
+]
+title: "Caixa do Ato 2"
+use_title: true
+}

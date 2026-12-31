@@ -1,0 +1,47 @@
+# Conquistas invisiveis usadas por feito:<nome>. Cada criterio tem trigger e conditions (JSON do Minecraft 1.20.1).
+# qualquer = true: basta um dos criterios.
+
+[veio]
+qualquer = true
+
+[veio.ferramenta]
+trigger = "minecraft:inventory_changed"
+conditions = '{"items": [{"enchantments": [{"enchantment": "veinmining:vein_mining"}]}]}'
+
+[veio.livro]
+trigger = "minecraft:inventory_changed"
+conditions = '{"items": [{"stored_enchantments": [{"enchantment": "veinmining:vein_mining"}]}]}'
+
+[raridade.a]
+trigger = "minecraft:inventory_changed"
+conditions = '{"items": [{"nbt": "{affix_data:{}}"}]}'
+
+[aquecimento]
+qualquer = true
+
+[aquecimento.moinho]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:illager_windmill"}}}'
+
+[aquecimento.farol]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:lighthouse"}}}'
+
+[aquecimento.acampamento]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:illager_campsite"}}}'
+
+[navio]
+qualquer = true
+
+[navio.rider]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:heavenly_rider"}}}'
+
+[navio.conqueror]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:heavenly_conqueror"}}}'
+
+[navio.challenger]
+trigger = "minecraft:location"
+conditions = '{"player": {"location": {"structure": "dungeons_arise:heavenly_challenger"}}}'

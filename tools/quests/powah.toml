@@ -1,0 +1,226 @@
+titulo = "Powah"
+icone = "powah:reactor_starter"
+foco = "cabo"
+sub = ["Um mod, uma função: energia"]
+
+[[faixa]]
+arquivo = "energia"
+texto = "Energia"
+pos = [7.0, -2.4]
+altura = 0.9
+
+[[quest]]
+id = "pasta"
+antigo = "powah/pasta"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Cola elétrica"
+sub = "Pasta Dielétrica, muita"
+icone = "powah:dielectric_paste"
+texto = """
+O Powah gera, guarda e leva energia. Só isso, e faz muito bem.
+
+Três carvões, duas argilas e um balde de lava fazem **24** pastas. O balde volta.
+Todo item dele vai do Starter até o Nitro, sempre na mesma ordem.
+"""
+tarefas = ["powah:dielectric_paste*16"]
+premios = ["minecraft:clay_ball*16", "xp:30"]
+
+[[quest]]
+id = "casing"
+antigo = "powah/casing"
+pos = [2, 0]
+titulo = "Carcaça e capacitor"
+icone = "powah:dielectric_casing"
+texto = """
+Os dois ingredientes de tudo. Faça uns quatro de cada, você vai gastar.
+"""
+tarefas = ["powah:dielectric_casing", "powah:capacitor_basic_tiny*2"]
+premios = ["powah:dielectric_paste*8", "xp:50"]
+depois = ["pasta"]
+
+[[quest]]
+id = "furnator"
+antigo = "powah/furnator"
+pos = [4, -1]
+titulo = "Furnator"
+sub = "Carvão vira energia"
+icone = "powah:furnator_starter"
+texto = """
+O gerador mais fácil do pack. Coloca carvão, sai energia.
+
+O nível seguinte gera bem mais por segundo, e come carvão no mesmo ritmo. Quem gasta pouco pode ficar no primeiro.
+"""
+tarefas = ["powah:furnator_starter"]
+premios = ["minecraft:coal*32", "xp:80"]
+depois = ["casing"]
+
+[[quest]]
+id = "magmator"
+antigo = "powah/magmator"
+tipo = "opcional"
+pos = [4, 1]
+titulo = "Magmator"
+sub = "O mesmo, só que com lava"
+icone = "powah:magmator_starter"
+texto = """
+Gera o mesmo que o Furnator do mesmo nível, usando lava. Bom para quem mora no Nether.
+"""
+tarefas = ["powah:magmator_starter"]
+premios = ["minecraft:bucket*2", "xp:80"]
+depois = ["casing"]
+
+[[quest]]
+id = "solar"
+antigo = "powah/solar"
+tipo = "opcional"
+pos = [2, 2]
+titulo = "Painel solar"
+sub = "Pouco, mas de graça e para sempre"
+icone = "powah:solar_panel_starter"
+texto = """
+Precisa ver o céu e só funciona de dia. Rende bem pouco: use para manter algo pequeno ligado longe da base.
+
+Truque: a [powah:lens_of_ender] faz ele enxergar **através dos blocos**.
+"""
+tarefas = ["powah:solar_panel_starter"]
+premios = ["powah:photoelectric_pane*2", "xp:80"]
+depois = ["casing"]
+
+[[quest]]
+id = "termo"
+tipo = "opcional"
+pos = [4, 2.8]
+titulo = "Água fria, bloco quente"
+icone = "powah:thermo_generator_starter"
+texto = """
+Coloque em cima de lava ou de magma e encha de água. Gera sem gastar o bloco quente.
+
+É pouco, mas roda sozinho. O bloco de Cristal Blazing é o mais quente de todos.
+"""
+tarefas = ["powah:thermo_generator_starter"]
+premios = ["xp:80"]
+depois = ["magmator"]
+
+[[quest]]
+id = "cabo"
+antigo = "powah/cabo"
+pos = [6, 0]
+titulo = "Cabo e célula"
+icone = "powah:energy_cell_starter"
+texto = """
+O cabo leva, a célula guarda. A energia serve para Tech Reborn, AE2 e tudo mais.
+
+Cada cabo tem um **limite**. Gerador forte com cabo Starter é banho de canudinho.
+Clique com a [powah:wrench] nas pontas para escolher se ali entra ou sai energia.
+"""
+tarefas = ["powah:energy_cable_starter*8", "powah:energy_cell_starter"]
+premios = ["powah:wrench", "xp:100"]
+depois = ["furnator"]
+
+[[quest]]
+id = "orb"
+antigo = "powah/orb"
+pos = [8, 0]
+titulo = "Energizing Orb"
+sub = "Itens cozidos no raio"
+icone = "powah:energizing_orb"
+texto = """
+Coloque os itens no orbe. Varas de energia a até 4 blocos disparam nele.
+
+* A **vara** fica em cima de um cabo ou de uma célula. O orbe não precisa de energia.
+* Perto um do outro, eles se ligam sozinhos. Se não ligar, use a [powah:wrench] no modo de ligação.
+
+Ferro com ouro vira **Aço Energizado**.
+"""
+tarefas = ["powah:energizing_orb", "powah:energizing_rod_starter", "powah:steel_energized*4"]
+premios = ["minecraft:gold_ingot*8", "xp:150"]
+depois = ["cabo"]
+
+[[quest]]
+id = "blazing"
+antigo = "powah/blazing"
+pos = [10, -1]
+titulo = "Cristal Blazing"
+icone = "powah:crystal_blazing"
+texto = """
+Uma vara de blaze no orbe. Mais varas de energia em volta deixam o processo mais rápido.
+"""
+tarefas = ["powah:crystal_blazing*4"]
+premios = ["minecraft:blaze_rod*4", "xp:150"]
+depois = ["orb"]
+
+[[quest]]
+id = "niotic"
+antigo = "powah/niotic"
+pos = [12, -1]
+titulo = "Cristal Niotic"
+sub = "Diamante com um choque de 300 mil"
+icone = "powah:crystal_niotic"
+texto = """
+Depois dele vem o Spirited, feito com esmeralda, e por fim o Nitro, que pede uma estrela do Nether.
+"""
+tarefas = ["powah:crystal_niotic*2"]
+premios = ["minecraft:diamond*2", "xp:200"]
+depois = ["blazing"]
+
+[[quest]]
+id = "nitro"
+tipo = "opcional"
+pos = [14, -1]
+titulo = "Cristal Nitro"
+sub = "O topo"
+icone = "powah:crystal_nitro"
+texto = """
+Vinte milhões de energia em uma estrela do Nether, dois blocos de redstone e um de Cristal Blazing. Saem **dezesseis**.
+"""
+tarefas = ["powah:crystal_nitro"]
+premios = ["xp:1000"]
+depois = ["niotic"]
+
+[[quest]]
+id = "reator"
+antigo = "powah/reator"
+pos = [10, 1]
+titulo = "Reator"
+sub = "Não explode. Relaxa"
+icone = "powah:reactor_starter"
+texto = """
+Leve **36 blocos** e coloque um no meio de uma área livre de 3 por 3 com 4 de altura. Ele se monta sozinho.
+
+Ele usa [powah:uraninite], que se acha minerando. **Água** esfria, e quente ele rende menos. Carvão economiza combustível e redstone acelera, mas os dois esquentam.
+"""
+tarefas = ["powah:uraninite*8", "powah:reactor_starter*36"]
+premios = ["powah:uraninite*16", "xp:400"]
+depois = ["orb"]
+
+[[quest]]
+id = "player"
+antigo = "powah/player"
+pos = [12, 1]
+titulo = "Carregador sem fio"
+sub = "Do seu bolso, a qualquer distância"
+icone = "powah:player_transmitter_starter"
+texto = """
+Clique com a [powah:binding_card] para ligar ela a você e coloque no transmissor. Tudo que é elétrico no seu inventário carrega sozinho.
+
+A receita pede uma Pérola de Jogador: use a [powah:aerial_pearl] em um **zumbi**.
+Para funcionar em outra dimensão, use a carta em um enderman.
+"""
+tarefas = ["powah:player_transmitter_starter", "powah:binding_card"]
+premios = ["xp:250"]
+depois = ["reator"]
+
+[[quest]]
+id = "gate"
+antigo = "powah/gate"
+tipo = "opcional"
+pos = [8, 2]
+titulo = "Energia sem cabo"
+icone = "powah:ender_gate_starter"
+texto = """
+Os portões e as células Ender dividem a mesma energia, onde quer que estejam. Coloque no mesmo **canal** e pronto.
+"""
+tarefas = ["tem:powah:ender_gate_starter,powah:ender_cell_starter|Portão ou célula Ender|powah:ender_gate_starter"]
+premios = ["minecraft:ender_pearl*4", "xp:200"]
+depois = ["orb"]

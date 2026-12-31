@@ -1,0 +1,24 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "darkutils:filter_animal",
+       "darkutils:filter_child",
+       "darkutils:filter_player",
+       "darkutils:filter_hostile",
+       "darkutils:filter_undead",
+       "darkutils:filter_villager",
+       "darkutils:filter_golem",
+       "darkutils:filter_arthropod",
+       "darkutils:filter_slime"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

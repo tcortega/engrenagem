@@ -1,0 +1,330 @@
+titulo = "Tech Reborn"
+icone = "techreborn:industrial_grinder"
+foco = "circuito"
+sub = ["Máquina de caixa, cabo e um manual grosso"]
+
+[[faixa]]
+arquivo = "bancada_tr"
+texto = "Primeira oficina"
+pos = [4.0, -3.4]
+altura = 0.9
+
+[[faixa]]
+arquivo = "industria"
+texto = "Indústria"
+pos = [5.0, 5.8]
+altura = 0.9
+
+[[quest]]
+id = "treetap"
+antigo = "techreborn/treetap"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Seringueira"
+sub = "Toda a indústria começa com uma árvore"
+icone = "techreborn:sap"
+texto = """
+Máquinas elétricas que resolvem: moer, assar, misturar, comprimir. É o caminho mais direto do pack.
+
+Ache uma **seringueira** no mato. Use o [techreborn:treetap] nos pontos de resina do tronco.
+Plante umas quatro perto da base. O ponto de resina se enche de novo com o tempo.
+"""
+tarefas = ["techreborn:treetap", "techreborn:sap*8"]
+premios = ["techreborn:rubber_sapling*4", "xp:50"]
+
+[[quest]]
+id = "borracha"
+antigo = "techreborn/borracha"
+pos = [2, -1]
+titulo = "Borracha e cabo"
+icone = "techreborn:insulated_copper_cable"
+texto = """
+Asse a seiva e use a borracha para encapar o cabo de cobre.
+
+Cabo sem capa **dá choque**. Dá para descobrir isso sozinho, mas não precisa.
+"""
+tarefas = ["techreborn:rubber*6", "techreborn:insulated_copper_cable*3"]
+premios = ["minecraft:copper_ingot*16", "xp:50"]
+depois = ["treetap"]
+
+[[quest]]
+id = "refinado"
+antigo = "techreborn/refinado"
+pos = [2, 1]
+titulo = "Ferro assado de novo"
+icone = "techreborn:refined_iron_ingot"
+texto = """
+Coloque **lingote** de ferro na fornalha. Ele sai refinado. Sim, é só isso.
+
+Oito em volta de nada fazem a Carcaça de Máquina, que vai em todas.
+"""
+tarefas = ["techreborn:refined_iron_ingot*16"]
+premios = ["minecraft:iron_ingot*16", "xp:50"]
+depois = ["treetap"]
+
+[[quest]]
+id = "circuito"
+antigo = "techreborn/circuito"
+pos = [4, 0]
+titulo = "Circuito eletrônico"
+sub = "Faça dez. Depois faça mais dez"
+icone = "techreborn:electronic_circuit"
+texto = """
+Seis cabos encapados, dois redstones e um ferro refinado no meio. Toda máquina pede pelo menos um.
+"""
+tarefas = ["techreborn:electronic_circuit*4", "techreborn:basic_machine_frame"]
+premios = ["minecraft:redstone*32", "xp:80"]
+depois = ["borracha", "refinado"]
+
+[[quest]]
+id = "gerador"
+antigo = "techreborn/gerador"
+pos = [6, 0]
+titulo = "Ligou!"
+sub = "O gerador a carvão"
+icone = "techreborn:solid_fuel_generator"
+texto = """
+Queima qualquer combustível de fornalha. Encoste na máquina ou leve com cabo.
+
+Já tem um Furnator do Powah? Pode usar ele no lugar, a energia é a mesma.
+"""
+tarefas = ["techreborn:solid_fuel_generator"]
+premios = ["minecraft:coal*32", "xp:80"]
+depois = ["circuito"]
+
+[[quest]]
+id = "grinder"
+antigo = "techreborn/grinder"
+pos = [8, -1]
+titulo = "Moedor"
+sub = "Um bloco de minério vira dois brutos"
+icone = "techreborn:grinder"
+texto = """
+Repare: é o **bloco de minério** que dobra. O ferro bruto que cai da picareta não dobra.
+
+Por isso, minere com Toque Suave e traga o bloco inteiro.
+"""
+tarefas = ["techreborn:grinder"]
+premios = ["minecraft:iron_ore*16", "xp:100"]
+depois = ["gerador"]
+
+[[quest]]
+id = "forno"
+antigo = "techreborn/forno"
+pos = [8, 1]
+titulo = "Fornalha elétrica"
+icone = "techreborn:electric_furnace"
+texto = """
+Assa sem carvão. Moedor de um lado, fornalha do outro, funil no meio: pronto, sua primeira linha automática.
+
+As máquinas deixam escolher por qual lado entra e sai item. Clique nas abas da lateral da tela.
+"""
+tarefas = ["techreborn:electric_furnace"]
+premios = ["minecraft:hopper*2", "xp:80"]
+depois = ["gerador"]
+
+[[quest]]
+id = "extrator"
+antigo = "techreborn/extrator"
+tipo = "opcional"
+pos = [4, -2]
+titulo = "Extrator"
+sub = "Três borrachas por seiva"
+icone = "techreborn:extractor"
+texto = """
+A fornalha dá uma borracha por seiva. O extrator dá **três**. Ele também tira borracha do próprio tronco da seringueira.
+"""
+tarefas = ["techreborn:extractor"]
+premios = ["techreborn:sap*8", "xp:80"]
+depois = ["circuito"]
+
+[[quest]]
+id = "drill"
+antigo = "techreborn/drill"
+tipo = "opcional"
+pos = [6, -2]
+titulo = "Furadeira e motosserra"
+icone = "techreborn:basic_drill"
+texto = """
+Ferramenta que não quebra, só descarrega. Coloque em uma bateria do Tech Reborn para carregar.
+"""
+tarefas = ["tem:techreborn:basic_drill,techreborn:advanced_drill,techreborn:industrial_drill,techreborn:basic_chainsaw,techreborn:advanced_chainsaw|Furadeira ou motosserra|techreborn:basic_drill"]
+premios = ["techreborn:red_cell_battery", "xp:80"]
+depois = ["circuito"]
+
+[[quest]]
+id = "bateria"
+antigo = "techreborn/bateria"
+pos = [6, 2]
+titulo = "Guardar energia"
+icone = "techreborn:low_voltage_su"
+texto = """
+Fica entre o gerador e as máquinas. A sobra fica guardada, e ela carrega ferramentas também.
+
+O lado com o **ponto** é a saída. Se nada recebe energia, é porque está virado.
+"""
+tarefas = ["techreborn:low_voltage_su"]
+premios = ["techreborn:insulated_copper_cable*12", "xp:80"]
+depois = ["gerador"]
+
+[[quest]]
+id = "liga"
+antigo = "techreborn/liga"
+pos = [0, 9]
+titulo = "Fundição de ligas"
+icone = "techreborn:alloy_smelter"
+texto = """
+Dois metais entram, uma liga sai. Três cobres com um estanho dão bronze.
+
+Bronze faz a chave de boca, e a chave faz você parar de quebrar máquina no soco.
+"""
+tarefas = ["techreborn:alloy_smelter", "techreborn:bronze_ingot*8"]
+premios = ["minecraft:copper_ingot*24", "xp:100"]
+depois = ["grinder", "forno"]
+sem_linha = true
+
+[[quest]]
+id = "wrench"
+antigo = "techreborn/wrench"
+tipo = "opcional"
+pos = [0, 10.8]
+titulo = "Chave de boca"
+icone = "techreborn:wrench"
+texto = """
+Agachado, um clique desmonta a máquina e devolve ela inteira.
+"""
+tarefas = ["techreborn:wrench"]
+premios = ["xp:50"]
+depois = ["liga"]
+
+[[quest]]
+id = "adv"
+antigo = "techreborn/adv"
+pos = [2, 9]
+titulo = "Segundo nível"
+sub = "Circuito e carcaça avançados"
+icone = "techreborn:advanced_machine_frame"
+texto = """
+O circuito é o de sempre com lápis-lazúli e glowstone. A carcaça pede placa de carbono e de liga avançada, e para as duas você precisa do [techreborn:compressor|Compressor].
+"""
+tarefas = ["techreborn:advanced_circuit*4", "techreborn:advanced_machine_frame"]
+premios = ["minecraft:glowstone_dust*16", "xp:150"]
+depois = ["liga"]
+
+[[quest]]
+id = "auto"
+antigo = "techreborn/auto"
+tipo = "opcional"
+pos = [2, 10.8]
+titulo = "Bancada que trabalha sozinha"
+icone = "techreborn:auto_crafting_table"
+texto = """
+Mostre uma receita e ela repete enquanto tiver material. Boa para tocha, tábua e circuito, antes do autocraft do AE2.
+"""
+tarefas = ["techreborn:auto_crafting_table"]
+premios = ["xp:100"]
+depois = ["adv"]
+
+[[quest]]
+id = "termica"
+tipo = "opcional"
+pos = [2, 7.2]
+titulo = "Lava que vira energia"
+icone = "techreborn:thermal_generator"
+texto = """
+Um balde de lava dura bastante, e o Nether inteiro é feito disso.
+"""
+tarefas = ["techreborn:thermal_generator"]
+premios = ["minecraft:lava_bucket*1", "xp:120"]
+depois = ["adv"]
+
+[[quest]]
+id = "ibf"
+antigo = "techreborn/ibf"
+pos = [4, 8.2]
+titulo = "Alto-forno industrial"
+sub = "O portão do aço"
+icone = "techreborn:industrial_blast_furnace"
+texto = """
+É uma estrutura. Abra a máquina e aperte o botão do **holograma**: ela mostra no mundo onde vai cada bloco.
+
+A carcaça usada muda o **calor**. Aço pede 1000. Titânio e tungstênio pedem bem mais, então troque as carcaças por melhores.
+"""
+tarefas = ["techreborn:industrial_blast_furnace"]
+premios = ["techreborn:basic_machine_casing*8", "xp:250"]
+depois = ["adv"]
+
+[[quest]]
+id = "igrind"
+antigo = "techreborn/igrind"
+pos = [4, 9.8]
+titulo = "Triturador industrial"
+sub = "O minério de verdade estava nos restos"
+icone = "techreborn:industrial_grinder"
+texto = """
+Outra estrutura, com água dentro. Rende mais que o moedor e ainda solta **subprodutos**: é daqui que vêm metais que você não acha minerando.
+"""
+tarefas = ["techreborn:industrial_grinder"]
+premios = ["minecraft:diamond*2", "xp:250"]
+depois = ["adv"]
+
+[[quest]]
+id = "quimica"
+tipo = "opcional"
+pos = [6, 9.8]
+titulo = "Centrífuga e eletrolisador"
+sub = "Separar tudo em tudo"
+icone = "techreborn:industrial_centrifuge"
+texto = """
+Os dois quebram um material nas partes dele. Quase tudo pede [techreborn:cell|Células] vazias para guardar o que sai.
+
+Procure no EMI o metal que falta e veja de onde ele sai. É o jogo dentro do jogo.
+"""
+tarefas = ["techreborn:industrial_centrifuge", "techreborn:industrial_electrolyzer"]
+premios = ["techreborn:cell*16", "xp:200"]
+depois = ["igrind"]
+
+[[quest]]
+id = "nano"
+pos = [6, 8.2]
+titulo = "Armadura Nano"
+icone = "techreborn:nano_chestplate"
+texto = """
+Placa de carbono, circuito e cristal de energia. Ela gasta energia no lugar de durabilidade.
+
+Mantenha carregada. A visão noturna do capacete liga com {key.techreborn.suitNightVision}.
+"""
+tarefas = ["techreborn:nano_chestplate"]
+premios = ["techreborn:carbon_plate*4", "xp:300"]
+depois = ["ibf"]
+
+[[quest]]
+id = "iridio"
+pos = [8, 9]
+titulo = "Irídio"
+sub = "O metal do fim do jogo"
+icone = "techreborn:iridium_alloy_plate"
+texto = """
+Raro demais para achar no chão. A placa se faz no Implosion Compressor, com o lingote e **oito TNTs**.
+
+É segura. A gente acha.
+"""
+tarefas = ["techreborn:iridium_alloy_plate"]
+premios = ["minecraft:tnt*16", "xp:400"]
+depois = ["nano", "igrind"]
+
+[[quest]]
+id = "fusao"
+antigo = "techreborn/fusao"
+pos = [10, 9]
+titulo = "Fusão"
+sub = "Um sol no quintal"
+icone = "techreborn:fusion_control_computer"
+texto = """
+Um anel de bobinas em volta do computador. Precisa de **muita** energia só para dar a partida, e depois devolve com juros.
+
+Não tem nada maior que isto no Tech Reborn. Tire print.
+"""
+tarefas = ["techreborn:fusion_control_computer"]
+premios = ["xp:3000"]
+depois = ["iridio"]

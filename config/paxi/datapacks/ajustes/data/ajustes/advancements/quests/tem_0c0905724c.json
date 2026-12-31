@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "create:mechanical_saw",
+       "create:mechanical_drill",
+       "create:mechanical_harvester"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

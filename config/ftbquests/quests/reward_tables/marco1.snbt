@@ -1,0 +1,14 @@
+{
+icon: "minecraft:bundle"
+id: "42B64155D5A89562"
+loot_size: 1
+order_index: 0
+rewards: [
+{ item: "travelersbackpack:pickup_upgrade" }
+{ item: "minecraft:golden_apple", count: 3 }
+{ item: "minecraft:ender_pearl", count: 6 }
+{ item: "minecraft:arrow", count: 64 }
+]
+title: "Escolha um: kit de aventura"
+use_title: true
+}

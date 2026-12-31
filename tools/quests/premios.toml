@@ -1,0 +1,58 @@
+# Tabelas de premio. item*quantidade @peso
+# escolha: o jogador pega um. caixa: sorteia `sorteios` vezes.
+# Regra: nada aqui pode ser de nivel acima da quest que entrega.
+
+[tabela.marco1]
+titulo = "Escolha um: kit de aventura"
+icone = "minecraft:bundle"
+itens = ["travelersbackpack:pickup_upgrade", "minecraft:golden_apple*3", "minecraft:ender_pearl*6", "minecraft:arrow*64"]
+
+[tabela.ato1]
+titulo = "Caixa do Ato 1"
+icone = "minecraft:chest"
+sorteios = 3
+itens = ["minecraft:iron_ingot*16 @4", "minecraft:gold_ingot*12 @3", "minecraft:redstone*32 @4", "minecraft:lapis_lazuli*24 @3", "minecraft:emerald*8 @2", "minecraft:experience_bottle*12 @3", "minecraft:ender_pearl*3 @2", "minecraft:diamond*2 @1"]
+
+[tabela.marco2]
+titulo = "Escolha um: empurrão na base"
+icone = "minecraft:bundle"
+itens = ["create:brass_ingot*16", "techreborn:electronic_circuit*8", "powah:capacitor_basic*16", "storagedrawers:upgrade_template*16"]
+
+[tabela.ato2]
+titulo = "Caixa do Ato 2"
+icone = "minecraft:chest"
+sorteios = 3
+itens = ["minecraft:gold_ingot*24 @4", "minecraft:redstone*64 @4", "minecraft:lapis_lazuli*48 @3", "techreborn:tin_ingot*24 @3", "create:zinc_ingot*24 @3", "minecraft:diamond*4 @2", "minecraft:experience_bottle*24 @3", "minecraft:slime_ball*12 @2"]
+
+[tabela.marco3]
+titulo = "Escolha um: para bater mais"
+icone = "minecraft:bundle"
+itens = ["zenith:gem_dust*24", "zenith:rare_material*8", "zenith:sigil_of_socketing*2", "minecraft:totem_of_undying"]
+
+[tabela.ato3]
+titulo = "Caixa do Ato 3"
+icone = "minecraft:chest"
+sorteios = 3
+itens = ["minecraft:diamond*8 @3", "minecraft:quartz*48 @4", "minecraft:blaze_rod*12 @3", "zenith:uncommon_material*12 @3", "zenith:gem_dust*12 @3", "minecraft:ender_pearl*12 @3", "minecraft:golden_apple*4 @3", "minecraft:netherite_scrap*2 @1"]
+
+[tabela.marco4]
+titulo = "Escolha um: a base agradece"
+icone = "minecraft:bundle"
+itens = ["ae2:engineering_processor*16", "techreborn:advanced_circuit*12", "powah:crystal_niotic*4", "create:precision_mechanism*6"]
+
+[tabela.ato4]
+titulo = "Caixa do Ato 4"
+icone = "minecraft:chest"
+sorteios = 3
+itens = ["minecraft:diamond*16 @3", "minecraft:netherite_scrap*4 @2", "ae2:fluix_crystal*32 @3", "ae2:sky_stone_block*32 @2", "techreborn:steel_ingot*24 @3", "powah:uraninite*24 @3", "minecraft:experience_bottle*48 @3", "minecraft:ender_pearl*16 @2"]
+
+[tabela.marco5]
+titulo = "Escolha um: você mereceu"
+icone = "minecraft:bundle"
+itens = ["minecraft:nether_star", "minecraft:netherite_ingot*4", "zenith:mythic_material*4", "techreborn:iridium_ingot*4"]
+
+[tabela.ato5]
+titulo = "Caixa do Ato 5"
+icone = "minecraft:chest"
+sorteios = 4
+itens = ["minecraft:netherite_ingot*2 @3", "minecraft:diamond_block*4 @3", "minecraft:shulker_shell*4 @3", "zenith:epic_material*8 @3", "minecraft:enchanted_golden_apple*2 @2", "minecraft:experience_bottle*64 @4", "minecraft:echo_shard*8 @2", "minecraft:nether_star @1"]

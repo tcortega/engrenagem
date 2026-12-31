@@ -1,0 +1,2340 @@
+{
+autofocus_id: "6C3C14F7052900DB"
+default_quest_shape: ""
+filename: "colecoes"
+group: "150701A6B7B45EC0"
+icon: "endrem:old_eye"
+id: "665F400EB66BAD24"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/olhos.png", order: -1, rotation: 0.0d, width: 3.7333d, x: 5.3d, y: -1.8d }
+{ height: 0.9d, image: "engrenagem:textures/quests/moldes.png", order: -1, rotation: 0.0d, width: 5.0667d, x: 6.8d, y: 2.8d }
+{ height: 0.9d, image: "engrenagem:textures/quests/artefatos.png", order: -1, rotation: 0.0d, width: 3.4333d, x: 7.3d, y: 8.6d }
+{ height: 0.9d, image: "engrenagem:textures/quests/mapa.png", order: -1, rotation: 0.0d, width: 6.9333d, x: 6.6d, y: 14.8d }
+]
+order_index: 18
+quest_links: [
+
+]
+quests: [
+{
+id: "7A2247129FAACD44"
+title: "[\"\", {\"translate\": \"item.endrem.old_eye\", \"color\": \"gold\"}]"
+x: 1.7d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú do templo do deserto. É raro, então visite vários."
+]
+icon: "endrem:old_eye"
+optional: true
+tasks: [
+{ id: "2522F70446C95EBE", type: "item", item: "endrem:old_eye" }
+]
+rewards: [
+{ id: "5DDFBDFE2E0AF08D", type: "xp", xp: 100 }
+]
+}
+{
+id: "7E0FC3AC54A3C846"
+title: "[\"\", {\"translate\": \"item.endrem.rogue_eye\", \"color\": \"gold\"}]"
+x: 2.8d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú do templo da selva. Metade deles tem."
+]
+icon: "endrem:rogue_eye"
+optional: true
+tasks: [
+{ id: "1D7578BE1390CF8D", type: "item", item: "endrem:rogue_eye" }
+]
+rewards: [
+{ id: "427402E9852891C4", type: "xp", xp: 100 }
+]
+}
+{
+id: "15129956659F3F5D"
+title: "[\"\", {\"translate\": \"item.endrem.cold_eye\", \"color\": \"gold\"}]"
+x: 3.9d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú no porão do iglu. Dois em cada três têm."
+]
+icon: "endrem:cold_eye"
+optional: true
+tasks: [
+{ id: "76D11B7627708A4A", type: "item", item: "endrem:cold_eye" }
+]
+rewards: [
+{ id: "6BF9D0A174B1AD2E", type: "xp", xp: 100 }
+]
+}
+{
+id: "6C3C14F7052900DB"
+title: "[\"\", {\"translate\": \"item.endrem.corrupted_eye\", \"color\": \"gold\"}]"
+x: 5.0d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú do posto de saqueadores."
+]
+icon: "endrem:corrupted_eye"
+optional: true
+tasks: [
+{ id: "402B55786356564C", type: "item", item: "endrem:corrupted_eye" }
+]
+rewards: [
+{ id: "51D2A6875C848373", type: "xp", xp: 100 }
+]
+}
+{
+id: "27ACE1A5AAD728D9"
+title: "[\"\", {\"translate\": \"item.endrem.black_eye\", \"color\": \"gold\"}]"
+x: 6.1d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Tesouro enterrado. O mapa vem de naufrágio."
+]
+icon: "endrem:black_eye"
+optional: true
+tasks: [
+{ id: "083B44BC24DAA492", type: "item", item: "endrem:black_eye" }
+]
+rewards: [
+{ id: "5503390738E4AC32", type: "xp", xp: 100 }
+]
+}
+{
+id: "68A6F9A6EE710740"
+title: "[\"\", {\"translate\": \"item.endrem.lost_eye\", \"color\": \"gold\"}]"
+x: 7.2d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Carrinho com baú, nas minas abandonadas."
+]
+icon: "endrem:lost_eye"
+optional: true
+tasks: [
+{ id: "1BEBDE60072A5A0B", type: "item", item: "endrem:lost_eye" }
+]
+rewards: [
+{ id: "2C0FE2228C9F6790", type: "xp", xp: 100 }
+]
+}
+{
+id: "66263BB2A2D815B9"
+title: "[\"\", {\"translate\": \"item.endrem.magical_eye\", \"color\": \"gold\"}]"
+x: 8.3d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Biblioteca da mansão da floresta, ou com sorte de um evoker."
+]
+icon: "endrem:magical_eye"
+optional: true
+tasks: [
+{ id: "125EAD4441732213", type: "item", item: "endrem:magical_eye" }
+]
+rewards: [
+{ id: "33459E7D80E6E3C2", type: "xp", xp: 100 }
+]
+}
+{
+id: "2C59041DAA88F74A"
+title: "[\"\", {\"translate\": \"item.endrem.nether_eye\", \"color\": \"gold\"}]"
+x: 9.4d
+y: -0.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú da fortaleza do Nether."
+]
+icon: "endrem:nether_eye"
+optional: true
+tasks: [
+{ id: "267C718552323D41", type: "item", item: "endrem:nether_eye" }
+]
+rewards: [
+{ id: "0A2894B2091BB94A", type: "xp", xp: 100 }
+]
+}
+{
+id: "73A732849452A179"
+title: "[\"\", {\"translate\": \"item.endrem.cursed_eye\", \"color\": \"gold\"}]"
+x: 1.7d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú do tesouro do bastião. Metade tem."
+]
+icon: "endrem:cursed_eye"
+optional: true
+tasks: [
+{ id: "455C4ABE3E42F793", type: "item", item: "endrem:cursed_eye" }
+]
+rewards: [
+{ id: "620594FB4FD49D00", type: "xp", xp: 100 }
+]
+}
+{
+id: "7C0C65078F54CF63"
+title: "[\"\", {\"translate\": \"item.endrem.wither_eye\", \"color\": \"gold\"}]"
+x: 2.8d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"[\"\", \"O Wither \", {\"text\": \"sempre\", \"color\": \"yellow\"}, \" solta.\"]"
+]
+icon: "endrem:wither_eye"
+optional: true
+tasks: [
+{ id: "1E829B6F1D64514E", type: "item", item: "endrem:wither_eye" }
+]
+rewards: [
+{ id: "590AC669978602DD", type: "xp", xp: 100 }
+]
+}
+{
+id: "43ED92F8665B18C4"
+title: "[\"\", {\"translate\": \"item.endrem.guardian_eye\", \"color\": \"gold\"}]"
+x: 3.9d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Guardião ancião, um em cada três."
+]
+icon: "endrem:guardian_eye"
+optional: true
+tasks: [
+{ id: "29D3AEF82D025C8E", type: "item", item: "endrem:guardian_eye" }
+]
+rewards: [
+{ id: "67571E16607F665D", type: "xp", xp: 100 }
+]
+}
+{
+id: "7C1A8AD4FEC41501"
+title: "[\"\", {\"translate\": \"item.endrem.witch_eye\", \"color\": \"gold\"}]"
+x: 5.0d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"[\"\", \"Bruxa solta a \", {\"translate\": \"item.endrem.witch_pupil\", \"color\": \"gold\"}, \". Depois é só fabricar.\"]"
+]
+icon: "endrem:witch_eye"
+optional: true
+tasks: [
+{ id: "145590CB0D19655F", type: "item", item: "endrem:witch_eye" }
+]
+rewards: [
+{ id: "1830D637E2622093", type: "xp", xp: 100 }
+]
+}
+{
+id: "15F24584508191F1"
+title: "[\"\", {\"translate\": \"item.endrem.undead_eye\", \"color\": \"gold\"}]"
+x: 6.1d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"[\"\", \"Cavalo esqueleto solta a \", {\"translate\": \"item.endrem.undead_soul\", \"color\": \"gold\"}, \". Depois é só fabricar.\"]"
+]
+icon: "endrem:undead_eye"
+optional: true
+tasks: [
+{ id: "70AE39157EB5F1C5", type: "item", item: "endrem:undead_eye" }
+]
+rewards: [
+{ id: "7341602778133D9F", type: "xp", xp: 100 }
+]
+}
+{
+id: "4AAF51BEAD76C49F"
+title: "[\"\", {\"translate\": \"item.endrem.exotic_eye\", \"color\": \"gold\"}]"
+x: 7.2d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Se fabrica. Leva corais e outras coisas do mar."
+]
+icon: "endrem:exotic_eye"
+optional: true
+tasks: [
+{ id: "2AC43E391F0E034A", type: "item", item: "endrem:exotic_eye" }
+]
+rewards: [
+{ id: "30F32665F0E16CF9", type: "xp", xp: 100 }
+]
+}
+{
+id: "1B0B6E2AA39DED84"
+title: "[\"\", {\"translate\": \"item.endrem.evil_eye\", \"color\": \"gold\"}]"
+x: 8.3d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"[\"\", \"Um clérigo no nível \", {\"text\": \"mestre\", \"color\": \"yellow\"}, \" vende.\"]"
+]
+icon: "endrem:evil_eye"
+optional: true
+tasks: [
+{ id: "102D5283E55302A6", type: "item", item: "endrem:evil_eye" }
+]
+rewards: [
+{ id: "3A368AFA6407741A", type: "xp", xp: 100 }
+]
+}
+{
+id: "55A19CB9E84AE8A3"
+title: "[\"\", {\"translate\": \"item.endrem.cryptic_eye\", \"color\": \"gold\"}]"
+x: 9.4d
+y: 0.7d
+shape: "rsquare"
+size: 0.8d
+description: [
+"[\"\", \"Às vezes vem de brinde ao \", {\"text\": \"encantar\", \"color\": \"yellow\"}, \" alguma coisa.\"]"
+]
+icon: "endrem:cryptic_eye"
+optional: true
+tasks: [
+{ id: "592E809A2C240653", type: "item", item: "endrem:cryptic_eye" }
+]
+rewards: [
+{ id: "719A7A6739DABEDA", type: "xp", xp: 100 }
+]
+}
+{
+id: "3A8A5D784E8DF5BF"
+title: "Doze de dezesseis"
+x: -1.2d
+y: 0.15d
+shape: "gear"
+size: 1.6d
+subtitle: "O portal não aceita repetido"
+description: [
+"Passe o mouse em cada olho para ver de onde ele vem."
+""
+"O primeiro que você achar já serve para jogar e seguir até a fortaleza. Mas cuidado, ele pode quebrar."
+]
+icon: "minecraft:end_portal_frame"
+tasks: [
+{ id: "5987A00CA55CB358", type: "checkmark", title: "Começar a caçada" }
+]
+rewards: [
+{ id: "10B9349C04BA09ED", type: "item", item: "minecraft:ender_pearl", count: 2 }
+]
+}
+{
+id: "56055D6CCC7F8096"
+title: "O portal está ao seu alcance"
+x: 11.8d
+y: 0.15d
+shape: "hexagon"
+size: 1.8d
+description: [
+"Doze olhos diferentes. Agora vá cumprimentar o dragão."
+]
+icon: "minecraft:ender_eye"
+dependencies: ["7A2247129FAACD44", "7E0FC3AC54A3C846", "15129956659F3F5D", "6C3C14F7052900DB", "27ACE1A5AAD728D9", "68A6F9A6EE710740", "66263BB2A2D815B9", "2C59041DAA88F74A", "73A732849452A179", "7C0C65078F54CF63", "43ED92F8665B18C4", "7C1A8AD4FEC41501", "15F24584508191F1", "4AAF51BEAD76C49F", "1B0B6E2AA39DED84", "55A19CB9E84AE8A3"]
+min_required_dependencies: 12
+hide_dependency_lines: true
+tasks: [
+{ id: "4096F62E4E05D66C", type: "checkmark", title: "Vamos nessa" }
+]
+rewards: [
+{ id: "4EFCD030F2061431", type: "item", item: "minecraft:golden_apple", count: 4 }
+{ id: "58C3BE2031658EBD", type: "xp", xp: 1000 }
+]
+}
+{
+id: "49FDE0AB90B91AFA"
+title: "Molde Coast"
+x: 0.6d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú de naufrágio."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:coast_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "32FBECE78F3A754D", type: "item", item: "minecraft:coast_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "4D724E771827725A", type: "xp", xp: 80 }
+]
+}
+{
+id: "1D43ADD714D35D00"
+title: "Molde Dune"
+x: 1.7d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Templo do deserto."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:dune_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "1AD198122A63B47C", type: "item", item: "minecraft:dune_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "55C3C9248701CA49", type: "xp", xp: 80 }
+]
+}
+{
+id: "75C081CBA292FB1B"
+title: "Molde Wild"
+x: 2.8d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Templo da selva."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:wild_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "6E835D9AC5A40531", type: "item", item: "minecraft:wild_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "41AA7E8C06246826", type: "xp", xp: 80 }
+]
+}
+{
+id: "634384F94A819DB9"
+title: "Molde Sentry"
+x: 3.9d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Posto de saqueadores e mansões."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:sentry_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "6468EF52F40A5448", type: "item", item: "minecraft:sentry_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "310FE1D24D771B56", type: "xp", xp: 80 }
+]
+}
+{
+id: "2C136716160F0876"
+title: "Molde Vex"
+x: 5.0d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mansão da floresta."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:vex_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "481054847F5A6E49", type: "item", item: "minecraft:vex_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "6939D6710AA7A192", type: "xp", xp: 80 }
+]
+}
+{
+id: "109D5826AC9D2CBE"
+title: "Molde Ward"
+x: 6.1d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Cidade Ancestral."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:ward_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "68BD1F774C11A734", type: "item", item: "minecraft:ward_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "3D817F5F85C2B057", type: "xp", xp: 80 }
+]
+}
+{
+id: "45AD2F1618B3FE07"
+title: "Molde Silence"
+x: 7.2d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Cidade Ancestral, e é raríssimo."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:silence_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "4D5C35185BD756C8", type: "item", item: "minecraft:silence_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "79ACFECD0B3E6269", type: "xp", xp: 80 }
+]
+}
+{
+id: "357A6124D69282A0"
+title: "Molde Tide"
+x: 8.3d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Guardião ancião."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:tide_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "0DAB16D66AA11817", type: "item", item: "minecraft:tide_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "1B0D5874B1CD34D0", type: "xp", xp: 80 }
+]
+}
+{
+id: "46715A4568482848"
+title: "Molde Rib"
+x: 9.4d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Fortaleza do Nether."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:rib_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "364C9C062FE3E732", type: "item", item: "minecraft:rib_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "4BF0F3956E4D1B9D", type: "xp", xp: 80 }
+]
+}
+{
+id: "5C450CE47FA048CE"
+title: "Molde Snout"
+x: 10.5d
+y: 4.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Bastião."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:snout_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "534FAEC1E6B32EC3", type: "item", item: "minecraft:snout_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "5B425DD44BA00019", type: "xp", xp: 80 }
+]
+}
+{
+id: "6D67B05A1128E4F4"
+title: "Molde Eye"
+x: 0.6d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Fortaleza do portal do End."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:eye_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "16B61B8CC6FCCBFC", type: "item", item: "minecraft:eye_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "16A88DCE02E3BF9D", type: "xp", xp: 80 }
+]
+}
+{
+id: "1A6D0688F2B65E78"
+title: "Molde Spire"
+x: 1.7d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Cidade do End."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:spire_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "6087055FD8A9126F", type: "item", item: "minecraft:spire_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "702FE69FB3365343", type: "xp", xp: 80 }
+]
+}
+{
+id: "70DB85E4B2D905C3"
+title: "Molde Wayfinder"
+x: 2.8d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Escave as ruínas de trilha com um pincel."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:wayfinder_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "63917D9FB3CBCFAE", type: "item", item: "minecraft:wayfinder_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "2D604C18DDE2A215", type: "xp", xp: 80 }
+]
+}
+{
+id: "7E523BA1FB0B2156"
+title: "Molde Raiser"
+x: 3.9d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Escave as ruínas de trilha com um pincel."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:raiser_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "118E86DD72C5ED3F", type: "item", item: "minecraft:raiser_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "3D5BA37CD0B2D44C", type: "xp", xp: 80 }
+]
+}
+{
+id: "2AA6091C4BADD82B"
+title: "Molde Shaper"
+x: 5.0d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Escave as ruínas de trilha com um pincel."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:shaper_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "7C25840734F35DEF", type: "item", item: "minecraft:shaper_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "328BCFA442AD93F3", type: "xp", xp: 80 }
+]
+}
+{
+id: "250573AF3455CB6B"
+title: "Molde Host"
+x: 6.1d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Escave as ruínas de trilha com um pincel."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "minecraft:host_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "2A278D06C42A0B8C", type: "item", item: "minecraft:host_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "503199317358CF64", type: "xp", xp: 80 }
+]
+}
+{
+id: "734F78E86541D4B0"
+title: "Molde Beast"
+x: 7.2d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Baú do iglu."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:beast_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "44B4119E5EB91B2A", type: "item", item: "more_armor_trims:beast_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "0EAAA8D2F47DE7BB", type: "xp", xp: 80 }
+]
+}
+{
+id: "54DCFDCF6CB4B011"
+title: "Molde Fever"
+x: 8.3d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Portal em ruínas."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:fever_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "4472AC4B5F05EAC6", type: "item", item: "more_armor_trims:fever_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "5EADAC0FBF329829", type: "xp", xp: 80 }
+]
+}
+{
+id: "155C48C429FD4FB6"
+title: "Molde Greed"
+x: 9.4d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mina abandonada."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:greed_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "298452A56A316F85", type: "item", item: "more_armor_trims:greed_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "25751983A852A0E9", type: "xp", xp: 80 }
+]
+}
+{
+id: "688E1AA7126DBE76"
+title: "Molde Horizon"
+x: 10.5d
+y: 5.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Escave ruínas de mar frio com um pincel."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:horizon_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "77265F83FD0FB4EC", type: "item", item: "more_armor_trims:horizon_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "60B44F460AF5D7AB", type: "xp", xp: 80 }
+]
+}
+{
+id: "5440866031590E02"
+title: "Molde Nihility"
+x: 0.6d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Quebre spawners."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:nihility_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "270DD18B6458AEAE", type: "item", item: "more_armor_trims:nihility_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "3407DCAB8118C269", type: "xp", xp: 80 }
+]
+}
+{
+id: "3ED2B6EA23ED0777"
+title: "Molde Origin"
+x: 1.7d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Deixe um sniffer cavar."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:origin_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "454047982FB04188", type: "item", item: "more_armor_trims:origin_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "6CE99893DCA5A73E", type: "xp", xp: 80 }
+]
+}
+{
+id: "5982BE068C8A6D01"
+title: "Molde Parasite"
+x: 2.8d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mate endermites."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:parasite_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "6CF1671AA3D91BA2", type: "item", item: "more_armor_trims:parasite_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "403D7B297B44BBC8", type: "xp", xp: 80 }
+]
+}
+{
+id: "1A2A9F5847FEA741"
+title: "Molde Ram"
+x: 3.9d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mate evokers e devastadores."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:ram_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "5D5E4D3499399B2A", type: "item", item: "more_armor_trims:ram_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "12730516E66F88DF", type: "xp", xp: 80 }
+]
+}
+{
+id: "6223085433F4B033"
+title: "Molde Storm"
+x: 5.0d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Pesque. É um tesouro."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:storm_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "227B98107F038893", type: "item", item: "more_armor_trims:storm_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "2549E555156310A9", type: "xp", xp: 80 }
+]
+}
+{
+id: "769177BCA9A64EF1"
+title: "Molde Twilight"
+x: 6.1d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Durma perto do seu gato e espere o presente."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:twilight_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "2142F8CCE4EE7E22", type: "item", item: "more_armor_trims:twilight_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "1D4BF5842AAE5BD6", type: "xp", xp: 80 }
+]
+}
+{
+id: "0EBCF99155D8F246"
+title: "Molde Wraith"
+x: 7.2d
+y: 6.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mate o Wither."
+""
+"Para copiar, use o molde e sete diamantes."
+]
+icon: "more_armor_trims:wraith_armor_trim_smithing_template"
+optional: true
+tasks: [
+{ id: "54B9CCC5DCC59C96", type: "item", item: "more_armor_trims:wraith_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "0FF2FE2A37BC4765", type: "xp", xp: 80 }
+]
+}
+{
+id: "675DA0EA490644A2"
+title: "Ateliê completo"
+x: 13.0d
+y: 5.3d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Todos os moldes"
+description: [
+"Todos eles. Você tem problemas, e nós respeitamos."
+]
+icon: "minecraft:netherite_upgrade_smithing_template"
+dependencies: ["49FDE0AB90B91AFA", "1D43ADD714D35D00", "75C081CBA292FB1B", "634384F94A819DB9", "2C136716160F0876", "109D5826AC9D2CBE", "45AD2F1618B3FE07", "357A6124D69282A0", "46715A4568482848", "5C450CE47FA048CE", "6D67B05A1128E4F4", "1A6D0688F2B65E78", "70DB85E4B2D905C3", "7E523BA1FB0B2156", "2AA6091C4BADD82B", "250573AF3455CB6B", "734F78E86541D4B0", "54DCFDCF6CB4B011", "155C48C429FD4FB6", "688E1AA7126DBE76", "5440866031590E02", "3ED2B6EA23ED0777", "5982BE068C8A6D01", "1A2A9F5847FEA741", "6223085433F4B033", "769177BCA9A64EF1", "0EBCF99155D8F246"]
+hide_dependency_lines: true
+tasks: [
+{ id: "0E3EC23BA27A6D24", type: "checkmark", title: "Todos!" }
+]
+rewards: [
+{ id: "52C2AD726E57E799", type: "item", item: "minecraft:netherite_ingot", count: 2 }
+{ id: "62DBD79A95296AE2", type: "xp", xp: 2500 }
+]
+}
+{
+id: "4A441DD8EE226C6A"
+title: "[\"\", {\"translate\": \"item.artifacts.umbrella\", \"color\": \"gold\"}]"
+x: 0.6d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Plana na queda e serve de escudo."
+]
+icon: "artifacts:umbrella"
+optional: true
+tasks: [
+{ id: "496F2D12F2C0D207", type: "item", item: "artifacts:umbrella" }
+]
+rewards: [
+{ id: "5276AC3EC23305D5", type: "xp", xp: 80 }
+]
+}
+{
+id: "6A37152F7DC1BEB5"
+title: "[\"\", {\"translate\": \"item.artifacts.everlasting_beef\", \"color\": \"gold\"}]"
+x: 1.7d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Come e não acaba."
+]
+icon: "artifacts:everlasting_beef"
+optional: true
+tasks: [
+{ id: "2A98C54B04105D74", type: "item", item: "artifacts:everlasting_beef" }
+]
+rewards: [
+{ id: "13EDF89BA0FBF545", type: "xp", xp: 80 }
+]
+}
+{
+id: "2B416BF6AD865045"
+title: "[\"\", {\"translate\": \"item.artifacts.eternal_steak\", \"color\": \"gold\"}]"
+x: 2.8d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"A carne eterna, agora assada."
+]
+icon: "artifacts:eternal_steak"
+optional: true
+tasks: [
+{ id: "201BC60AFB2DE4CC", type: "item", item: "artifacts:eternal_steak" }
+]
+rewards: [
+{ id: "201A74139757C14F", type: "xp", xp: 80 }
+]
+}
+{
+id: "39AF0591FB2ABA16"
+title: "[\"\", {\"translate\": \"item.artifacts.plastic_drinking_hat\", \"color\": \"gold\"}]"
+x: 3.9d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Bebe e come mais rápido."
+]
+icon: "artifacts:plastic_drinking_hat"
+optional: true
+tasks: [
+{ id: "221B4B3A24F42A94", type: "item", item: "artifacts:plastic_drinking_hat" }
+]
+rewards: [
+{ id: "5EEBA33AC3B79BCE", type: "xp", xp: 80 }
+]
+}
+{
+id: "52C13EF1CD4227F8"
+title: "[\"\", {\"translate\": \"item.artifacts.novelty_drinking_hat\", \"color\": \"gold\"}]"
+x: 5.0d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"O mesmo chapéu, com mais orgulho."
+]
+icon: "artifacts:novelty_drinking_hat"
+optional: true
+tasks: [
+{ id: "1B33559BF2DE646E", type: "item", item: "artifacts:novelty_drinking_hat" }
+]
+rewards: [
+{ id: "0C24328D8C3D8DA6", type: "xp", xp: 80 }
+]
+}
+{
+id: "2E7D268363E1E205"
+title: "[\"\", {\"translate\": \"item.artifacts.snorkel\", \"color\": \"gold\"}]"
+x: 6.1d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Respira embaixo d'água."
+]
+icon: "artifacts:snorkel"
+optional: true
+tasks: [
+{ id: "0C64C65507A26FC0", type: "item", item: "artifacts:snorkel" }
+]
+rewards: [
+{ id: "4677D1CBC930D84A", type: "xp", xp: 80 }
+]
+}
+{
+id: "2B233B339AFD709B"
+title: "[\"\", {\"translate\": \"item.artifacts.night_vision_goggles\", \"color\": \"gold\"}]"
+x: 7.2d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Enxerga no escuro."
+]
+icon: "artifacts:night_vision_goggles"
+optional: true
+tasks: [
+{ id: "236F32D355AF1E87", type: "item", item: "artifacts:night_vision_goggles" }
+]
+rewards: [
+{ id: "57220B1310D53144", type: "xp", xp: 80 }
+]
+}
+{
+id: "59607FE2E41A0761"
+title: "[\"\", {\"translate\": \"item.artifacts.villager_hat\", \"color\": \"gold\"}]"
+x: 8.3d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Desconto com aldeão."
+]
+icon: "artifacts:villager_hat"
+optional: true
+tasks: [
+{ id: "1DFEC8C23D352BCF", type: "item", item: "artifacts:villager_hat" }
+]
+rewards: [
+{ id: "6E045DEBD477B84D", type: "xp", xp: 80 }
+]
+}
+{
+id: "51134FB111F8D7C4"
+title: "[\"\", {\"translate\": \"item.artifacts.superstitious_hat\", \"color\": \"gold\"}]"
+x: 9.4d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mais loot dos mobs."
+]
+icon: "artifacts:superstitious_hat"
+optional: true
+tasks: [
+{ id: "36BFC0AD39CBBCD6", type: "item", item: "artifacts:superstitious_hat" }
+]
+rewards: [
+{ id: "51D249351BE2C217", type: "xp", xp: 80 }
+]
+}
+{
+id: "21870981FD46C4A4"
+title: "[\"\", {\"translate\": \"item.artifacts.cowboy_hat\", \"color\": \"gold\"}]"
+x: 10.5d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Sua montaria corre mais."
+]
+icon: "artifacts:cowboy_hat"
+optional: true
+tasks: [
+{ id: "4E9475D03212DECC", type: "item", item: "artifacts:cowboy_hat" }
+]
+rewards: [
+{ id: "13F5B86CEE7307DD", type: "xp", xp: 80 }
+]
+}
+{
+id: "0C4E2F29C1524758"
+title: "[\"\", {\"translate\": \"item.artifacts.anglers_hat\", \"color\": \"gold\"}]"
+x: 11.6d
+y: 10.0d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Pesca melhor."
+]
+icon: "artifacts:anglers_hat"
+optional: true
+tasks: [
+{ id: "035F1DD38C8D255D", type: "item", item: "artifacts:anglers_hat" }
+]
+rewards: [
+{ id: "452A8846A888BFF2", type: "xp", xp: 80 }
+]
+}
+{
+id: "49E2B08575D822EC"
+title: "[\"\", {\"translate\": \"item.artifacts.lucky_scarf\", \"color\": \"gold\"}]"
+x: 0.6d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Um nível a mais de Fortuna."
+]
+icon: "artifacts:lucky_scarf"
+optional: true
+tasks: [
+{ id: "2E2D3B210415F817", type: "item", item: "artifacts:lucky_scarf" }
+]
+rewards: [
+{ id: "02F48FD31686E54C", type: "xp", xp: 80 }
+]
+}
+{
+id: "27C12552093C0799"
+title: "[\"\", {\"translate\": \"item.artifacts.scarf_of_invisibility\", \"color\": \"gold\"}]"
+x: 1.7d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Some. De verdade."
+]
+icon: "artifacts:scarf_of_invisibility"
+optional: true
+tasks: [
+{ id: "7FB9CDB103802860", type: "item", item: "artifacts:scarf_of_invisibility" }
+]
+rewards: [
+{ id: "5A19EFD941A6723C", type: "xp", xp: 80 }
+]
+}
+{
+id: "160B881EF15CCF62"
+title: "[\"\", {\"translate\": \"item.artifacts.cross_necklace\", \"color\": \"gold\"}]"
+x: 2.8d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mais tempo sem levar dano depois de apanhar."
+]
+icon: "artifacts:cross_necklace"
+optional: true
+tasks: [
+{ id: "067420CCA6AB29E5", type: "item", item: "artifacts:cross_necklace" }
+]
+rewards: [
+{ id: "2CDDCA9CE3497887", type: "xp", xp: 80 }
+]
+}
+{
+id: "24F225C763936D7E"
+title: "[\"\", {\"translate\": \"item.artifacts.panic_necklace\", \"color\": \"gold\"}]"
+x: 3.9d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Apanhou, correu."
+]
+icon: "artifacts:panic_necklace"
+optional: true
+tasks: [
+{ id: "412D5AEE48845934", type: "item", item: "artifacts:panic_necklace" }
+]
+rewards: [
+{ id: "16B30E1B6C9CCB39", type: "xp", xp: 80 }
+]
+}
+{
+id: "6EFF062672330CAA"
+title: "[\"\", {\"translate\": \"item.artifacts.shock_pendant\", \"color\": \"gold\"}]"
+x: 5.0d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Às vezes solta raio em quem bate em você."
+]
+icon: "artifacts:shock_pendant"
+optional: true
+tasks: [
+{ id: "09030255B3C8DFC2", type: "item", item: "artifacts:shock_pendant" }
+]
+rewards: [
+{ id: "437F7DBA33A30360", type: "xp", xp: 80 }
+]
+}
+{
+id: "60FAA87278DC0DD3"
+title: "[\"\", {\"translate\": \"item.artifacts.flame_pendant\", \"color\": \"gold\"}]"
+x: 6.1d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Às vezes queima quem bate em você."
+]
+icon: "artifacts:flame_pendant"
+optional: true
+tasks: [
+{ id: "541100C152019384", type: "item", item: "artifacts:flame_pendant" }
+]
+rewards: [
+{ id: "52B71571964D4A13", type: "xp", xp: 80 }
+]
+}
+{
+id: "2ED243C3D418C20F"
+title: "[\"\", {\"translate\": \"item.artifacts.thorn_pendant\", \"color\": \"gold\"}]"
+x: 7.2d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Às vezes devolve o dano."
+]
+icon: "artifacts:thorn_pendant"
+optional: true
+tasks: [
+{ id: "5DD59498747F2B8C", type: "item", item: "artifacts:thorn_pendant" }
+]
+rewards: [
+{ id: "2EF59656148EE98D", type: "xp", xp: 80 }
+]
+}
+{
+id: "1D8002C4A38DB218"
+title: "[\"\", {\"translate\": \"item.artifacts.charm_of_sinking\", \"color\": \"gold\"}]"
+x: 8.3d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Anda normal embaixo d'água."
+]
+icon: "artifacts:charm_of_sinking"
+optional: true
+tasks: [
+{ id: "07AA530FAC29F05F", type: "item", item: "artifacts:charm_of_sinking" }
+]
+rewards: [
+{ id: "1975221D4D5F20CB", type: "xp", xp: 80 }
+]
+}
+{
+id: "7E8E6B36C9F7814A"
+title: "[\"\", {\"translate\": \"item.artifacts.cloud_in_a_bottle\", \"color\": \"gold\"}]"
+x: 9.4d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Pulo duplo!"
+]
+icon: "artifacts:cloud_in_a_bottle"
+optional: true
+tasks: [
+{ id: "6B429705F363771F", type: "item", item: "artifacts:cloud_in_a_bottle" }
+]
+rewards: [
+{ id: "2B6FEEA220F6250F", type: "xp", xp: 80 }
+]
+}
+{
+id: "0A665E960A8FB47F"
+title: "[\"\", {\"translate\": \"item.artifacts.obsidian_skull\", \"color\": \"gold\"}]"
+x: 10.5d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Resiste ao fogo por um tempo."
+]
+icon: "artifacts:obsidian_skull"
+optional: true
+tasks: [
+{ id: "34C85C673F9AC9C4", type: "item", item: "artifacts:obsidian_skull" }
+]
+rewards: [
+{ id: "16CD1D91173D714D", type: "xp", xp: 80 }
+]
+}
+{
+id: "11AD528C8BB49ED8"
+title: "[\"\", {\"translate\": \"item.artifacts.antidote_vessel\", \"color\": \"gold\"}]"
+x: 11.6d
+y: 11.1d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Efeitos ruins duram bem menos."
+]
+icon: "artifacts:antidote_vessel"
+optional: true
+tasks: [
+{ id: "701D3DAA3AFAD6DC", type: "item", item: "artifacts:antidote_vessel" }
+]
+rewards: [
+{ id: "3A2EE38067FD24A9", type: "xp", xp: 80 }
+]
+}
+{
+id: "2D1392B01ACB656F"
+title: "[\"\", {\"translate\": \"item.artifacts.universal_attractor\", \"color\": \"gold\"}]"
+x: 0.6d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Ímã de vestir."
+]
+icon: "artifacts:universal_attractor"
+optional: true
+tasks: [
+{ id: "6E7808898806CE15", type: "item", item: "artifacts:universal_attractor" }
+]
+rewards: [
+{ id: "4E7C582504E99971", type: "xp", xp: 80 }
+]
+}
+{
+id: "5788D9EBDE4503A5"
+title: "[\"\", {\"translate\": \"item.artifacts.crystal_heart\", \"color\": \"gold\"}]"
+x: 1.7d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mais vida."
+]
+icon: "artifacts:crystal_heart"
+optional: true
+tasks: [
+{ id: "5B57686DF3DF1F27", type: "item", item: "artifacts:crystal_heart" }
+]
+rewards: [
+{ id: "1EDA7C360B30886F", type: "xp", xp: 80 }
+]
+}
+{
+id: "6B0178FA743B8081"
+title: "[\"\", {\"translate\": \"item.artifacts.helium_flamingo\", \"color\": \"gold\"}]"
+x: 2.8d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Nada no ar por alguns segundos. É uma boia."
+]
+icon: "artifacts:helium_flamingo"
+optional: true
+tasks: [
+{ id: "1769BABC40618B7A", type: "item", item: "artifacts:helium_flamingo" }
+]
+rewards: [
+{ id: "49142B45FF6A4825", type: "xp", xp: 80 }
+]
+}
+{
+id: "23F0CE796E3BE904"
+title: "[\"\", {\"translate\": \"item.artifacts.chorus_totem\", \"color\": \"gold\"}]"
+x: 3.9d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Às vezes teleporta em vez de morrer."
+]
+icon: "artifacts:chorus_totem"
+optional: true
+tasks: [
+{ id: "71CFE794673178C5", type: "item", item: "artifacts:chorus_totem" }
+]
+rewards: [
+{ id: "51B0A6EAD2048DC6", type: "xp", xp: 80 }
+]
+}
+{
+id: "541AE2AC664799DB"
+title: "[\"\", {\"translate\": \"item.artifacts.digging_claws\", \"color\": \"gold\"}]"
+x: 5.0d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Minera mais rápido."
+]
+icon: "artifacts:digging_claws"
+optional: true
+tasks: [
+{ id: "59DD492B790DCFEF", type: "item", item: "artifacts:digging_claws" }
+]
+rewards: [
+{ id: "06204D1054C3DFA1", type: "xp", xp: 80 }
+]
+}
+{
+id: "26A8E8DBAC9BF5D8"
+title: "[\"\", {\"translate\": \"item.artifacts.feral_claws\", \"color\": \"gold\"}]"
+x: 6.1d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Bate mais rápido."
+]
+icon: "artifacts:feral_claws"
+optional: true
+tasks: [
+{ id: "61A6FEAA16482CD6", type: "item", item: "artifacts:feral_claws" }
+]
+rewards: [
+{ id: "2DD93C3A49576D8A", type: "xp", xp: 80 }
+]
+}
+{
+id: "0978F806BB5015B2"
+title: "[\"\", {\"translate\": \"item.artifacts.power_glove\", \"color\": \"gold\"}]"
+x: 7.2d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Bate mais forte."
+]
+icon: "artifacts:power_glove"
+optional: true
+tasks: [
+{ id: "08436F0735B7A9B4", type: "item", item: "artifacts:power_glove" }
+]
+rewards: [
+{ id: "152677BBD107AF88", type: "xp", xp: 80 }
+]
+}
+{
+id: "0B6506744E5E225F"
+title: "[\"\", {\"translate\": \"item.artifacts.fire_gauntlet\", \"color\": \"gold\"}]"
+x: 8.3d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Soco com fogo."
+]
+icon: "artifacts:fire_gauntlet"
+optional: true
+tasks: [
+{ id: "77A6E320BF18D2A1", type: "item", item: "artifacts:fire_gauntlet" }
+]
+rewards: [
+{ id: "030F637271C7AD5B", type: "xp", xp: 80 }
+]
+}
+{
+id: "2CD51371986102B2"
+title: "[\"\", {\"translate\": \"item.artifacts.pocket_piston\", \"color\": \"gold\"}]"
+x: 9.4d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Empurra longe."
+]
+icon: "artifacts:pocket_piston"
+optional: true
+tasks: [
+{ id: "3315E4F4715A4C30", type: "item", item: "artifacts:pocket_piston" }
+]
+rewards: [
+{ id: "59B4C730F2E5A148", type: "xp", xp: 80 }
+]
+}
+{
+id: "30900C1820C9C8BA"
+title: "[\"\", {\"translate\": \"item.artifacts.vampiric_glove\", \"color\": \"gold\"}]"
+x: 10.5d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Rouba vida."
+]
+icon: "artifacts:vampiric_glove"
+optional: true
+tasks: [
+{ id: "545B3A65B1359F52", type: "item", item: "artifacts:vampiric_glove" }
+]
+rewards: [
+{ id: "4AA8345F4A935673", type: "xp", xp: 80 }
+]
+}
+{
+id: "6F6113469A79EC6A"
+title: "[\"\", {\"translate\": \"item.artifacts.golden_hook\", \"color\": \"gold\"}]"
+x: 11.6d
+y: 12.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Mais XP dos mobs."
+]
+icon: "artifacts:golden_hook"
+optional: true
+tasks: [
+{ id: "009BC36760D20BE7", type: "item", item: "artifacts:golden_hook" }
+]
+rewards: [
+{ id: "3427625C7B10A52A", type: "xp", xp: 80 }
+]
+}
+{
+id: "16B8684274F0D174"
+title: "[\"\", {\"translate\": \"item.artifacts.onion_ring\", \"color\": \"gold\"}]"
+x: 0.6d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Come e minera mais rápido por um tempo."
+]
+icon: "artifacts:onion_ring"
+optional: true
+tasks: [
+{ id: "4191D90B46B74E58", type: "item", item: "artifacts:onion_ring" }
+]
+rewards: [
+{ id: "4D67924D9DFF35C4", type: "xp", xp: 80 }
+]
+}
+{
+id: "4302B999CBA0C74D"
+title: "[\"\", {\"translate\": \"item.artifacts.pickaxe_heater\", \"color\": \"gold\"}]"
+x: 1.7d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"O minério já sai assado."
+]
+icon: "artifacts:pickaxe_heater"
+optional: true
+tasks: [
+{ id: "304A9E1D6CA18AA6", type: "item", item: "artifacts:pickaxe_heater" }
+]
+rewards: [
+{ id: "2C35D0A68E1544FC", type: "xp", xp: 80 }
+]
+}
+{
+id: "48AB25CB6002BCCB"
+title: "[\"\", {\"translate\": \"item.artifacts.aqua_dashers\", \"color\": \"gold\"}]"
+x: 2.8d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Corre em cima da água."
+]
+icon: "artifacts:aqua_dashers"
+optional: true
+tasks: [
+{ id: "39FE90F286FC022B", type: "item", item: "artifacts:aqua_dashers" }
+]
+rewards: [
+{ id: "38298807040A707F", type: "xp", xp: 80 }
+]
+}
+{
+id: "0CE74D1A38D46880"
+title: "[\"\", {\"translate\": \"item.artifacts.bunny_hoppers\", \"color\": \"gold\"}]"
+x: 3.9d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Pula mais alto e não toma dano de queda."
+]
+icon: "artifacts:bunny_hoppers"
+optional: true
+tasks: [
+{ id: "30A65D9F0774F933", type: "item", item: "artifacts:bunny_hoppers" }
+]
+rewards: [
+{ id: "0BE71493BA25B60F", type: "xp", xp: 80 }
+]
+}
+{
+id: "56F8FD00AD1A48AF"
+title: "[\"\", {\"translate\": \"item.artifacts.kitty_slippers\", \"color\": \"gold\"}]"
+x: 5.0d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Creeper foge de você."
+]
+icon: "artifacts:kitty_slippers"
+optional: true
+tasks: [
+{ id: "02AE9CE9A5B2752E", type: "item", item: "artifacts:kitty_slippers" }
+]
+rewards: [
+{ id: "7ABE2B2B28989AD4", type: "xp", xp: 80 }
+]
+}
+{
+id: "3ED282E72221EC5D"
+title: "[\"\", {\"translate\": \"item.artifacts.running_shoes\", \"color\": \"gold\"}]"
+x: 6.1d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Corre mais e sobe bloco."
+]
+icon: "artifacts:running_shoes"
+optional: true
+tasks: [
+{ id: "02027D1CF77103B1", type: "item", item: "artifacts:running_shoes" }
+]
+rewards: [
+{ id: "3EB34DD5BF45160B", type: "xp", xp: 80 }
+]
+}
+{
+id: "72399DF88137403B"
+title: "[\"\", {\"translate\": \"item.artifacts.snowshoes\", \"color\": \"gold\"}]"
+x: 7.2d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Não afunda na neve."
+]
+icon: "artifacts:snowshoes"
+optional: true
+tasks: [
+{ id: "07D2A8BEC6C1DCFE", type: "item", item: "artifacts:snowshoes" }
+]
+rewards: [
+{ id: "031177F62C2B0936", type: "xp", xp: 80 }
+]
+}
+{
+id: "0AE8269DBE407696"
+title: "[\"\", {\"translate\": \"item.artifacts.steadfast_spikes\", \"color\": \"gold\"}]"
+x: 8.3d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Ninguém empurra você."
+]
+icon: "artifacts:steadfast_spikes"
+optional: true
+tasks: [
+{ id: "7B2BD20EDAE5A850", type: "item", item: "artifacts:steadfast_spikes" }
+]
+rewards: [
+{ id: "020F93239AB7C50B", type: "xp", xp: 80 }
+]
+}
+{
+id: "0812B87AD1E4C04D"
+title: "[\"\", {\"translate\": \"item.artifacts.flippers\", \"color\": \"gold\"}]"
+x: 9.4d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Nada mais rápido."
+]
+icon: "artifacts:flippers"
+optional: true
+tasks: [
+{ id: "76AC58F7CA0F9D0E", type: "item", item: "artifacts:flippers" }
+]
+rewards: [
+{ id: "31306F55BC832B49", type: "xp", xp: 80 }
+]
+}
+{
+id: "5916499D63FBA13D"
+title: "[\"\", {\"translate\": \"item.artifacts.rooted_boots\", \"color\": \"gold\"}]"
+x: 10.5d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Andar na grama mata a fome."
+]
+icon: "artifacts:rooted_boots"
+optional: true
+tasks: [
+{ id: "66414CD6467CC6AE", type: "item", item: "artifacts:rooted_boots" }
+]
+rewards: [
+{ id: "33FB9E8576B48313", type: "xp", xp: 80 }
+]
+}
+{
+id: "07048A45A2729CF6"
+title: "[\"\", {\"translate\": \"item.artifacts.whoopee_cushion\", \"color\": \"gold\"}]"
+x: 11.6d
+y: 13.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Faz exatamente o que você está pensando."
+]
+icon: "artifacts:whoopee_cushion"
+optional: true
+tasks: [
+{ id: "26580594C1198E9A", type: "item", item: "artifacts:whoopee_cushion" }
+]
+rewards: [
+{ id: "5CC2DCAED0A9466E", type: "xp", xp: 80 }
+]
+}
+{
+id: "6DA144075E99926D"
+title: "Dez artefatos"
+x: 14.0d
+y: 10.5d
+shape: "hexagon"
+size: 1.8d
+description: [
+"Quase um museu. Quase um camelô."
+]
+icon: "artifacts:crystal_heart"
+dependencies: ["4A441DD8EE226C6A", "6A37152F7DC1BEB5", "2B416BF6AD865045", "39AF0591FB2ABA16", "52C13EF1CD4227F8", "2E7D268363E1E205", "2B233B339AFD709B", "59607FE2E41A0761", "51134FB111F8D7C4", "21870981FD46C4A4", "0C4E2F29C1524758", "49E2B08575D822EC", "27C12552093C0799", "160B881EF15CCF62", "24F225C763936D7E", "6EFF062672330CAA", "60FAA87278DC0DD3", "2ED243C3D418C20F", "1D8002C4A38DB218", "7E8E6B36C9F7814A", "0A665E960A8FB47F", "11AD528C8BB49ED8", "2D1392B01ACB656F", "5788D9EBDE4503A5", "6B0178FA743B8081", "23F0CE796E3BE904", "541AE2AC664799DB", "26A8E8DBAC9BF5D8", "0978F806BB5015B2", "0B6506744E5E225F", "2CD51371986102B2", "30900C1820C9C8BA", "6F6113469A79EC6A", "16B8684274F0D174", "4302B999CBA0C74D", "48AB25CB6002BCCB", "0CE74D1A38D46880", "56F8FD00AD1A48AF", "3ED282E72221EC5D", "72399DF88137403B", "0AE8269DBE407696", "0812B87AD1E4C04D", "5916499D63FBA13D", "07048A45A2729CF6"]
+min_required_dependencies: 10
+hide_dependency_lines: true
+tasks: [
+{ id: "3B2878798406D3F8", type: "checkmark", title: "Dez!" }
+]
+rewards: [
+{ id: "3EF844342709B7CB", type: "item", item: "minecraft:golden_apple", count: 4 }
+{ id: "67229F983BC22F8A", type: "xp", xp: 800 }
+]
+}
+{
+id: "4A66F782FDA6319A"
+title: "Museu completo"
+x: 14.0d
+y: 12.7d
+shape: "hexagon"
+size: 1.8d
+description: [
+"Todos. Até a almofada."
+]
+icon: "artifacts:whoopee_cushion"
+dependencies: ["4A441DD8EE226C6A", "6A37152F7DC1BEB5", "2B416BF6AD865045", "39AF0591FB2ABA16", "52C13EF1CD4227F8", "2E7D268363E1E205", "2B233B339AFD709B", "59607FE2E41A0761", "51134FB111F8D7C4", "21870981FD46C4A4", "0C4E2F29C1524758", "49E2B08575D822EC", "27C12552093C0799", "160B881EF15CCF62", "24F225C763936D7E", "6EFF062672330CAA", "60FAA87278DC0DD3", "2ED243C3D418C20F", "1D8002C4A38DB218", "7E8E6B36C9F7814A", "0A665E960A8FB47F", "11AD528C8BB49ED8", "2D1392B01ACB656F", "5788D9EBDE4503A5", "6B0178FA743B8081", "23F0CE796E3BE904", "541AE2AC664799DB", "26A8E8DBAC9BF5D8", "0978F806BB5015B2", "0B6506744E5E225F", "2CD51371986102B2", "30900C1820C9C8BA", "6F6113469A79EC6A", "16B8684274F0D174", "4302B999CBA0C74D", "48AB25CB6002BCCB", "0CE74D1A38D46880", "56F8FD00AD1A48AF", "3ED282E72221EC5D", "72399DF88137403B", "0AE8269DBE407696", "0812B87AD1E4C04D", "5916499D63FBA13D", "07048A45A2729CF6"]
+hide_dependency_lines: true
+tasks: [
+{ id: "51746A72ADDB80D6", type: "checkmark", title: "Todos!" }
+]
+rewards: [
+{ id: "3F3FFCF0B985C687", type: "item", item: "minecraft:netherite_ingot", count: 2 }
+{ id: "77B9ADCC332E3E44", type: "xp", xp: 4000 }
+]
+}
+{
+id: "640806E1499B1B18"
+title: "Templo Abandonado"
+x: 1.2d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:mossy_cobblestone"
+optional: true
+tasks: [
+{ id: "3914415B6030F644", type: "advancement", advancement: "dungeons_arise:find_abandoned_temple", criterion: "", title: "Templo Abandonado", icon: "minecraft:mossy_cobblestone" }
+]
+rewards: [
+{ id: "5745A428043B28CD", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "685E8939BB769D9C", type: "xp", xp: 100 }
+]
+}
+{
+id: "36A7328B996847A9"
+title: "Aviário"
+x: 2.3d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:feather"
+optional: true
+tasks: [
+{ id: "2D159E19AC7C8629", type: "advancement", advancement: "dungeons_arise:find_aviary", criterion: "", title: "Aviário", icon: "minecraft:feather" }
+]
+rewards: [
+{ id: "402125A6DB8A7343", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "17367FB1A025FC9C", type: "xp", xp: 100 }
+]
+}
+{
+id: "1CFA958B1B402093"
+title: "Torres dos Bandidos"
+x: 3.4d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:crossbow"
+optional: true
+tasks: [
+{ id: "1E0A7483905573F5", type: "advancement", advancement: "dungeons_arise:find_bandit_towers", criterion: "", title: "Torres dos Bandidos", icon: "minecraft:crossbow" }
+]
+rewards: [
+{ id: "07D3E57368E1B3DB", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "0B5F36ABA459A8E0", type: "xp", xp: 100 }
+]
+}
+{
+id: "65C618EB5980B6AB"
+title: "Vila dos Bandidos"
+x: 4.5d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:campfire"
+optional: true
+tasks: [
+{ id: "21CFD2E64B09DE85", type: "advancement", advancement: "dungeons_arise:find_bandit_village", criterion: "", title: "Vila dos Bandidos", icon: "minecraft:campfire" }
+]
+rewards: [
+{ id: "4691BE6A067CD5E8", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "743EAB126520E681", type: "xp", xp: 100 }
+]
+}
+{
+id: "1A3EF00C16AAAA54"
+title: "Corça de Cerineia"
+x: 5.6d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:gold_block"
+optional: true
+tasks: [
+{ id: "518029CA9775CBC9", type: "advancement", advancement: "dungeons_arise:find_ceryneian_hind", criterion: "", title: "Corça de Cerineia", icon: "minecraft:gold_block" }
+]
+rewards: [
+{ id: "7C8B4CE4E7F788F5", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "0D75C54F21EE71D0", type: "xp", xp: 100 }
+]
+}
+{
+id: "6A5687AE6E099BAE"
+title: "Coliseu"
+x: 6.7d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:iron_sword"
+optional: true
+tasks: [
+{ id: "56E8D63EE22DEA7C", type: "advancement", advancement: "dungeons_arise:find_coliseum", criterion: "", title: "Coliseu", icon: "minecraft:iron_sword" }
+]
+rewards: [
+{ id: "1F48250C164E0EFB", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "77F29D4BC21BFBD1", type: "xp", xp: 100 }
+]
+}
+{
+id: "1F7FEA2DF77AE82D"
+title: "Fundição"
+x: 7.8d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:blast_furnace"
+optional: true
+tasks: [
+{ id: "4AF96027398B9F1C", type: "advancement", advancement: "dungeons_arise:find_foundry", criterion: "", title: "Fundição", icon: "minecraft:blast_furnace" }
+]
+rewards: [
+{ id: "7DE98F4E4D70C65A", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "552A73C62A54F7A6", type: "xp", xp: 100 }
+]
+}
+{
+id: "7FE5A510706FCF89"
+title: "Desafiante Celeste"
+x: 8.9d
+y: 16.2d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:white_banner"
+optional: true
+tasks: [
+{ id: "74C077139493A219", type: "advancement", advancement: "dungeons_arise:find_heavenly_challenger", criterion: "", title: "Desafiante Celeste", icon: "minecraft:white_banner" }
+]
+rewards: [
+{ id: "5482D861AE460394", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "683306B63A87012A", type: "xp", xp: 100 }
+]
+}
+{
+id: "15680A0C58FB78F0"
+title: "Conquistador Celeste"
+x: 1.2d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:red_banner"
+optional: true
+tasks: [
+{ id: "62FBBBF7ADBA5ECC", type: "advancement", advancement: "dungeons_arise:find_heavenly_conqueror", criterion: "", title: "Conquistador Celeste", icon: "minecraft:red_banner" }
+]
+rewards: [
+{ id: "09FB4C9E71D9A7F8", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "1E9CC325A1F4F39D", type: "xp", xp: 100 }
+]
+}
+{
+id: "640538F32BEC8A1B"
+title: "Cavaleiro Celeste"
+x: 2.3d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:blue_banner"
+optional: true
+tasks: [
+{ id: "37DF3496AEF466F8", type: "advancement", advancement: "dungeons_arise:find_heavenly_rider", criterion: "", title: "Cavaleiro Celeste", icon: "minecraft:blue_banner" }
+]
+rewards: [
+{ id: "6C5FD1897DEE60EF", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "1A11FB32E08C8A23", type: "xp", xp: 100 }
+]
+}
+{
+id: "6CC61480157628FB"
+title: "Navio dos Illagers"
+x: 3.4d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:oak_boat"
+optional: true
+tasks: [
+{ id: "5AD62A3BAC721304", type: "advancement", advancement: "dungeons_arise:find_illager_corsair_or_illager_galley", criterion: "", title: "Navio dos Illagers", icon: "minecraft:oak_boat" }
+]
+rewards: [
+{ id: "4A7C42A31CEF87AB", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "38494BF4C92E6CBF", type: "xp", xp: 100 }
+]
+}
+{
+id: "0956474605BA31AD"
+title: "Forte dos Illagers"
+x: 4.5d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:iron_axe"
+optional: true
+tasks: [
+{ id: "027F88B60C494E97", type: "advancement", advancement: "dungeons_arise:find_illager_fort", criterion: "", title: "Forte dos Illagers", icon: "minecraft:iron_axe" }
+]
+rewards: [
+{ id: "15DB1E4BCFD320B4", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "7E63CC5175C8B293", type: "xp", xp: 100 }
+]
+}
+{
+id: "2DE040BFC09BF1A8"
+title: "Templo Infestado"
+x: 5.6d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:cobweb"
+optional: true
+tasks: [
+{ id: "68E09822E9C46EF9", type: "advancement", advancement: "dungeons_arise:find_infested_temple", criterion: "", title: "Templo Infestado", icon: "minecraft:cobweb" }
+]
+rewards: [
+{ id: "032893A48EFF9207", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "2DF487E86241CDFB", type: "xp", xp: 100 }
+]
+}
+{
+id: "2A726B4C2E74297B"
+title: "Fortaleza Kayra"
+x: 6.7d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:stone_bricks"
+optional: true
+tasks: [
+{ id: "128CC94272A1571A", type: "advancement", advancement: "dungeons_arise:find_keep_kayra", criterion: "", title: "Fortaleza Kayra", icon: "minecraft:stone_bricks" }
+]
+rewards: [
+{ id: "6E84D797090CB256", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "6FEE77AB476D370F", type: "xp", xp: 100 }
+]
+}
+{
+id: "7C8C4FFD2DA689C1"
+title: "Ninho Mecânico"
+x: 7.8d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:redstone"
+optional: true
+tasks: [
+{ id: "387C12867C48754F", type: "advancement", advancement: "dungeons_arise:find_mechanical_nest", criterion: "", title: "Ninho Mecânico", icon: "minecraft:redstone" }
+]
+rewards: [
+{ id: "02D593C25B977439", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "07EFC596F6F1DD06", type: "xp", xp: 100 }
+]
+}
+{
+id: "4A2436E2A5478331"
+title: "Complexo de Mineração"
+x: 8.9d
+y: 17.3d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:iron_pickaxe"
+optional: true
+tasks: [
+{ id: "7CB557CACC518555", type: "advancement", advancement: "dungeons_arise:find_mining_system", criterion: "", title: "Complexo de Mineração", icon: "minecraft:iron_pickaxe" }
+]
+rewards: [
+{ id: "275B51B1CE568D24", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "0B9DA0FAD83DE9ED", type: "xp", xp: 100 }
+]
+}
+{
+id: "2C20F6AE23D0F7E5"
+title: "Mosteiro"
+x: 1.2d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:bell"
+optional: true
+tasks: [
+{ id: "1F5E4D4D751A4B19", type: "advancement", advancement: "dungeons_arise:find_monasteries", criterion: "", title: "Mosteiro", icon: "minecraft:bell" }
+]
+rewards: [
+{ id: "3BBB76FF511F0EE4", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "15F9CD476F309E98", type: "xp", xp: 100 }
+]
+}
+{
+id: "6C72D8A0EAA2CA83"
+title: "Minas de Cogumelo"
+x: 2.3d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:red_mushroom_block"
+optional: true
+tasks: [
+{ id: "683F8F3CD0CD423E", type: "advancement", advancement: "dungeons_arise:find_mushroom_mines", criterion: "", title: "Minas de Cogumelo", icon: "minecraft:red_mushroom_block" }
+]
+rewards: [
+{ id: "5F84D02071D47C7B", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "0EC8BA7DA8D36EFF", type: "xp", xp: 100 }
+]
+}
+{
+id: "5962939078A8B889"
+title: "Asilo da Praga"
+x: 3.4d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:poisonous_potato"
+optional: true
+tasks: [
+{ id: "2F4146F673D95FE6", type: "advancement", advancement: "dungeons_arise:find_plague_asylum", criterion: "", title: "Asilo da Praga", icon: "minecraft:poisonous_potato" }
+]
+rewards: [
+{ id: "77BEF930A3C46D1C", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "09AA09CF83FBFDAB", type: "xp", xp: 100 }
+]
+}
+{
+id: "336AD2C0E6A396A5"
+title: "Minas Queimadas"
+x: 4.5d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:magma_block"
+optional: true
+tasks: [
+{ id: "7FE4E4C945C950F1", type: "advancement", advancement: "dungeons_arise:find_scorched_mines", criterion: "", title: "Minas Queimadas", icon: "minecraft:magma_block" }
+]
+rewards: [
+{ id: "39EDAA1AFF0B2346", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "4852B32CD31CF941", type: "xp", xp: 100 }
+]
+}
+{
+id: "58996A29793ADCC3"
+title: "Palácio de Shiraz"
+x: 5.6d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:chiseled_sandstone"
+optional: true
+tasks: [
+{ id: "00418816E320A09F", type: "advancement", advancement: "dungeons_arise:find_shiraz_palace", criterion: "", title: "Palácio de Shiraz", icon: "minecraft:chiseled_sandstone" }
+]
+rewards: [
+{ id: "56BE0AA1E35DD703", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "05999B9F3774F859", type: "xp", xp: 100 }
+]
+}
+{
+id: "70A56A8604D95E6E"
+title: "Torres de Espinho"
+x: 6.7d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:rose_bush"
+optional: true
+tasks: [
+{ id: "79420CA976FD9F23", type: "advancement", advancement: "dungeons_arise:find_thornborn_towers", criterion: "", title: "Torres de Espinho", icon: "minecraft:rose_bush" }
+]
+rewards: [
+{ id: "64C5D33EC479FB37", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "0080DEF7C8D35FF2", type: "xp", xp: 100 }
+]
+}
+{
+id: "5CFD227F030EFA57"
+title: "Tífon"
+x: 7.8d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:prismarine"
+optional: true
+tasks: [
+{ id: "0C2FD05BD194A836", type: "advancement", advancement: "dungeons_arise:find_typhon", criterion: "", title: "Tífon", icon: "minecraft:prismarine" }
+]
+rewards: [
+{ id: "6D7D88897272DDE2", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "42DC41F03C80EDB5", type: "xp", xp: 100 }
+]
+}
+{
+id: "4E6425042AE1F6A5"
+title: "Navio Pirata Morto-vivo"
+x: 8.9d
+y: 18.4d
+shape: "rsquare"
+size: 0.8d
+description: [
+"Entre nela para marcar. Não precisa limpar, mas o loot fica lá olhando para você."
+]
+icon: "minecraft:skeleton_skull"
+optional: true
+tasks: [
+{ id: "63EAF8C18B3553E4", type: "advancement", advancement: "dungeons_arise:find_undead_pirate_ship", criterion: "", title: "Navio Pirata Morto-vivo", icon: "minecraft:skeleton_skull" }
+]
+rewards: [
+{ id: "281518A4A4BC2B6D", type: "item", item: "minecraft:emerald", count: 3 }
+{ id: "7447E5B5965BD3D8", type: "xp", xp: 100 }
+]
+}
+{
+id: "5950BACCEDD61B07"
+title: "Turista profissional"
+x: 12.0d
+y: 17.3d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Doze gigantes visitadas"
+description: [
+"Metade delas. A outra metade ainda está por aí, esperando."
+]
+icon: "minecraft:filled_map"
+dependencies: ["640806E1499B1B18", "36A7328B996847A9", "1CFA958B1B402093", "65C618EB5980B6AB", "1A3EF00C16AAAA54", "6A5687AE6E099BAE", "1F7FEA2DF77AE82D", "7FE5A510706FCF89", "15680A0C58FB78F0", "640538F32BEC8A1B", "6CC61480157628FB", "0956474605BA31AD", "2DE040BFC09BF1A8", "2A726B4C2E74297B", "7C8C4FFD2DA689C1", "4A2436E2A5478331", "2C20F6AE23D0F7E5", "6C72D8A0EAA2CA83", "5962939078A8B889", "336AD2C0E6A396A5", "58996A29793ADCC3", "70A56A8604D95E6E", "5CFD227F030EFA57", "4E6425042AE1F6A5"]
+min_required_dependencies: 12
+hide_dependency_lines: true
+tasks: [
+{ id: "0E8EEDA4C6218B9A", type: "checkmark", title: "Doze!" }
+]
+rewards: [
+{ id: "30C9F7E2B278CA86", type: "item", item: "minecraft:diamond", count: 8 }
+{ id: "0C63BF238CEA6182", type: "xp", xp: 1500 }
+]
+}
+]
+subtitle: ["Pegar todos, porque sim"]
+title: "Coleções"
+}

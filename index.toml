@@ -26,39 +26,131 @@ hash = "c193d1d87b9586363f0303293215e25783663af1ad36fdc149bc2b5e11b6ca69"
 
 [[files]]
 file = "config/ftbquests/quests/chapter_groups.snbt"
-hash = "e57d8311aec9f524911ed1313cabf138bb7fa5a2d3ba985a00a2a267ff35ef78"
+hash = "a92046579e55c5ed385050c1ff764318979144a2a23d622a0ea5a07c53e07da7"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/ae2.snbt"
-hash = "7d4a2ac4dd20f90fc6ec246b1f949cf92ac8cc7bbefcc2a71b581f8669d11f06"
+hash = "487adcddf05a8733e0ea38435f91b56b056380ddb9899e9ab65e46cae1c73d9d"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/aventura.snbt"
-hash = "007a37801f867370555f7dc627f372fc13c9887fcac3b09e50db72728750f41e"
+file = "config/ftbquests/quests/chapters/ato1.snbt"
+hash = "3f5722f21b746f7931b81fbe64eea2edb12b89702783afa62e0fde8b6bf897c5"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/comeco.snbt"
-hash = "4995b0b037aabb072533c78becbf62f21136f59ceb99fa842956e4808c8c52df"
+file = "config/ftbquests/quests/chapters/ato2.snbt"
+hash = "891b29350a43dd878e00fd143fee826e94b0e20a706efe158e83ac48718503b6"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ato3.snbt"
+hash = "192c9a0481d6d1d9a96824a378f0be8cc35206995b6bb002448ab92b836fad8c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ato4.snbt"
+hash = "1bd07053a53210b99b488e5a840aa24d02d88f469759b16b43843a0216905cb8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/ato5.snbt"
+hash = "ac3115e624f0d4816384bb9f7182805fe7f65459e811b127ee936da407fe637d"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/base.snbt"
+hash = "aae7c522ed12030b939e7ccd94c77925402277ea3b156f5df4587532bdf56f38"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/bumblezone.snbt"
+hash = "301c7875797f65791e456bf0ea24221d760d52350f283ffba943313ebcba34a9"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/colecoes.snbt"
+hash = "12f7f07851353e51fe673a98b583623d009f882c54528f526fb2b1edc696467c"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/contratos.snbt"
+hash = "8542ab0c35294ab007784454be01a7c54418ede5ca2d7c77d171979c381760e0"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/create.snbt"
-hash = "32300e0a16855eaffd0b47976970989a6369e03469e993fd1f05524a79376af0"
+hash = "d64ad604d4d3a294096fbfb0be54a6ca6a3e25e343be34d138fe967615f23daa"
 
 [[files]]
-file = "config/ftbquests/quests/chapters/magia.snbt"
-hash = "ea849b0ebde1848916e940e7124bf3368fdc3b8334703f2e74b800f82ad7444d"
+file = "config/ftbquests/quests/chapters/encantar.snbt"
+hash = "a72610c9b3f86729de5835ae8f3e2d8a61b6060180db41206fd8bb0f2d433edb"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/equipar.snbt"
+hash = "6f65c7977b87ed35b3f1b5562ee7e31ad75f5476e36b02b3ca99dfaf4154e7bc"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/explorar.snbt"
+hash = "a0a9bda8815a2f20c6c5286fdece21aa74f61cac4ecf61ab9b3cade530f5d1d4"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/farm.snbt"
+hash = "d781e29a707d9e447d394337a076c8348b95813097ee6f141a7a51be0dd8e4a8"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/nether_end.snbt"
+hash = "5f1009056dce806789b0511fed59e52fe208611c3f9c6f9061628135a03c3cd8"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/powah.snbt"
-hash = "2575fce2abfc2db86f2b8f4401a3411b7a73104977369b6de32c75fc8e136e4b"
+hash = "c9f3e8b6aa240b462a83969bceaed1bdb59dd3da13204a496c890e250643c82f"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/projetos.snbt"
+hash = "0cf583bb1e7b037857907760e1a22eb51634ef5e60c4ca02caf105579f6c6650"
+
+[[files]]
+file = "config/ftbquests/quests/chapters/secretas.snbt"
+hash = "3fe820bdedb62171131d95cc32605f07e09e6605645090583f4a5aafc7d5d904"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/techreborn.snbt"
-hash = "7e9cd2b8de7aa9276fe70c919e7ec2ee6334cfc9581f4242d970d6a41a5b2fea"
+hash = "fb595adbc8f1678cbedf5f6fff5abc6cb99f3ffb81f290d3e02557611b3a15c6"
 
 [[files]]
 file = "config/ftbquests/quests/data.snbt"
-hash = "4d6716c71522dcf7c1505d0542719a68aa9c27d6ece5f5f5ba59fbc8b245edc2"
+hash = "3ca5fc8023464b088f3c4e621fd66ba2ded27f49156f1f2967c6d41a31f10b9b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ato1.snbt"
+hash = "4bac6309aceba41d5fafd88788a24cec804143ecf52983242435e68018cab790"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ato2.snbt"
+hash = "8ef7fb449e3a1f41aa5b64b85da22f27b14510fc970ca92362e3f104c77a5f9a"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ato3.snbt"
+hash = "43f0a0f78e50894e4d46c62fdcb47b163e72b5b81a2bac631420c58d5dba2e62"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ato4.snbt"
+hash = "32418177e911d65868bd12f502b2efcdab6dafbcfd82654fa509cd346a5e2a9e"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/ato5.snbt"
+hash = "bb0d030caf393dc43ebdf1bc64837b2d1f7e415e0b02efa8cd87fdd8f81f8977"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/marco1.snbt"
+hash = "a65b95a227f124e69c3f18c69a467d4bab8ba854b253b7afafad1711aba9f25b"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/marco2.snbt"
+hash = "eccb6ec4c49dba0fc5107ea1b9ac85b5f75b7d8ce36cba9da6815362f8a079d2"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/marco3.snbt"
+hash = "cd287d28c4c3029c8e471ebd403e314eb7fde80b324e096e156e94bc7506c385"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/marco4.snbt"
+hash = "027106a8b609826a4b436e951a901b1d2f5fd35583436d58cb1235aba7829f0d"
+
+[[files]]
+file = "config/ftbquests/quests/reward_tables/marco5.snbt"
+hash = "0e77454ecd4ca29c19aa689bd353cf15576716ad308ef2a9deb151dcc84d25f6"
 
 [[files]]
 file = "config/fwaystones/config.json5"
@@ -67,6 +159,10 @@ hash = "1233074b53c99db75825c5fe10118c78f0ac0b0d7fa4eacf99258f2911837913"
 [[files]]
 file = "config/inventoryprofilesnext/integrationHints/create.json"
 hash = "f71e262f5c48952bbd93d9a6637538c73a30f3f39a9956b8bbdd70b59ccaeaf5"
+
+[[files]]
+file = "config/inventoryprofilesnext/integrationHints/fwaystones.json"
+hash = "74f1acc90a4252dafc237129b5c68ecceb2b6c6677d138ef8140ea6c60be676c"
 
 [[files]]
 file = "config/inventoryprofilesnext/integrationHints/powah.json"
@@ -102,8 +198,168 @@ file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/kit_inicial.json
 hash = "4738e844dc6015f334d270a258c88f60235649f0a091b4f067ac5c1e3477d997"
 
 [[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/aquecimento.json"
+hash = "e436e3a9539d755675bfe29a41a6307e8b583bd3400ef83efb0a1f90fc9d0cbc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/navio.json"
+hash = "f8f720d726e376ca0789c4c2effe9a8d452d45026d2d3d9a753c8fd1b12a146c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/raridade.json"
+hash = "a0f20c9feb66dc1ba88ccd3449228d7df9eaf1b6465a4224cb2f0114d8a10514"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_04b7cc2c08.json"
+hash = "d1e9f8de71fdc0364365d9737ff83bcdf682239db8aa39016e18c4a2568e2fa6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_0581b2d568.json"
+hash = "3a07d0c0ea455ca00a4beec640661b5b7035e7e41a7a71df9d933c01633787e2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_0c0905724c.json"
+hash = "56a8fbd3ea0e59afc0f0984a648bc32be1261fa71cace3e41b7edb338f05c8eb"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_1b0c2fdb6c.json"
+hash = "7a9d1cd2182d04565d3ca0d4e955073203ae0fc7ba6fcadadc9a544b96551dfe"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_269d2048aa.json"
+hash = "354fda1f9180758ba21acc96fa90f7e673d4f0431d9cf643d49e7096fac5a5ad"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_2deb8296ea.json"
+hash = "18d4b955bbe948c200bf599322fca3e3348d64853beefe0cd20a4a66b915b7d4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_345c4839d6.json"
+hash = "ffeb52313ca35dd9327a2acc8810c8f6747cb340047c197056f10d01bcdca5a6"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_3853ec8ee7.json"
+hash = "da9146d6b43399910135eb28a6449f23264761d509362dc8f34371f45d5c2e84"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_38c3ea32b7.json"
+hash = "f2b97372af28cc042e4d38b1a9d08cecde2da4428f525729f45a7821aa9162ec"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_4a3b94568c.json"
+hash = "4b4076d9879e0dcd72eb23549c36e5a566c1930e10a0f9704098ecbcba983ce0"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_4aa03528ed.json"
+hash = "58b606381a6412a10e4228527a204cfa1a4730fcd362f81d0f228e1fa54f876c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_4df1d689c3.json"
+hash = "014bfa6aa4852971d33e701b51726543cb2b4188b8b02e3101bc8f32a3e59db1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_5082c3c702.json"
+hash = "8d46dc6d17c9b03f11261c2c0092967ac5cd6fe34e2cf64b7241e417c51d93c4"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_52467cfd87.json"
+hash = "dd94b4a6b2501ee9e55a5961af563f095d32be1043ddb0048a6172aa0c9c633a"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_58b6349efb.json"
+hash = "d5f140f06fce3abd01575246fc32b3cadb5ae2b447819d081da53ea20f84de93"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_5d70d320fc.json"
+hash = "bb18e4b3de90e7f4e0d80af17f4279884bd54054843f2964bbfadfb14af55679"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_648a22f00f.json"
+hash = "83fbe781adef856a9dcfc8e47ab630d7e44b26d6a2dd95602e0bd42fc9d5823c"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_68d0c164b7.json"
+hash = "fbf3cff860c790e437cb10d4abac55782b09a711b96b567c4dc7abad616281b2"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_7bb3e7665a.json"
+hash = "98083b82ac622889a740e5a59adb3c6f8ef214988bc9fdba8c9208c56321360e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_7f4948b5ec.json"
+hash = "0feb903b14ee412b62198401ccc47411c402cc81b469eba635c0e960849bc972"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_880172924a.json"
+hash = "94cf3eb080253a7e17ad8e0d38809591d62db92f7653885b44ca5df152909983"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_8d647d5aed.json"
+hash = "1a8d01c0b14e23da3833ddde69cf05b3c440b8d58be57c3b91ab42723ffb1c7b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_a197da87ba.json"
+hash = "4a90f4a6bd4f9685b0c60de67c90ce0ae4cdd755458ac35ebbb4a284fcfdc39b"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_a6fa7fc080.json"
+hash = "1a406688f9eafdd4492c6dd3c40c19e05307f831c21a02b31cea153556097192"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_af5ed9c5ae.json"
+hash = "4048798495bae7478beaedef52e44536534d2e60eb4eac50e081835a67dc5191"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_b10738e7aa.json"
+hash = "ce640e2bc8b56faf4afa9b46c815e34285471840eba58d0c3b1448b3196fec6e"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_c243e3cfb9.json"
+hash = "5425f20c2d15bb1c07875d82429c57a42b44b2d74d32b425789e54c616cc1124"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_c75371ad1e.json"
+hash = "4e5e81e4e9e90f35b16022b56a48ef6bd66c53838f92c5260459b4c18e6fc8c8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_d7bf1b9d78.json"
+hash = "1f091c45dc75678732187c08edd845cb06e39221945fe68e4816d0b61b129ed8"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_daba9c5dce.json"
+hash = "96a709d0969bd9924306542cae957d9ebf96fc2876302b3c6eba365b70934c54"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_f2f61e88ce.json"
+hash = "162c0354f0e2120d60da31b16b5ca47d382679ef953249f7db6cfd57f345ae59"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_f38f3330f3.json"
+hash = "ed4a39073ea9eddf04accf61dfd7e39214a1b8f2c5ab27cfb5613f8efc372a56"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/tem_f77800bcc1.json"
+hash = "4c26ce0f97b9a5d502b98dc3dfc2e2622b010f07b1c45def17788e349950d028"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/usar_c75371ad1e.json"
+hash = "bd4055302ee514536f472100defffad11c21810562042ed99bc237e55487b8c1"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/advancements/quests/veio.json"
+hash = "ed9d9b8f3614e1bba3f4b50253795e7cd9b89288efdbd1ff4266a7613c7f8811"
+
+[[files]]
 file = "config/paxi/datapacks/ajustes/data/ajustes/functions/kit_inicial.mcfunction"
 hash = "0431dde197a288b8fec5aca7ea34917fee9f0a4888a064bfc72e25c97312cefc"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/gigantes.json"
+hash = "6ddc5c462c7c93f8b8e41659b56c64ee0d559f90cc13c710056296fcb23980da"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/ajustes/tags/worldgen/structure/nether_novas.json"
+hash = "ee5ddcc59eb52add81d5dbe71932080e5106f3c0d83f12408942a449d0b78907"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/abandoned_temple/abandoned_temple_map.json"
@@ -816,6 +1072,146 @@ hash = "a104134b61226233c98be459eddbc71fa58a85f43ab9ed8ae72ba340de9fe1ae"
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/lang/pt_br.json"
 hash = "cbacb02de3c104612af6178b89be7f7d5f5f630c0f36faef53392499e25b3ba2"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/artefatos.png"
+hash = "767cb7d8d60190f7a988c708016842a1b77c705c17813e12b9b1971301d455c1"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/ato1.png"
+hash = "ecc7f2cfa1cf350fce0e7d16ea3e3f276b3859ca9de0d3a573850c030562f0c6"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/ato2.png"
+hash = "4da78ff7185869a6bc117d9850e723e2490b4293cf8ff5d61f63956bfddf2e5b"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/ato3.png"
+hash = "1df668af60277061f22e4bb85640c58871833b2dd3269a1c26e86a1d95bb9b41"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/ato4.png"
+hash = "8ec7122c1d7da409d97faf349ad4ad214e96a81e6cc5a2a6c3c109acfe32dce4"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/ato5.png"
+hash = "1d5a5f4b35d41c3d9e7273e2cc09aaf47eb7773df2b07c8543375c607d4dcfbb"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/autocraft.png"
+hash = "4628aa0387364a099313cb7e3e35b6c9088163e0d66ad82ffd64e0f0c3b38575"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/bancada_tr.png"
+hash = "dc23e6f6c9d4210684d2f056f6049da13c1e785dff8eabafbbd4ad1eec7d8aad"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/bumblezone.png"
+hash = "ba9a3011c2ee2e5a0fcc2de29bc1e4bcd80210202a5c4373195a248c843916fa"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/cacada.png"
+hash = "43cf0ac1c4b22020cc3c44306e54ff120cebca66dfc35c499c99c49621f98fba"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/conforto.png"
+hash = "3702185dd3efbbc57b3415d6686424c60810f77f62fd0857930bd3bc36f18512"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/costas.png"
+hash = "b6b047dec67e734682cbc795fcb2e529661f436ffe38f84fa32f367156f1bade"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/cristal.png"
+hash = "0398c7a859c62ddebe2b9d645bd5ef767ec5be5cf958f7d42b567da3076c2497"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/encantar.png"
+hash = "19ffbb7aaffdf5c5a245b105fa6359c378330622d6bb02d39b48c3a29171dc8c"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/encomenda.png"
+hash = "29ed9ca43bc675d46752998969d24d7a15f3d5999686312b6e36007070fb9dfa"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/end.png"
+hash = "086c8b082d7893aa26bf7ef74f786191545d522f6b5f25882c05bbfe4f3efb8d"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/energia.png"
+hash = "ea00db28d2371e6d4b379eef7d5aeb426a6e8babb17f40b38ecb9431b27ff031"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/enfeites.png"
+hash = "e6ad5531278aaf495be19e4f0468d66b9d8c2195c919782fc6ce7ed51d72f447"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/farm.png"
+hash = "f8a7d4db9bdfdeb4a8ec4a59d138897f68490b91b6404742176d4abe3cb9fe7a"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/gigantes.png"
+hash = "afda4230c0f7b3ea729146e60fc55509f1f82440202db7ba5061d8d4db7b7f68"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/giro.png"
+hash = "e11fca4b8e4c709fa844e0cba23b74200e96decbe2da76d241abae4b45ee9ca7"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/guardar.png"
+hash = "7d93ce8159de599e7ed80adf104bd4cbdcff24267dcac73e868c1acb379b96af"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/industria.png"
+hash = "0c7e8e35c3e7baf5888c546df150a776cfccd668afc70bd8112cd501dd3dad80"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/latao.png"
+hash = "1afb9cdceb2259f250b20c85bd99815f774f0b863e2299c290dff757310944e5"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/mapa.png"
+hash = "e1174fd92d5bbfb7061afc59c4aff1a59c06c587ae8f0ad92d2362c40662dd04"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/moldes.png"
+hash = "84e68917b5eb029ece62b5dcba27f10ae174a6f9a07d7a446a23841246eba557"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/nether.png"
+hash = "5954b588caf398743dfa80886a54ac1f2823d37d707402f44e438748c2da8081"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/olhos.png"
+hash = "5899899bedaadf794d905146ac867070a063cfa58beda9df240161686a7aa35f"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/perto.png"
+hash = "9423438161b62a6d8919aa00adc1164ff50d148764df1030bbb1695cac2185a4"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/projetos.png"
+hash = "b57dc41aa12da6c45bdf9fa9a3b13d16ac4d5dcc93df04662fb2e7b71771e684"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/raridade.png"
+hash = "1fc6e9d64e1b780da6e5763e8fa04a21878f990d765f4f9813f37395844fd5a3"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/rede.png"
+hash = "db91a80f0633630b1d1c3d11ddfefbcbc0162f0dee11be2b991331020aeea991"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/secretas.png"
+hash = "be6a58387ea6cdf23f30230f960f0c6ef2cbae249efdcee93dfa5f98fdd4fe1e"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/trilhos.png"
+hash = "6ddfe68a1c5fcf98a70fd123ecbcb5e32254f4c66490179ec0793499f446261e"
+
+[[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/ftbquests/lang/pt_br.json"
+hash = "b750488dc845709319eec31b7f89fd726ddd7da9d0cfa9913757864b0b58391c"
 
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/pack.mcmeta"

@@ -32,6 +32,9 @@
 - **YUNG's Better End Island**: o dragão só nasce quando alguém chega perto da torre. Se alguém já visitou o End antes da 0.6.0, os pilares antigos ficam junto dos novos e são 20 cristais em vez de 10 [observed]. O mod tem o comando `/end_island reset` para isso [unknown: não testado], com backup antes.
 - **Create**: entrou na 0.7.0 com os addons de máquina do Prominence (Crafts & Additions, New Age, Copycats+ e Steam 'n' Rails). A config é a padrão, quase igual à de lá.
 - **Textos do Create**: `config/paxi/resourcepacks/ajustes` dá nome a três categorias do Crafts & Additions que apareciam com o código no EMI.
+- **Livro de quests**: refeito na 0.8.0, com uma campanha em cinco atos e uma aba por mod. O progresso antigo continua valendo. Como escrever: `docs/quests.md`.
+- **Tradução do FTB Quests**: a do mod cobre 141 de 583 textos. O resource pack `ajustes` completa os que o jogador vê.
+- **Botões do Inventory Profiles Next**: escondidos na tela da waystone, onde cobriam a engrenagem.
 - **Kit inicial**: ferramentas de madeira e 10 pães.
 
 ## Tierify e Zenith
@@ -66,6 +69,7 @@ Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 - Create, memória do cliente depois do GC, no mesmo ponto: de 504 para 808 MB. O processo inteiro foi de 2,5 para 3,6 GB [observed].
 - Create, servidor: 20 TPS com 288 engrenagens, prensa e alternador, e 470 MB de memória depois do GC, com um jogador [observed].
 - Create com os outros mods: a prensa aceita latão do Tech Reborn e o Alternator carrega a célula do Powah [observed].
+- Livro de quests, 0.7.0 contra 0.8.0, mesmo mundo e mesmo ponto: memória do cliente depois do GC 819 e 820 MB, entrada no servidor em 2 s nas duas. O livro novo abre em menos de 0,1 s [observed: cliente de teste, 31/12/2026].
 - Minério de zinco do Create: 251 blocos em 4 chunks novos e nenhum em 4 chunks antigos [observed].
 
 ## Em aberto

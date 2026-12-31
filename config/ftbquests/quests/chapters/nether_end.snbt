@@ -1,0 +1,237 @@
+{
+autofocus_id: "61306D49B384D6B2"
+default_quest_shape: ""
+filename: "nether_end"
+group: "7FBEFD466FE18FC1"
+icon: "minecraft:blaze_rod"
+id: "6B7CC6061F90C9F9"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/nether.png", order: -1, rotation: 0.0d, width: 2.4333d, x: 3.0d, y: -2.4d }
+{ height: 0.9d, image: "engrenagem:textures/quests/end.png", order: -1, rotation: 0.0d, width: 1.3000d, x: 2.0d, y: 4.6d }
+]
+order_index: 14
+quest_links: [
+
+]
+quests: [
+{
+id: "5B17F86AC2B323DB"
+title: "Kit de sobrevivência"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Antes de pisar lá"
+description: [
+"[\"\", \"* Uma peça de \", {\"text\": \"ouro\", \"color\": \"yellow\"}, \", ou um trim de ouro em qualquer peça.\"]"
+"* Blocos que não queimam."
+"* Nunca durma. A cama explode."
+""
+"O portal de volta sai exatamente de onde você entrou, então não precisa anotar coordenada."
+]
+icon: "minecraft:golden_boots"
+tasks: [
+{ id: "3DC397C49E69B3D7", type: "dimension", dimension: "minecraft:the_nether" }
+]
+rewards: [
+{ id: "69BFD5140CC83666", type: "item", item: "minecraft:fire_charge", count: 8 }
+{ id: "51C21E905493572B", type: "xp", xp: 80 }
+]
+}
+{
+id: "61306D49B384D6B2"
+title: "Fortaleza"
+x: 2.0d
+y: -1.0d
+subtitle: "Blaze, fungo e esqueleto Wither"
+description: [
+"Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles."
+""
+"Um dos olhos do portal, o Olho do Nether, está nos baús daqui."
+]
+icon: "minecraft:nether_bricks"
+dependencies: ["5B17F86AC2B323DB"]
+tasks: [
+{ id: "019A3BE049E84E6D", type: "structure", structure: "minecraft:fortress", title: "Entre em uma fortaleza", icon: "minecraft:nether_bricks" }
+{ id: "4F0C1075A5ECCE20", type: "item", item: "minecraft:nether_wart", count: 4L }
+]
+rewards: [
+{ id: "69BB46ED14240824", type: "item", item: "minecraft:blaze_rod", count: 4 }
+{ id: "520CC1D12D53A376", type: "xp", xp: 200 }
+]
+}
+{
+id: "18D8A0CABD5E21BC"
+title: "Bastião"
+x: 2.0d
+y: 1.0d
+subtitle: "Ouro, e quem cuida dele"
+description: [
+"[\"\", \"Os piglins ignoram ouro na roupa \", {\"text\": \"até você abrir um baú\", \"color\": \"yellow\"}, \". O Bruto não ignora nada, nunca.\"]"
+""
+"Metade dos baús do tesouro tem o Olho Amaldiçoado."
+]
+icon: "minecraft:gilded_blackstone"
+dependencies: ["5B17F86AC2B323DB"]
+tasks: [
+{ id: "5BE25DCBD38C37D4", type: "structure", structure: "minecraft:bastion_remnant", title: "Entre em um bastião", icon: "minecraft:gilded_blackstone" }
+]
+rewards: [
+{ id: "0248FF1872EE7217", type: "item", item: "minecraft:gold_ingot", count: 24 }
+{ id: "7F1EDECED180D1BA", type: "xp", xp: 250 }
+]
+}
+{
+id: "621C016822CFE220"
+title: "Vizinhança do inferno"
+x: 4.0d
+y: 1.0d
+subtitle: "Vila, porto, posto ou fortaleza"
+description: [
+"[\"\", \"O Nether daqui também tem gente morando. Procure uma \", {\"text\": \"vila\", \"color\": \"yellow\"}, \" ou um \", {\"text\": \"posto\", \"color\": \"yellow\"}, \" de piglin, um \", {\"text\": \"porto\", \"color\": \"yellow\"}, \" ou uma \", {\"text\": \"torre fortificada\", \"color\": \"yellow\"}, \". Qualquer um serve.\"]"
+""
+"Existe ainda um donjon, a maior masmorra de lá. É tão raro que, se achar um, tire print."
+""
+"O loot do Zenith no Nether é melhor que o da superfície. Vá em dupla e com poção de resistência ao fogo."
+]
+icon: "minecraft:crimson_stem"
+dependencies: ["18D8A0CABD5E21BC"]
+tasks: [
+{ id: "5A5FB7AF33A1A052", type: "structure", structure: "#ajustes:nether_novas", title: "Entre em uma construção nova do Nether", icon: "minecraft:crimson_stem" }
+]
+rewards: [
+{ id: "6CE83C1828D72E55", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "17A36C95D9513582", type: "xp", xp: 400 }
+]
+}
+{
+id: "672594D60C7E1A09"
+title: "Netherite"
+x: 4.0d
+y: -1.0d
+description: [
+"[\"\", \"Os detritos ancestrais aparecem mais no \", {\"text\": \"Y 15\", \"color\": \"yellow\"}, \". Túnel com cama ou TNT acha mais rápido que picareta.\"]"
+""
+"O molde de melhoria vem dos bastiões. Ele se copia com diamante."
+]
+icon: "minecraft:netherite_ingot"
+dependencies: ["61306D49B384D6B2"]
+tasks: [
+{ id: "2B3C0D1FEB2D0220", type: "item", item: "minecraft:netherite_ingot" }
+]
+rewards: [
+{ id: "78B1414E874D72C5", type: "item", item: "minecraft:netherite_scrap", count: 2 }
+{ id: "647C7A33AB57FEB6", type: "xp", xp: 300 }
+]
+}
+{
+id: "137674DC7403B1F4"
+title: "Três caveiras"
+x: 6.0d
+y: -1.0d
+subtitle: "Preparação para o Wither"
+description: [
+"[\"\", \"Caem pouco. \", {\"text\": \"Pilhagem\", \"color\": \"yellow\"}, \" na espada ajuda muito, e o \", {\"translate\": \"item.artifacts.superstitious_hat\", \"color\": \"gold\"}, \" soma com ela.\"]"
+""
+"Duas peças com trim de tijolo do Nether fazem o esqueleto Wither ignorar você. Covarde, mas funciona."
+]
+icon: "minecraft:wither_skeleton_skull"
+dependencies: ["672594D60C7E1A09"]
+tasks: [
+{ id: "273DC2BE12ABFE38", type: "item", item: "minecraft:wither_skeleton_skull", count: 3L }
+]
+rewards: [
+{ id: "55AA4C15E363AE1A", type: "item", item: "minecraft:soul_sand", count: 4 }
+{ id: "73BD8DD4C8150210", type: "xp", xp: 400 }
+]
+}
+{
+id: "3545029DB824654B"
+title: "Abrir o portal"
+x: 0.0d
+y: 7.0d
+subtitle: "Doze olhos, todos diferentes"
+description: [
+"O portal recusa olho repetido e recusa o olho de ender comum. Se achar um comum preso em um quadro, tire com a mão."
+""
+"[\"\", \"Falta algum? Veja onde achar em \", {\"text\": \"Coleções\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"665F400EB66BAD24\"}}, \".\"]"
+]
+icon: "minecraft:end_portal_frame"
+tasks: [
+{ id: "011C2DA23BD491B9", type: "dimension", dimension: "minecraft:the_end" }
+]
+rewards: [
+{ id: "0B00F84ADB0CEF31", type: "item", item: "minecraft:ender_pearl", count: 8 }
+{ id: "2A93B22EB122BB86", type: "xp", xp: 500 }
+]
+}
+{
+id: "208F3ECB1675280D"
+title: "Cidade do End"
+x: 2.0d
+y: 7.0d
+subtitle: "Asas e caixas"
+description: [
+"Depois do dragão, jogue uma pérola no portalzinho que aparece na ilha."
+""
+"[\"\", \"O \", {\"text\": \"élitro\", \"color\": \"yellow\"}, \" está no navio, e cada jogador acha o seu. Traga a \", {\"text\": \"cabeça de dragão\", \"color\": \"yellow\"}, \" da proa: ela faz a melhor estante de encantar.\"]"
+]
+icon: "minecraft:elytra"
+dependencies: ["3545029DB824654B"]
+tasks: [
+{ id: "583AC08A598751BC", type: "structure", structure: "minecraft:end_city", title: "Entre em uma cidade do End", icon: "minecraft:purpur_block" }
+{ id: "6F2CE51893A25FBA", type: "item", item: "minecraft:elytra" }
+]
+rewards: [
+{ id: "5EF6A1321149FFB2", type: "item", item: "minecraft:firework_rocket", count: 32 }
+{ id: "595FB71AE1F3F4BA", type: "xp", xp: 500 }
+]
+}
+{
+id: "1B836AA22ABCCA72"
+title: "Caixa de shulker"
+x: 4.0d
+y: 6.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Um baú que você quebra com tudo dentro. E não, caixa dentro da mochila não entra. A gente tentou."
+]
+icon: "minecraft:shulker_box"
+dependencies: ["208F3ECB1675280D"]
+optional: true
+tasks: [
+{ id: "549A598A6A849D07", type: "item", item: "minecraft:shulker_box" }
+]
+rewards: [
+{ id: "28FB8CC1DC9FB0E3", type: "item", item: "minecraft:shulker_shell", count: 2 }
+{ id: "561DB001DF0D86E6", type: "xp", xp: 200 }
+]
+}
+{
+id: "181507640A3F58C6"
+title: "Engarrafe o bafo"
+x: 4.0d
+y: 8.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Clique com uma garrafa vazia na nuvem roxa do dragão. Serve para as estantes do End e para os sigilos de soquete."
+""
+"Acabou? O dragão volta com quatro cristais em volta do portal."
+]
+icon: "minecraft:dragon_breath"
+dependencies: ["208F3ECB1675280D"]
+optional: true
+tasks: [
+{ id: "1BFF9D3067F7343E", type: "item", item: "minecraft:dragon_breath", count: 8L }
+]
+rewards: [
+{ id: "4D1DE83EF080249C", type: "item", item: "minecraft:end_crystal", count: 2 }
+{ id: "6AE5730038980EED", type: "xp", xp: 250 }
+]
+}
+]
+subtitle: ["Quente em um, vazio no outro"]
+title: "Nether e End"
+}

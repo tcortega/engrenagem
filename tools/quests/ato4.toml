@@ -1,0 +1,131 @@
+titulo = "&64. &fAutomatizar tudo"
+icone = "ae2:controller"
+foco = "auto"
+sub = ["Se você ainda faz na mão, está fazendo errado"]
+
+[[faixa]]
+arquivo = "ato4"
+texto = "Ato 4: Automatizar tudo"
+pos = [5.25, -3.4]
+altura = 1
+
+[[quest]]
+id = "meteoro"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Caiu do céu"
+sub = "Meteorito, a porta do AE2"
+icone = "ae2:meteorite_compass"
+texto = """
+O Applied Energistics troca todos os seus baús por um terminal com busca. E depois ele fabrica as coisas para você.
+
+Começa com um meteorito: dentro dele estão as quatro prensas. A bússola carregada aponta para o mais perto.
+O caminho todo está na aba [[ae2|Applied Energistics]].
+"""
+tarefas = ["ae2:logic_processor_press", "ae2:calculation_processor_press", "ae2:engineering_processor_press", "ae2:silicon_press"]
+premios = ["ae2:certus_quartz_crystal*16", "xp:200"]
+depois = ["ato3/marco"]
+
+[[quest]]
+id = "rede"
+pos = [2.5, 0]
+titulo = "Tudo em uma tela"
+icone = "ae2:crafting_terminal"
+texto = """
+Energia, um drive, uma célula e um terminal. É só isso para a primeira rede.
+
+Depois encoste um Storage Bus no controlador de gavetas e o que está lá aparece junto.
+"""
+tarefas = ["ae2:drive", "tem:ae2:crafting_terminal,ae2:pattern_encoding_terminal,ae2:wireless_crafting_terminal|Tenha um terminal de fabricação|ae2:crafting_terminal"]
+premios = ["ae2:fluix_glass_cable*16", "xp:250"]
+depois = ["meteoro"]
+
+[[quest]]
+id = "farm"
+pos = [2.5, -2]
+titulo = "Mob por encomenda"
+icone = "spikyspikes:diamond_spike"
+texto = """
+Um spawner, umas placas que empurram e espinho no fim. Você fica olhando.
+
+O projeto completo está em [[farm|Farm de mobs]].
+"""
+tarefas = ["tem:spikyspikes:diamond_spike,spikyspikes:netherite_spike,spikyspikes:iron_spike|Tenha espinhos de ferro ou melhor|spikyspikes:diamond_spike"]
+premios = ["darkutils:vector_plate*8", "xp:200"]
+depois = ["meteoro"]
+
+[[quest]]
+id = "potencia"
+pos = [2.5, 2]
+titulo = "Energia de gente grande"
+sub = "Reator ou motor a vapor"
+icone = "powah:reactor_starter"
+texto = """
+O gerador a carvão já não dá conta. Dois jeitos bons:
+
+* [[powah/reator|Reator do Powah]]: 36 blocos, urânio e água.
+* [[create/vapor|Motor a vapor do Create]]: caldeira, fogo e muito latão.
+"""
+tarefas = ["tem:powah:reactor_starter*36,powah:reactor_basic*36,powah:reactor_hardened*36,powah:reactor_blazing*36,powah:reactor_niotic*36,create:steam_engine*4|36 blocos de reator ou 4 motores a vapor|powah:reactor_starter"]
+premios = ["powah:uraninite*8", "xp:250"]
+depois = ["meteoro"]
+
+[[quest]]
+id = "forno"
+pos = [5, 2]
+titulo = "Alto-forno de verdade"
+icone = "techreborn:industrial_blast_furnace"
+texto = """
+Aço, titânio, tungstênio. Tudo que é bom daqui para frente passa por ele.
+
+É uma estrutura de vários blocos, e a máquina mostra onde vai cada um. Veja em [[techreborn/ibf|Tech Reborn]].
+"""
+tarefas = ["techreborn:steel_ingot*16"]
+premios = ["techreborn:advanced_circuit*4", "xp:250"]
+depois = ["potencia"]
+
+[[quest]]
+id = "auto"
+pos = [5, 0]
+titulo = "Faz para mim"
+sub = "A rede aprende receitas"
+icone = "ae2:molecular_assembler"
+texto = """
+Você grava a receita uma vez. Depois clica no item e pede quantos quer.
+
+Precisa de: molde gravado, Pattern Provider, Molecular Assembler encostado nele e um Crafting Storage.
+"""
+tarefas = ["ae2:pattern_provider", "ae2:molecular_assembler", "tem:ae2:1k_crafting_storage,ae2:4k_crafting_storage,ae2:16k_crafting_storage,ae2:64k_crafting_storage,ae2:256k_crafting_storage|Tenha um Crafting Storage|ae2:1k_crafting_storage"]
+premios = ["ae2:blank_pattern*16", "xp:300"]
+depois = ["rede"]
+
+[[quest]]
+id = "estoque"
+pos = [7.5, 0]
+titulo = "Nunca mais acaba"
+sub = "Estoque mínimo automático"
+icone = "merequester:requester"
+texto = """
+Diga ao ME Requester "quero sempre 64 disto". Quando baixar, ele manda fazer.
+
+Ótimos candidatos: processadores, cabo, tocha e vidro.
+"""
+tarefas = ["merequester:requester"]
+premios = ["ae2:engineering_processor*8", "xp:250"]
+depois = ["auto"]
+
+[[quest]]
+id = "marco"
+tipo = "marco"
+pos = [10.5, 0]
+titulo = "Olha, sem as mãos"
+sub = "Fim do Ato 4"
+icone = "ae2:crafting_accelerator"
+texto = """
+Peça algo grande para a rede, vá pegar um café e volte com ele pronto. Isso é o Ato 4.
+
+Sobrou só o mais difícil. O [[ato5|Ato 5]] tem dragão.
+"""
+tarefas = ["ae2:item_storage_cell_16k", "ae2:controller", "ae2:crafting_accelerator"]
+premios = ["escolha:marco4", "caixa:ato4", "xp:800"]
+depois = ["estoque", "farm", "forno"]

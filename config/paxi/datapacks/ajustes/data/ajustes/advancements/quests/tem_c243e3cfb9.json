@@ -1,0 +1,18 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "techreborn:grinder",
+       "create:crushing_wheel",
+       "techreborn:industrial_grinder"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

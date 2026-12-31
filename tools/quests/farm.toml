@@ -1,0 +1,134 @@
+titulo = "Farm de mobs"
+icone = "spikyspikes:diamond_spike"
+foco = "espinho"
+sub = ["XP, osso e pólvora caindo na sua mão"]
+
+[[faixa]]
+arquivo = "farm"
+texto = "A fazenda do mal"
+pos = [4.0, -1.4]
+altura = 0.9
+
+[[quest]]
+id = "spawner"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Ache um spawner"
+sub = "E desta vez não quebre"
+icone = "minecraft:spawner"
+texto = """
+A receita da farm: **spawner + placas que empurram + espinhos + coleta**.
+
+As dungeons do [[ato1/dungeon|Ato 1]] têm vários. Escolha o de esqueleto (osso e flecha) ou o de zumbi.
+Tire as tochas de perto, deixe uma sala escura de 9 por 9 e feche tudo.
+
+Você precisa ficar a até 16 blocos para ele funcionar.
+"""
+tarefas = ["ver:minecraft:spawner|Olhe para um spawner|minecraft:spawner"]
+premios = ["minecraft:cobblestone*64", "xp:80"]
+
+[[quest]]
+id = "vetor"
+pos = [2, 0]
+titulo = "Placas que empurram"
+sub = "Dark Utilities"
+icone = "darkutils:vector_plate"
+texto = """
+Placas no chão que levam mob e item na direção da seta. Faça um tapete delas até o espinho.
+
+Existem três velocidades. A comum já basta.
+O bloco base sai no cortador de pedra, com deepslate e outras pedras escuras.
+"""
+tarefas = ["darkutils:vector_plate*12"]
+premios = ["minecraft:slime_ball*4", "xp:80"]
+depois = ["spawner"]
+
+[[quest]]
+id = "espinho"
+pos = [4, 0]
+titulo = "Espinhos"
+sub = "Cada material faz uma coisa. Leia mesmo"
+icone = "spikyspikes:iron_spike"
+texto = """
+* **Madeira:** machuca, nunca mata. Deixa o golpe final para você.
+* **Pedra:** mata e não dá nada.
+* **Ferro:** dá o loot normal, **sem XP**.
+* **Ouro:** dá só XP, **sem loot**.
+* **Diamante:** dá tudo, como se um jogador tivesse matado.
+"""
+tarefas = ["tem:spikyspikes:iron_spike*3,spikyspikes:golden_spike*3,spikyspikes:diamond_spike*3|Três espinhos de ferro ou melhor|spikyspikes:iron_spike"]
+premios = ["minecraft:iron_ingot*16", "xp:100"]
+depois = ["vetor"]
+
+[[quest]]
+id = "diamante"
+pos = [6, 0]
+titulo = "O espinho certo"
+sub = "Loot, XP e encantamento"
+icone = "spikyspikes:diamond_spike"
+texto = """
+Na bigorna, o espinho de diamante aceita quase todo encantamento de espada. **Pilhagem III nele** muda a farm inteira.
+
+O de netherite é igual, mas aguenta explosão e não machuca você.
+"""
+tarefas = ["tem:spikyspikes:diamond_spike,spikyspikes:netherite_spike|Um espinho de diamante|spikyspikes:diamond_spike"]
+premios = ["minecraft:experience_bottle*16", "xp:200"]
+depois = ["espinho"]
+
+[[quest]]
+id = "coleta"
+pos = [8, 0]
+titulo = "Recolher sozinho"
+icone = "minecraft:hopper"
+texto = """
+Funil embaixo dos espinhos, gavetas depois dele. Ou um Import Bus direto na rede do AE2.
+
+Osso, flecha e carne podre enchem baú rápido. Gaveta com upgrade de vazio, sempre.
+"""
+tarefas = ["minecraft:hopper*4", "storagedrawers:void_upgrade"]
+premios = ["storagedrawers:upgrade_template*4", "xp:120"]
+depois = ["diamante"]
+
+[[quest]]
+id = "filtro"
+tipo = "opcional"
+pos = [2, 1.8]
+titulo = "Porta que escolhe"
+sub = "Bebê passa, adulto não"
+icone = "darkutils:filter_child"
+texto = """
+Os filtros deixam passar **só um tipo** de criatura: animal, filhote, aldeão, morto-vivo, jogador.
+
+O de filhote separa a criação sozinho. O de jogador é a porta de casa perfeita.
+"""
+tarefas = ["tem:darkutils:filter_animal,darkutils:filter_child,darkutils:filter_player,darkutils:filter_hostile,darkutils:filter_undead,darkutils:filter_villager,darkutils:filter_golem,darkutils:filter_arthropod,darkutils:filter_slime|Um filtro qualquer|darkutils:filter_child"]
+premios = ["xp:80"]
+depois = ["vetor"]
+
+[[quest]]
+id = "amuleto"
+tipo = "opcional"
+pos = [4, 1.8]
+titulo = "Amuletos escuros"
+icone = "darkutils:charm_portal"
+texto = """
+O Dark Utilities tem também amuletos: um para portal mais rápido, um para dormir melhor.
+
+E o [darkutils:charm_warding|de Proteção], que pede um totem e uma estrela do Nether. Esse não é brincadeira.
+"""
+tarefas = ["tem:darkutils:charm_portal,darkutils:charm_sleep,darkutils:charm_warding|Um amuleto|darkutils:charm_portal"]
+premios = ["xp:120"]
+depois = ["espinho"]
+
+[[quest]]
+id = "blaze"
+tipo = "opcional"
+pos = [6, 1.8]
+titulo = "Filial no Nether"
+icone = "minecraft:blaze_rod"
+texto = """
+A mesma ideia, no spawner de blaze da fortaleza. Varas para sempre: cristais do Powah, latão, poções.
+"""
+tarefas = ["entrega:minecraft:blaze_rod*32"]
+premios = ["minecraft:experience_bottle*24", "xp:250"]
+depois = ["diamante"]

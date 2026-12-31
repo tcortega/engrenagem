@@ -1,0 +1,199 @@
+titulo = "Contratos"
+icone = "minecraft:writable_book"
+foco = "aranha"
+sub = ["Trabalho que volta todo dia", "Um prêmio por time, a cada 20 horas"]
+
+[[faixa]]
+arquivo = "cacada"
+texto = "Caçada"
+pos = [4.0, -2.6]
+altura = 0.9
+
+[[faixa]]
+arquivo = "encomenda"
+texto = "Encomenda"
+pos = [5.0, 2.2]
+altura = 0.9
+
+[[quest]]
+id = "como"
+tipo = "dica"
+pos = [-2, -1.2]
+titulo = "Como funciona"
+icone = "minecraft:paper"
+texto = """
+Cumpriu, pegou o prêmio, e **20 horas depois** o contrato abre de novo.
+
+Em time o prêmio é **um só para todos**: quem clicar primeiro leva. Combinem antes.
+Caçada conta só o que você matar depois que o contrato abriu.
+"""
+tarefas = ["ok:Combinado"]
+premios = ["xp:20"]
+
+[[quest]]
+id = "zumbi"
+tipo = "contrato"
+pos = [0, -1.2]
+titulo = "Limpeza"
+sub = "Trinta a menos no bairro"
+icone = "minecraft:zombie_head"
+texto = """
+Zumbi comum. Faça de noite, ou em uma dungeon.
+"""
+tarefas = ["mob:minecraft:zombie*30"]
+premios = ["time:minecraft:iron_ingot*12", "time:xp:150"]
+repete = 20
+
+[[quest]]
+id = "esqueleto"
+tipo = "contrato"
+pos = [2, -1.2]
+titulo = "Osso duro"
+sub = "Leve escudo"
+icone = "minecraft:bone"
+texto = """
+Eles erram menos do que você lembra.
+"""
+tarefas = ["mob:minecraft:skeleton*25"]
+premios = ["time:minecraft:arrow*48", "time:xp:150"]
+repete = 20
+
+[[quest]]
+id = "aranha"
+tipo = "contrato"
+pos = [4, -1.2]
+titulo = "Pavor"
+sub = "Oito patas, vinte vezes"
+icone = "minecraft:spider_eye"
+texto = """
+Aranha normal conta. Se você tem fobia, passe para um amigo.
+"""
+tarefas = ["mob:minecraft:spider*20"]
+premios = ["time:minecraft:string*24", "time:minecraft:slime_ball*4", "time:xp:150"]
+repete = 20
+
+[[quest]]
+id = "creeper"
+tipo = "contrato"
+pos = [6, -1.2]
+titulo = "Desarmamento"
+sub = "Antes que ele desarme você"
+icone = "minecraft:creeper_head"
+texto = """
+Bata e recue, bata e recue. Escudo também segura a explosão.
+"""
+tarefas = ["mob:minecraft:creeper*12"]
+premios = ["time:minecraft:gunpowder*16", "time:xp:200"]
+repete = 20
+
+[[quest]]
+id = "ender"
+tipo = "contrato"
+pos = [8, -1.2]
+titulo = "Não olhe"
+sub = "Dez Endermen"
+icone = "minecraft:ender_pearl"
+texto = """
+Fique embaixo de um teto de dois blocos. Ele tem três.
+"""
+tarefas = ["mob:minecraft:enderman*10"]
+premios = ["time:minecraft:ender_pearl*6", "time:xp:250"]
+repete = 20
+
+[[quest]]
+id = "nether"
+tipo = "contrato"
+pos = [10, -1.2]
+titulo = "Bombeiro"
+sub = "Blaze no cardápio"
+icone = "minecraft:blaze_powder"
+texto = """
+Bola de neve machuca blaze. Leve umas pilhas.
+"""
+tarefas = ["mob:minecraft:blaze*15"]
+premios = ["time:minecraft:quartz*24", "time:minecraft:glowstone_dust*12", "time:xp:300"]
+repete = 20
+
+[[quest]]
+id = "fome"
+tipo = "contrato"
+pos = [0, 3.6]
+titulo = "Merenda"
+sub = "A escola da vila ligou"
+icone = "minecraft:bread"
+texto = """
+Pão, simples assim. Uma plantação média resolve.
+"""
+tarefas = ["entrega:minecraft:bread*48"]
+premios = ["time:minecraft:emerald*4", "time:xp:100"]
+repete = 20
+
+[[quest]]
+id = "pedra"
+tipo = "contrato"
+pos = [2, 3.6]
+titulo = "Empreiteira"
+sub = "Eles nunca dizem para quê"
+icone = "minecraft:cobblestone"
+texto = """
+Finalmente um uso para aquela gaveta.
+"""
+tarefas = ["entrega:minecraft:cobblestone*512"]
+premios = ["time:minecraft:coal*24", "time:xp:100"]
+repete = 20
+
+[[quest]]
+id = "madeira"
+tipo = "contrato"
+pos = [4, 3.6]
+titulo = "Madeireira"
+sub = "De qualquer carvalho"
+icone = "minecraft:oak_log"
+texto = """
+Carvalho comum. O machado derruba a árvore inteira, então é rápido.
+"""
+tarefas = ["entrega:minecraft:oak_log*96"]
+premios = ["time:minecraft:iron_ingot*8", "time:xp:100"]
+repete = 20
+
+[[quest]]
+id = "horta"
+tipo = "contrato"
+pos = [6, 3.6]
+titulo = "Feira"
+sub = "Cenoura e batata"
+icone = "minecraft:carrot"
+texto = """
+Direto da terra. Colha com o botão direito.
+"""
+tarefas = ["entrega:minecraft:carrot*64", "entrega:minecraft:potato*64"]
+premios = ["time:minecraft:emerald*5", "time:xp:120"]
+repete = 20
+
+[[quest]]
+id = "chapa"
+tipo = "contrato"
+pos = [8, 3.6]
+titulo = "Metalúrgica"
+sub = "A prensa que se vire"
+icone = "create:iron_sheet"
+texto = """
+Chapa de ferro do Create. Monte uma linha e esqueça ela ligada.
+"""
+tarefas = ["entrega:create:iron_sheet*48"]
+premios = ["time:minecraft:redstone*32", "time:minecraft:gold_ingot*6", "time:xp:200"]
+repete = 20
+
+[[quest]]
+id = "chip"
+tipo = "contrato"
+pos = [10, 3.6]
+titulo = "Informática"
+sub = "Processador de lógica"
+icone = "ae2:logic_processor"
+texto = """
+Com autocraft, este contrato é dinheiro parado.
+"""
+tarefas = ["entrega:ae2:logic_processor*16"]
+premios = ["time:minecraft:diamond*2", "time:xp:300"]
+repete = 20

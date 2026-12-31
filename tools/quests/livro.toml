@@ -1,0 +1,38 @@
+# ordem dos grupos e das abas no livro
+icone = "create:cogwheel"
+
+[[grupo]]
+id = "campanha"
+titulo = "&6Campanha"
+cor = "#FFC53D"
+abas = ["ato1", "ato2", "ato3", "ato4", "ato5"]
+
+[[grupo]]
+id = "base"
+titulo = "&aBase"
+cor = "#7BD88F"
+abas = ["base"]
+
+[[grupo]]
+id = "maquinas"
+titulo = "&bMáquinas"
+cor = "#6CC8F5"
+abas = ["create", "techreborn", "powah", "ae2", "farm"]
+
+[[grupo]]
+id = "poder"
+titulo = "&dPoder"
+cor = "#D8A0F5"
+abas = ["encantar", "equipar"]
+
+[[grupo]]
+id = "mundo"
+titulo = "&cMundo"
+cor = "#F58A7B"
+abas = ["explorar", "nether_end", "bumblezone"]
+
+[[grupo]]
+id = "grupo"
+titulo = "&eTurma"
+cor = "#F5E07B"
+abas = ["projetos", "contratos", "colecoes", "secretas"]

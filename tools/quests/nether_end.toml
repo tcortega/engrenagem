@@ -1,0 +1,167 @@
+titulo = "Nether e End"
+icone = "minecraft:blaze_rod"
+foco = "fortaleza"
+sub = ["Quente em um, vazio no outro"]
+
+[[faixa]]
+arquivo = "nether"
+texto = "Nether"
+pos = [3.0, -2.4]
+altura = 0.9
+
+[[faixa]]
+arquivo = "end"
+texto = "End"
+pos = [2.0, 4.6]
+altura = 0.9
+
+[[quest]]
+id = "chegada"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Kit de sobrevivência"
+sub = "Antes de pisar lá"
+icone = "minecraft:golden_boots"
+texto = """
+* Uma peça de **ouro**, ou um trim de ouro em qualquer peça.
+* Blocos que não queimam.
+* Nunca durma. A cama explode.
+
+O portal de volta sai exatamente de onde você entrou, então não precisa anotar coordenada.
+"""
+tarefas = ["dim:minecraft:the_nether"]
+premios = ["minecraft:fire_charge*8", "xp:80"]
+
+[[quest]]
+id = "fortaleza"
+pos = [2, -1]
+titulo = "Fortaleza"
+sub = "Blaze, fungo e esqueleto Wither"
+icone = "minecraft:nether_bricks"
+texto = """
+Fique perto de uma parede quando lutar com blaze. Bola de neve machuca eles.
+
+Um dos olhos do portal, o Olho do Nether, está nos baús daqui.
+"""
+tarefas = ["struct:minecraft:fortress|Entre em uma fortaleza|minecraft:nether_bricks", "minecraft:nether_wart*4"]
+premios = ["minecraft:blaze_rod*4", "xp:200"]
+depois = ["chegada"]
+
+[[quest]]
+id = "bastiao"
+pos = [2, 1]
+titulo = "Bastião"
+sub = "Ouro, e quem cuida dele"
+icone = "minecraft:gilded_blackstone"
+texto = """
+Os piglins ignoram ouro na roupa **até você abrir um baú**. O Bruto não ignora nada, nunca.
+
+Metade dos baús do tesouro tem o Olho Amaldiçoado.
+"""
+tarefas = ["struct:minecraft:bastion_remnant|Entre em um bastião|minecraft:gilded_blackstone"]
+premios = ["minecraft:gold_ingot*24", "xp:250"]
+depois = ["chegada"]
+
+[[quest]]
+id = "donjon"
+antigo = "aventura/donjon"
+pos = [4, 1]
+titulo = "Vizinhança do inferno"
+sub = "Vila, porto, posto ou fortaleza"
+icone = "minecraft:crimson_stem"
+texto = """
+O Nether daqui também tem gente morando. Procure uma **vila** ou um **posto** de piglin, um **porto** ou uma **torre fortificada**. Qualquer um serve.
+
+Existe ainda um donjon, a maior masmorra de lá. É tão raro que, se achar um, tire print.
+
+O loot do Zenith no Nether é melhor que o da superfície. Vá em dupla e com poção de resistência ao fogo.
+"""
+tarefas = ["struct:#ajustes:nether_novas|Entre em uma construção nova do Nether|minecraft:crimson_stem"]
+premios = ["minecraft:golden_apple*2", "xp:400"]
+depois = ["bastiao"]
+
+[[quest]]
+id = "netherite"
+pos = [4, -1]
+titulo = "Netherite"
+icone = "minecraft:netherite_ingot"
+texto = """
+Os detritos ancestrais aparecem mais no **Y 15**. Túnel com cama ou TNT acha mais rápido que picareta.
+
+O molde de melhoria vem dos bastiões. Ele se copia com diamante.
+"""
+tarefas = ["minecraft:netherite_ingot"]
+premios = ["minecraft:netherite_scrap*2", "xp:300"]
+depois = ["fortaleza"]
+
+[[quest]]
+id = "caveiras"
+pos = [6, -1]
+titulo = "Três caveiras"
+sub = "Preparação para o Wither"
+icone = "minecraft:wither_skeleton_skull"
+texto = """
+Caem pouco. **Pilhagem** na espada ajuda muito, e o [artifacts:superstitious_hat] soma com ela.
+
+Duas peças com trim de tijolo do Nether fazem o esqueleto Wither ignorar você. Covarde, mas funciona.
+"""
+tarefas = ["minecraft:wither_skeleton_skull*3"]
+premios = ["minecraft:soul_sand*4", "xp:400"]
+depois = ["netherite"]
+
+[[quest]]
+id = "portal"
+pos = [0, 7]
+titulo = "Abrir o portal"
+sub = "Doze olhos, todos diferentes"
+icone = "minecraft:end_portal_frame"
+texto = """
+O portal recusa olho repetido e recusa o olho de ender comum. Se achar um comum preso em um quadro, tire com a mão.
+
+Falta algum? Veja onde achar em [[colecoes|Coleções]].
+"""
+tarefas = ["dim:minecraft:the_end"]
+premios = ["minecraft:ender_pearl*8", "xp:500"]
+
+[[quest]]
+id = "cidade"
+pos = [2, 7]
+titulo = "Cidade do End"
+sub = "Asas e caixas"
+icone = "minecraft:elytra"
+texto = """
+Depois do dragão, jogue uma pérola no portalzinho que aparece na ilha.
+
+O **élitro** está no navio, e cada jogador acha o seu. Traga a **cabeça de dragão** da proa: ela faz a melhor estante de encantar.
+"""
+tarefas = ["struct:minecraft:end_city|Entre em uma cidade do End|minecraft:purpur_block", "minecraft:elytra"]
+premios = ["minecraft:firework_rocket*32", "xp:500"]
+depois = ["portal"]
+
+[[quest]]
+id = "shulker"
+tipo = "opcional"
+pos = [4, 6]
+titulo = "Caixa de shulker"
+icone = "minecraft:shulker_box"
+texto = """
+Um baú que você quebra com tudo dentro. E não, caixa dentro da mochila não entra. A gente tentou.
+"""
+tarefas = ["minecraft:shulker_box"]
+premios = ["minecraft:shulker_shell*2", "xp:200"]
+depois = ["cidade"]
+
+[[quest]]
+id = "bafo"
+tipo = "opcional"
+pos = [4, 8]
+titulo = "Engarrafe o bafo"
+icone = "minecraft:dragon_breath"
+texto = """
+Clique com uma garrafa vazia na nuvem roxa do dragão. Serve para as estantes do End e para os sigilos de soquete.
+
+Acabou? O dragão volta com quatro cristais em volta do portal.
+"""
+tarefas = ["minecraft:dragon_breath*8"]
+premios = ["minecraft:end_crystal*2", "xp:250"]
+depois = ["cidade"]

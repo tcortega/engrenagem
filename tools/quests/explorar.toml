@@ -1,0 +1,231 @@
+titulo = "Exploração"
+icone = "minecraft:filled_map"
+foco = "taverna"
+sub = ["O mapa é enorme e quase tudo nele quer matar você"]
+
+[[faixa]]
+arquivo = "perto"
+texto = "Aqui em cima"
+pos = [4.0, -2.4]
+altura = 0.9
+
+[[faixa]]
+arquivo = "gigantes"
+texto = "Estruturas gigantes"
+pos = [4.0, 4.6]
+altura = 0.9
+
+[[quest]]
+id = "bussola"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Bússola de biomas"
+sub = "Quero uma floresta de cerejeira. Pronto"
+icone = "naturescompass:naturescompass"
+texto = """
+Clique com o direito, escolha o bioma na lista e ela aponta para lá.
+
+O mundo é gerado pelo Terralith, com quase cem biomas novos. Cânion, ilha voadora, vulcão. Vale o passeio.
+"""
+tarefas = ["naturescompass:naturescompass"]
+premios = ["minecraft:bread*16", "xp:80"]
+
+[[quest]]
+id = "vila"
+pos = [2, 0]
+titulo = "Vila"
+sub = "Cama, comida e waystone"
+icone = "minecraft:bell"
+texto = """
+Primeira coisa: descubra a **waystone** dela. Pronto, essa vila é sua para sempre.
+
+Com esmeralda na armadura você ganha desconto nas trocas.
+"""
+tarefas = ["struct:#minecraft:village|Entre em uma vila|minecraft:bell"]
+premios = ["minecraft:emerald*6", "xp:80"]
+depois = ["bussola"]
+
+[[quest]]
+id = "taverna"
+pos = [4, -1]
+titulo = "Taverna"
+sub = "Uma cerveja e um mapa"
+icone = "minecraft:barrel"
+texto = """
+Casarão de madeira que aparece em quase todo bioma. Comida, um bom baú e um teto para a noite.
+"""
+tarefas = ["adv:nova_structures:adventure/find_tavern|Ache uma taverna|minecraft:barrel"]
+premios = ["minecraft:cooked_beef*16", "xp:120"]
+depois = ["vila"]
+
+[[quest]]
+id = "manor"
+antigo = "aventura/manor"
+pos = [6, -1]
+titulo = "Mansão dos illagers"
+sub = "Eles não gostam de visita"
+icone = "minecraft:crossbow"
+texto = """
+Fica em floresta escura. Vindicator bate forte: escudo na mão, sempre.
+
+Nas mansões, a **biblioteca** pode ter o Olho Mágico, um dos 16.
+"""
+tarefas = ["struct:nova_structures:illager_manor|Entre em um casarão de illager|minecraft:crossbow"]
+premios = ["minecraft:emerald*12", "xp:300"]
+depois = ["taverna"]
+
+[[quest]]
+id = "mina"
+pos = [4, 1]
+titulo = "Mina abandonada"
+sub = "Agora com cenário"
+icone = "minecraft:rail"
+texto = """
+Cada bioma tem a sua: de gelo, de selva, de cogumelo. Os carrinhos com baú contam como loot individual também.
+
+É nelas que se acha o Olho Perdido.
+"""
+tarefas = ["struct:#minecraft:mineshaft|Entre em uma mina|minecraft:rail"]
+premios = ["minecraft:rail*32", "xp:120"]
+depois = ["vila"]
+
+[[quest]]
+id = "monumento"
+pos = [6, 1]
+titulo = "Monumento do oceano"
+sub = "Prenda a respiração"
+icone = "minecraft:prismarine_bricks"
+texto = """
+O Guardião Ancião dá fadiga em quem tenta minerar. Leite cura.
+
+Truque: um trim de **prismarinho** faz os guardiões ignorarem você.
+Os anciões às vezes soltam o Olho do Guardião.
+"""
+tarefas = ["mob:minecraft:elder_guardian"]
+premios = ["minecraft:sponge*4", "xp:300"]
+depois = ["mina"]
+
+[[quest]]
+id = "bruxa"
+tipo = "opcional"
+pos = [8, 1]
+titulo = "Casa da bruxa"
+icone = "minecraft:cauldron"
+texto = """
+As cabanas mudaram e tem até um círculo inteiro delas. A bruxa às vezes solta a [endrem:witch_pupil], que vira o Olho da Bruxa.
+"""
+tarefas = ["mob:minecraft:witch*5"]
+premios = ["minecraft:glowstone_dust*16", "xp:150"]
+depois = ["monumento"]
+
+[[quest]]
+id = "cinquenta"
+tipo = "opcional"
+pos = [8, -1]
+titulo = "Rato de baú"
+sub = "50 baús abertos"
+icone = "lootr:lootr_chest"
+texto = """
+Lembre: baú que o amigo já abriu **continua cheio para você**.
+"""
+tarefas = ["adv:lootr:50loot|Abra 50 baús de estrutura|lootr:lootr_chest"]
+premios = ["minecraft:diamond*4", "minecraft:golden_apple*2", "xp:500"]
+depois = ["manor"]
+
+[[quest]]
+id = "wda"
+tipo = "dica"
+pos = [0, 7]
+titulo = "Como invadir um castelo"
+sub = "Leia antes de ir. Sério"
+icone = "minecraft:shield"
+texto = """
+* Vá em dupla, com armadura de ferro no mínimo.
+* Marque o lugar no mapa **antes** de entrar.
+* Suba por fora com blocos e comece pelo topo.
+* Quebre os spawners no caminho.
+* Volte para casa com a mochila cheia, não espere a segunda viagem.
+"""
+tarefas = ["ok:Li, juro"]
+premios = ["minecraft:shield", "minecraft:torch*32"]
+
+[[quest]]
+id = "facil"
+pos = [2, 6]
+titulo = "Aquecimento"
+sub = "Moinho, acampamento ou farol"
+icone = "minecraft:campfire"
+texto = """
+Comece pelas menores. O **moinho dos illagers**, o **farol** e o **acampamento** têm pouca gente e já pagam bem.
+"""
+tarefas = ["feito:aquecimento|Entre em um dos três|minecraft:campfire"]
+premios = ["minecraft:arrow*64", "xp:150"]
+depois = ["wda"]
+
+[[quest]]
+id = "forte"
+pos = [4, 6]
+titulo = "Forte dos illagers"
+icone = "minecraft:iron_axe"
+texto = """
+Muralha, torre e uma tropa inteira. Chegue pelo alto e vá limpando de cima para baixo.
+"""
+tarefas = ["adv:dungeons_arise:find_illager_fort|Ache o forte|minecraft:iron_axe"]
+premios = ["minecraft:emerald*16", "xp:300"]
+depois = ["facil"]
+
+[[quest]]
+id = "navio"
+pos = [4, 8]
+titulo = "Navio voador"
+sub = "Sim, no céu"
+icone = "minecraft:phantom_membrane"
+texto = """
+Três navios enormes flutuam por aí. Suba com blocos, escada ou, se tiver, voando.
+
+Caiu? É aqui que a mochila de Blaze brilha.
+"""
+tarefas = ["feito:navio|Entre em um navio do céu|minecraft:phantom_membrane"]
+premios = ["minecraft:feather*16", "minecraft:golden_apple*2", "xp:400"]
+depois = ["facil"]
+
+[[quest]]
+id = "coliseu"
+pos = [6, 6]
+titulo = "Coliseu"
+icone = "minecraft:iron_sword"
+texto = """
+Uma arena gigante no meio do mapa. Adivinha quem é a atração.
+"""
+tarefas = ["adv:dungeons_arise:find_coliseum|Ache o coliseu|minecraft:iron_sword"]
+premios = ["minecraft:diamond*3", "xp:400"]
+depois = ["forte"]
+
+[[quest]]
+id = "palacio"
+pos = [6, 8]
+titulo = "Palácio de Shiraz"
+sub = "A maior de todas"
+icone = "minecraft:gold_block"
+texto = """
+Fica no deserto. Muitos andares, muito mob, muito ouro. Só vá com o Ato 3 em dia.
+"""
+tarefas = ["adv:dungeons_arise:find_shiraz_palace|Ache o palácio|minecraft:gold_block"]
+premios = ["minecraft:diamond*4", "minecraft:golden_apple*3", "xp:600"]
+depois = ["navio"]
+
+[[quest]]
+id = "cidade"
+pos = [8, 7]
+titulo = "Cidade Ancestral"
+sub = "Shhh"
+icone = "minecraft:sculk_sensor"
+texto = """
+Bem no fundo, embaixo das montanhas. Ande agachado e leve lã para pisar.
+
+Trim com **fragmento de eco** deixa você mais difícil de ouvir.
+"""
+tarefas = ["struct:minecraft:ancient_city|Entre na cidade|minecraft:sculk_sensor"]
+premios = ["minecraft:echo_shard*3", "xp:600"]
+depois = ["coliseu", "palacio"]
+qualquer = true

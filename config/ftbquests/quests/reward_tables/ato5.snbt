@@ -1,0 +1,18 @@
+{
+icon: "minecraft:chest"
+id: "397279A074B6B331"
+loot_size: 4
+order_index: 9
+rewards: [
+{ item: "minecraft:netherite_ingot", count: 2, weight: 3.0f }
+{ item: "minecraft:diamond_block", count: 4, weight: 3.0f }
+{ item: "minecraft:shulker_shell", count: 4, weight: 3.0f }
+{ item: "zenith:epic_material", count: 8, weight: 3.0f }
+{ item: "minecraft:enchanted_golden_apple", count: 2, weight: 2.0f }
+{ item: "minecraft:experience_bottle", count: 64, weight: 4.0f }
+{ item: "minecraft:echo_shard", count: 8, weight: 2.0f }
+{ item: "minecraft:nether_star", weight: 1.0f }
+]
+title: "Caixa do Ato 5"
+use_title: true
+}

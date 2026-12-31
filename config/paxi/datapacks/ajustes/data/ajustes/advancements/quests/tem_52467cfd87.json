@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "n32": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "tag": "minecraft:logs",
+      "count": {
+       "min": 32
+      }
+     }
+    ]
+   }
+  }
+ }
+}

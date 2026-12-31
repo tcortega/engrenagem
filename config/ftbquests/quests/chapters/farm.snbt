@@ -1,0 +1,197 @@
+{
+autofocus_id: "7D1C95F8DA6A57BD"
+default_quest_shape: ""
+filename: "farm"
+group: "56AD0ABDFB3DE269"
+icon: "spikyspikes:diamond_spike"
+id: "48CF701F30AD11D3"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/farm.png", order: -1, rotation: 0.0d, width: 5.7333d, x: 4.0d, y: -1.4d }
+]
+order_index: 10
+quest_links: [
+
+]
+quests: [
+{
+id: "66FA3A2135409E5D"
+title: "Ache um spawner"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "E desta vez não quebre"
+description: [
+"[\"\", \"A receita da farm: \", {\"text\": \"spawner + placas que empurram + espinhos + coleta\", \"color\": \"yellow\"}, \".\"]"
+""
+"[\"\", \"As dungeons do \", {\"text\": \"Ato 1\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"405FE09EC68BBFD1\"}}, \" têm vários. Escolha o de esqueleto (osso e flecha) ou o de zumbi.\"]"
+"Tire as tochas de perto, deixe uma sala escura de 9 por 9 e feche tudo."
+""
+"Você precisa ficar a até 16 blocos para ele funcionar."
+]
+icon: "minecraft:spawner"
+tasks: [
+{ id: "45B23D1BB4D846E3", type: "observation", observe_type: 0, timer: 0L, to_observe: "minecraft:spawner", title: "Olhe para um spawner", icon: "minecraft:spawner" }
+]
+rewards: [
+{ id: "28C69B121C37AC92", type: "item", item: "minecraft:cobblestone", count: 64 }
+{ id: "3BB44351B24DF64A", type: "xp", xp: 80 }
+]
+}
+{
+id: "1D5A24AC506BE218"
+title: "Placas que empurram"
+x: 2.0d
+y: 0.0d
+subtitle: "Dark Utilities"
+description: [
+"Placas no chão que levam mob e item na direção da seta. Faça um tapete delas até o espinho."
+""
+"Existem três velocidades. A comum já basta."
+"O bloco base sai no cortador de pedra, com deepslate e outras pedras escuras."
+]
+icon: "darkutils:vector_plate"
+dependencies: ["66FA3A2135409E5D"]
+tasks: [
+{ id: "5DD49D6F21839093", type: "item", item: "darkutils:vector_plate", count: 12L }
+]
+rewards: [
+{ id: "3A52C36DA4C3B05D", type: "item", item: "minecraft:slime_ball", count: 4 }
+{ id: "3FF50A84DAABAB7D", type: "xp", xp: 80 }
+]
+}
+{
+id: "7D1C95F8DA6A57BD"
+title: "Espinhos"
+x: 4.0d
+y: 0.0d
+subtitle: "Cada material faz uma coisa. Leia mesmo"
+description: [
+"[\"\", \"* \", {\"text\": \"Madeira:\", \"color\": \"yellow\"}, \" machuca, nunca mata. Deixa o golpe final para você.\"]"
+"[\"\", \"* \", {\"text\": \"Pedra:\", \"color\": \"yellow\"}, \" mata e não dá nada.\"]"
+"[\"\", \"* \", {\"text\": \"Ferro:\", \"color\": \"yellow\"}, \" dá o loot normal, \", {\"text\": \"sem XP\", \"color\": \"yellow\"}, \".\"]"
+"[\"\", \"* \", {\"text\": \"Ouro:\", \"color\": \"yellow\"}, \" dá só XP, \", {\"text\": \"sem loot\", \"color\": \"yellow\"}, \".\"]"
+"[\"\", \"* \", {\"text\": \"Diamante:\", \"color\": \"yellow\"}, \" dá tudo, como se um jogador tivesse matado.\"]"
+]
+icon: "spikyspikes:iron_spike"
+dependencies: ["1D5A24AC506BE218"]
+tasks: [
+{ id: "54ED19C8E1B85F9E", type: "advancement", advancement: "ajustes:quests/tem_f38f3330f3", criterion: "", title: "Três espinhos de ferro ou melhor", icon: "spikyspikes:iron_spike" }
+]
+rewards: [
+{ id: "599490C41386B10B", type: "item", item: "minecraft:iron_ingot", count: 16 }
+{ id: "0AAC5642BD64740C", type: "xp", xp: 100 }
+]
+}
+{
+id: "3468A4399AB1B5B1"
+title: "O espinho certo"
+x: 6.0d
+y: 0.0d
+subtitle: "Loot, XP e encantamento"
+description: [
+"[\"\", \"Na bigorna, o espinho de diamante aceita quase todo encantamento de espada. \", {\"text\": \"Pilhagem III nele\", \"color\": \"yellow\"}, \" muda a farm inteira.\"]"
+""
+"O de netherite é igual, mas aguenta explosão e não machuca você."
+]
+icon: "spikyspikes:diamond_spike"
+dependencies: ["7D1C95F8DA6A57BD"]
+tasks: [
+{ id: "4760FF42B39A1E6C", type: "advancement", advancement: "ajustes:quests/tem_4aa03528ed", criterion: "", title: "Um espinho de diamante", icon: "spikyspikes:diamond_spike" }
+]
+rewards: [
+{ id: "5B1A937FDFFD303A", type: "item", item: "minecraft:experience_bottle", count: 16 }
+{ id: "09164305FAA240CC", type: "xp", xp: 200 }
+]
+}
+{
+id: "608F77F2DFDA53FC"
+title: "Recolher sozinho"
+x: 8.0d
+y: 0.0d
+description: [
+"Funil embaixo dos espinhos, gavetas depois dele. Ou um Import Bus direto na rede do AE2."
+""
+"Osso, flecha e carne podre enchem baú rápido. Gaveta com upgrade de vazio, sempre."
+]
+icon: "minecraft:hopper"
+dependencies: ["3468A4399AB1B5B1"]
+tasks: [
+{ id: "55C786D5DAE933BF", type: "item", item: "minecraft:hopper", count: 4L }
+{ id: "712B08CBB1F34B11", type: "item", item: "storagedrawers:void_upgrade" }
+]
+rewards: [
+{ id: "52991393096EC840", type: "item", item: "storagedrawers:upgrade_template", count: 4 }
+{ id: "5D4CC9BE68C3B3B1", type: "xp", xp: 120 }
+]
+}
+{
+id: "207F32CD8CEE4B18"
+title: "Porta que escolhe"
+x: 2.0d
+y: 1.8d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Bebê passa, adulto não"
+description: [
+"[\"\", \"Os filtros deixam passar \", {\"text\": \"só um tipo\", \"color\": \"yellow\"}, \" de criatura: animal, filhote, aldeão, morto-vivo, jogador.\"]"
+""
+"O de filhote separa a criação sozinho. O de jogador é a porta de casa perfeita."
+]
+icon: "darkutils:filter_child"
+dependencies: ["1D5A24AC506BE218"]
+optional: true
+tasks: [
+{ id: "020211D3336E8FB4", type: "advancement", advancement: "ajustes:quests/tem_b10738e7aa", criterion: "", title: "Um filtro qualquer", icon: "darkutils:filter_child" }
+]
+rewards: [
+{ id: "701451CAD792A87F", type: "xp", xp: 80 }
+]
+}
+{
+id: "08D3F7F924A71499"
+title: "Amuletos escuros"
+x: 4.0d
+y: 1.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"O Dark Utilities tem também amuletos: um para portal mais rápido, um para dormir melhor."
+""
+"[\"\", \"E o \", {\"text\": \"de Proteção\", \"color\": \"gold\"}, \", que pede um totem e uma estrela do Nether. Esse não é brincadeira.\"]"
+]
+icon: "darkutils:charm_portal"
+dependencies: ["7D1C95F8DA6A57BD"]
+optional: true
+tasks: [
+{ id: "2AD708BFBF15DC3E", type: "advancement", advancement: "ajustes:quests/tem_68d0c164b7", criterion: "", title: "Um amuleto", icon: "darkutils:charm_portal" }
+]
+rewards: [
+{ id: "2C260891EBEE83E0", type: "xp", xp: 120 }
+]
+}
+{
+id: "533EF316D67620C3"
+title: "Filial no Nether"
+x: 6.0d
+y: 1.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"A mesma ideia, no spawner de blaze da fortaleza. Varas para sempre: cristais do Powah, latão, poções."
+]
+icon: "minecraft:blaze_rod"
+dependencies: ["3468A4399AB1B5B1"]
+optional: true
+tasks: [
+{ id: "55B7DF4EF611D00F", type: "item", item: "minecraft:blaze_rod", count: 32L, consume_items: true }
+]
+rewards: [
+{ id: "734A7F46350D29DF", type: "item", item: "minecraft:experience_bottle", count: 24 }
+{ id: "0BD4EEEAECDEE946", type: "xp", xp: 250 }
+]
+}
+]
+subtitle: ["XP, osso e pólvora caindo na sua mão"]
+title: "Farm de mobs"
+}

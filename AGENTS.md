@@ -3,7 +3,7 @@
 Modpack de Minecraft 1.20.1 Fabric, para até 5 amigos.
 Um deles tem PC fraco: Ryzen 5 5500U e uns 20 GB de RAM, com vídeo integrado [inferred: o processador é de notebook e ninguém citou placa dedicada].
 Todo mod novo precisa ser medido em FPS e memória contra a versão anterior.
-Leia também `docs/decisoes.md` (o que entrou, o que ficou de fora e por quê), `docs/servidor.md` (hospedagem), `docs/lancamento.md` (lançamento automático) e `docs/testes.md`.
+Leia também `docs/decisoes.md` (o que entrou, o que ficou de fora e por quê), `docs/servidor.md` (hospedagem), `docs/lancamento.md` (lançamento automático), `docs/quests.md` (livro de quests) e `docs/testes.md`.
 
 ## Regras
 
@@ -37,7 +37,8 @@ Não edite à mão. Mude o gerador e rode `tools/build.sh`.
 
 | Arquivo | Gerador |
 |---|---|
-| `config/ftbquests/quests/` | `tools/quests.py` |
+| `config/ftbquests/quests/` e `ajustes/data/ajustes/advancements/quests/` | `tools/quests.py`, a partir de `tools/quests/*.toml` |
+| `ajustes/assets/engrenagem/textures/quests/` | `tools/titulos.py`, à mão |
 | `ajustes/data/tiered/` | `tools/tiers.py` |
 | loot tables com mapa em `ajustes/data/` | `tools/maps.py` |
 | `config/inventoryprofilesnext/integrationHints/` | `tools/ipn-hints.py` |

@@ -1,3 +1,10 @@
 {
-	chapter_groups: [ ]
+	chapter_groups: [
+		{ id: "2E649695A763555F", title: "&6Campanha" }
+		{ id: "0FB16CC3229F4740", title: "&aBase" }
+		{ id: "56AD0ABDFB3DE269", title: "&bMáquinas" }
+		{ id: "721C540047CF26B1", title: "&dPoder" }
+		{ id: "7FBEFD466FE18FC1", title: "&cMundo" }
+		{ id: "150701A6B7B45EC0", title: "&eTurma" }
+	]
 }

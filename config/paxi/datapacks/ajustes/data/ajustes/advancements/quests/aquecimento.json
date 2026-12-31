@@ -1,0 +1,41 @@
+{
+ "criteria": {
+  "moinho": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:illager_windmill"
+     }
+    }
+   }
+  },
+  "farol": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:lighthouse"
+     }
+    }
+   }
+  },
+  "acampamento": {
+   "trigger": "minecraft:location",
+   "conditions": {
+    "player": {
+     "location": {
+      "structure": "dungeons_arise:illager_campsite"
+     }
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "moinho",
+   "farol",
+   "acampamento"
+  ]
+ ]
+}

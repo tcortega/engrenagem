@@ -1,0 +1,246 @@
+{
+autofocus_id: "703175AC3252C6E0"
+default_quest_shape: ""
+filename: "ato2"
+group: "2E649695A763555F"
+icon: "create:water_wheel"
+id: "56A2BDE64AA240A2"
+images: [
+{ height: 1.0d, image: "engrenagem:textures/quests/ato2.png", order: -1, rotation: 0.0d, width: 11.5185d, x: 5.25d, y: -3.4d }
+]
+order_index: 1
+quest_links: [
+
+]
+quests: [
+{
+id: "5AE58549004F9331"
+title: "Três caminhos"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Todos chegam no mesmo lugar"
+description: [
+"[\"\", \"* \", {\"text\": \"Create\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7A8847B0C3318327\"}}, \": engrenagem, água e esteira. Bonito, barato e viciante.\"]"
+"[\"\", \"* \", {\"text\": \"Tech Reborn\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2B49F7E2BB3422A9\"}}, \": máquinas de caixa com cabo. Direto ao ponto.\"]"
+"[\"\", \"* \", {\"text\": \"Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"03B497E396AE1C6D\"}}, \": só energia, e muita. Combina com qualquer um dos dois.\"]"
+""
+"A energia dos três é compatível, então não existe escolha errada. Em grupo, cada um pega um caminho e todo mundo sai ganhando."
+]
+icon: "minecraft:compass"
+dependencies: ["5175D63FA92F9939"]
+tasks: [
+{ id: "2B9C9BA3FF5C62CA", type: "checkmark", title: "Já sei qual é o meu" }
+]
+rewards: [
+{ id: "35E48A34A42FF3CE", type: "item", item: "minecraft:redstone", count: 16 }
+{ id: "07767F0292127F4C", type: "item", item: "minecraft:clay_ball", count: 8 }
+{ id: "117326A16CDF4809", type: "item", item: "minecraft:andesite", count: 32 }
+]
+}
+{
+id: "1CBD96BF3136F9A7"
+title: "Caminho do giro"
+x: 2.5d
+y: -2.0d
+subtitle: "Create"
+description: [
+"Faça uma roda de água e coloque água correndo nela. Pronto, tudo que estiver ligado nela gira."
+""
+"[\"\", \"O passo a passo está na aba \", {\"text\": \"Create\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"28B5CD587559D12A\"}}, \".\"]"
+]
+icon: "create:water_wheel"
+dependencies: ["5AE58549004F9331"]
+tasks: [
+{ id: "0AB11AEC5788B84B", type: "item", item: "create:water_wheel" }
+{ id: "23C0D088BE5A7C4C", type: "item", item: "create:shaft", count: 8L }
+]
+rewards: [
+{ id: "1CB248BC1FEE26DD", type: "item", item: "create:andesite_alloy", count: 12 }
+{ id: "208758FD88EACB8A", type: "xp", xp: 80 }
+]
+}
+{
+id: "678BEBEAE1769626"
+title: "Caminho do cabo"
+x: 2.5d
+y: 0.0d
+subtitle: "Tech Reborn"
+description: [
+"[\"\", \"Seringueira, ferro refinado, circuito e gerador. Dá um pouco de trabalho, e depois disso \", {\"text\": \"toda\", \"color\": \"yellow\"}, \" máquina fica fácil.\"]"
+""
+"[\"\", \"Comece pela borracha, na aba \", {\"text\": \"Tech Reborn\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"2EFECA8101913EE1\"}}, \".\"]"
+]
+icon: "techreborn:solid_fuel_generator"
+dependencies: ["5AE58549004F9331"]
+tasks: [
+{ id: "797CAC7D71A06007", type: "item", item: "techreborn:solid_fuel_generator" }
+]
+rewards: [
+{ id: "53C8279824678B2A", type: "item", item: "minecraft:coal", count: 32 }
+{ id: "7D4CCD0002E31F36", type: "xp", xp: 80 }
+]
+}
+{
+id: "13F7971FDBE1890D"
+title: "Caminho da força bruta"
+x: 2.5d
+y: 2.0d
+subtitle: "Powah"
+description: [
+"O jeito mais rápido de ter energia. Argila, carvão, um balde de lava e pouco mais."
+""
+"[\"\", \"Comece pela pasta, na aba \", {\"text\": \"Powah\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"289E1B6C9BB675F1\"}}, \".\"]"
+]
+icon: "powah:furnator_starter"
+dependencies: ["5AE58549004F9331"]
+tasks: [
+{ id: "69EE831DAE24269F", type: "item", item: "powah:furnator_starter" }
+]
+rewards: [
+{ id: "465272092C93C08B", type: "item", item: "minecraft:coal", count: 32 }
+{ id: "6FD0DC0BE2A82D23", type: "xp", xp: 80 }
+]
+}
+{
+id: "703175AC3252C6E0"
+title: "Energia no bolso"
+x: 5.0d
+y: 0.0d
+subtitle: "Gerar é fácil. Guardar é que é esperto"
+description: [
+"Sem bateria, o que o gerador faz sem ninguém usar é perdido."
+""
+"Qualquer uma serve. A célula do Powah é a mais barata para começar."
+"[\"\", \"Se o seu caminho é o Create, o Alternator transforma giro em energia: \", {\"text\": \"veja aqui\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1B835A3B449AE5EE\"}}, \".\"]"
+]
+icon: "powah:energy_cell_starter"
+dependencies: ["1CBD96BF3136F9A7", "678BEBEAE1769626", "13F7971FDBE1890D"]
+dependency_requirement: "one_completed"
+tasks: [
+{ id: "0AFB1E18689B30DA", type: "advancement", advancement: "ajustes:quests/tem_5082c3c702", criterion: "", title: "Tenha uma bateria", icon: "powah:energy_cell_starter" }
+]
+rewards: [
+{ id: "582042C0FDBA0B38", type: "item", item: "minecraft:redstone", count: 32 }
+{ id: "510D3736E82F3940", type: "xp", xp: 120 }
+]
+}
+{
+id: "4916533E27ECBBC2"
+title: "Minério rende mais"
+x: 7.5d
+y: 0.0d
+subtitle: "Fornalha pura é para amador"
+description: [
+"Moer antes de assar rende mais lingote por minério."
+""
+"[\"\", \"* \", {\"text\": \"Tech Reborn:\", \"color\": \"yellow\"}, \" o Grinder. Pequeno e simples.\"]"
+"[\"\", \"* \", {\"text\": \"Create:\", \"color\": \"yellow\"}, \" as Rodas de Trituração. Grandes, barulhentas e lindas.\"]"
+""
+"[\"\", \"Minere com Toque Suave quando for usar o Grinder: o \", {\"text\": \"bloco\", \"color\": \"yellow\"}, \" de minério rende mais.\"]"
+]
+icon: "techreborn:grinder"
+dependencies: ["703175AC3252C6E0"]
+tasks: [
+{ id: "48A55614B230E31F", type: "advancement", advancement: "ajustes:quests/tem_c243e3cfb9", criterion: "", title: "Tenha um moedor de minério", icon: "techreborn:grinder" }
+]
+rewards: [
+{ id: "512EC939C0805650", type: "item", item: "minecraft:raw_iron", count: 24 }
+{ id: "5F1A224779570AE7", type: "item", item: "minecraft:raw_gold", count: 12 }
+{ id: "7ECA337BEB05CAB4", type: "xp", xp: 120 }
+]
+}
+{
+id: "6EAC56B0D6B3DCC5"
+title: "Lugar para tudo"
+x: 5.0d
+y: -2.0d
+description: [
+"Máquina que funciona faz MUITO item. Resolva isso agora, antes da crise dos vinte baús sem nome."
+""
+"[\"\", \"Aba \", {\"text\": \"Armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"7020F32850E9353C\"}}, \".\"]"
+]
+icon: "storagedrawers:controller"
+dependencies: ["703175AC3252C6E0"]
+tasks: [
+{ id: "0C58339DD55054C6", type: "item", item: "storagedrawers:controller" }
+]
+rewards: [
+{ id: "6011D13ABD487057", type: "item", item: "storagedrawers:upgrade_template", count: 4 }
+{ id: "343C907C608FB4C8", type: "xp", xp: 80 }
+]
+}
+{
+id: "4E0AEEA688AA8752"
+title: "Misturar metal"
+x: 7.5d
+y: 2.0d
+subtitle: "Bronze ou latão"
+description: [
+"[\"\", \"* \", {\"text\": \"Bronze:\", \"color\": \"yellow\"}, \" cobre com estanho, no Alloy Smelter.\"]"
+"[\"\", \"* \", {\"text\": \"Latão:\", \"color\": \"yellow\"}, \" cobre com zinco, no Mixer do Create com fogo embaixo.\"]"
+""
+"Ligas abrem o segundo nível dos dois mods."
+]
+icon: "create:brass_ingot"
+dependencies: ["703175AC3252C6E0"]
+tasks: [
+{ id: "45FA2901E8A1A78B", type: "advancement", advancement: "ajustes:quests/tem_1b0c2fdb6c", criterion: "", title: "Tenha 8 de bronze ou latão", icon: "create:brass_ingot" }
+]
+rewards: [
+{ id: "6052D085E957A00C", type: "item", item: "minecraft:copper_ingot", count: 24 }
+{ id: "580E994159FB3155", type: "xp", xp: 100 }
+]
+}
+{
+id: "10B9153E786E4CA9"
+title: "Mesa de encantamento"
+x: 7.5d
+y: -2.0d
+subtitle: "Ela mudou. Bastante"
+description: [
+"A mesa daqui passa do nível 30 e vai até o 100, dependendo das estantes em volta."
+""
+"[\"\", \"Para já, 15 estantes comuns resolvem. O resto está em \", {\"text\": \"Encantamentos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3D5D4E62DFC0BF8B\"}}, \".\"]"
+]
+icon: "minecraft:enchanting_table"
+dependencies: ["6EAC56B0D6B3DCC5"]
+tasks: [
+{ id: "177AB69760341E23", type: "item", item: "minecraft:enchanting_table" }
+]
+rewards: [
+{ id: "3FCA9F1EE775E30D", type: "item", item: "minecraft:lapis_lazuli", count: 16 }
+{ id: "48B4CFBA28A1D4FE", type: "item", item: "minecraft:book", count: 6 }
+{ id: "53306B087C23F528", type: "xp", xp: 100 }
+]
+}
+{
+id: "5AD461F579C99EB8"
+title: "Tem luz!"
+x: 10.5d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Fim do Ato 2"
+description: [
+"Energia guardada, minério moído, metal misturado. A base trabalha e você aproveita."
+""
+"[\"\", \"Agora dá para ficar forte de verdade. O \", {\"text\": \"Ato 3\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"48045BB5C6BC30DF\"}}, \" é a parte do soco.\"]"
+]
+icon: "minecraft:redstone_lamp"
+dependencies: ["4916533E27ECBBC2", "4E0AEEA688AA8752", "10B9153E786E4CA9"]
+tasks: [
+{ id: "61E01B5FE2F18A21", type: "item", item: "minecraft:iron_block", count: 8L }
+{ id: "01CD6E3064D29C21", type: "item", item: "minecraft:gold_ingot", count: 16L }
+]
+rewards: [
+{ id: "08AE50CAB88DAD3B", type: "choice", table_id: 793854090167523408L, exclude_from_claim_all: true }
+{ id: "420D2CF8643C20E4", type: "random", table_id: 8550765920275340645L }
+{ id: "3E33A877AD52470D", type: "xp", xp: 300 }
+]
+}
+]
+subtitle: ["Parar de fazer tudo na mão"]
+title: "&62. &fA primeira máquina"
+}

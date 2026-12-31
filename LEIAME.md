@@ -85,12 +85,12 @@ O backup roda uma vez por dia, em `backups/`, e guarda 7 dias.
 ### Em host pago
 
 Escolha Java 17 e pelo menos 6 GB de RAM.
-Envie o conteúdo de `engrenagem-server-0.7.0.zip` e use `fabric-server.jar` como arquivo de início.
+Envie o conteúdo de `engrenagem-server-0.8.0.zip` e use `fabric-server.jar` como arquivo de início.
 A whitelist vem ligada: adicione os nicks com `whitelist add NICK` no console.
 
 ## Mexer no pack
 
 - O kit inicial fica em `config/paxi/datapacks/ajustes/data/ajustes/functions/kit_inicial.mcfunction`.
-- As quests ficam em `tools/quests.py`, não nos arquivos `.snbt`.
+- As quests ficam em `tools/quests/`, não nos arquivos `.snbt`. Veja `docs/quests.md`.
 - `tools/build.sh` gera tudo de novo em `dist/`.
 - Não publique o `.mrpack` nem o zip do servidor: eles levam mods que não podem ser redistribuídos.

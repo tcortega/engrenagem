@@ -1,0 +1,334 @@
+{
+autofocus_id: "2ADAD94C350D9AD0"
+default_quest_shape: ""
+filename: "explorar"
+group: "7FBEFD466FE18FC1"
+icon: "minecraft:filled_map"
+id: "70C5ADABFB06F0B3"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/perto.png", order: -1, rotation: 0.0d, width: 4.4000d, x: 4.0d, y: -2.4d }
+{ height: 0.9d, image: "engrenagem:textures/quests/gigantes.png", order: -1, rotation: 0.0d, width: 6.9333d, x: 4.0d, y: 4.6d }
+]
+order_index: 13
+quest_links: [
+
+]
+quests: [
+{
+id: "50D00E28A9062A55"
+title: "Bússola de biomas"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Quero uma floresta de cerejeira. Pronto"
+description: [
+"Clique com o direito, escolha o bioma na lista e ela aponta para lá."
+""
+"O mundo é gerado pelo Terralith, com quase cem biomas novos. Cânion, ilha voadora, vulcão. Vale o passeio."
+]
+icon: "naturescompass:naturescompass"
+tasks: [
+{ id: "163DBC1D38CE0798", type: "item", item: "naturescompass:naturescompass" }
+]
+rewards: [
+{ id: "275BC1C73C91CDED", type: "item", item: "minecraft:bread", count: 16 }
+{ id: "2794814F623849A4", type: "xp", xp: 80 }
+]
+}
+{
+id: "78F4F5A3A5C531DC"
+title: "Vila"
+x: 2.0d
+y: 0.0d
+subtitle: "Cama, comida e waystone"
+description: [
+"[\"\", \"Primeira coisa: descubra a \", {\"text\": \"waystone\", \"color\": \"yellow\"}, \" dela. Pronto, essa vila é sua para sempre.\"]"
+""
+"Com esmeralda na armadura você ganha desconto nas trocas."
+]
+icon: "minecraft:bell"
+dependencies: ["50D00E28A9062A55"]
+tasks: [
+{ id: "566054C523E3B66B", type: "structure", structure: "#minecraft:village", title: "Entre em uma vila", icon: "minecraft:bell" }
+]
+rewards: [
+{ id: "59209911E287D6BC", type: "item", item: "minecraft:emerald", count: 6 }
+{ id: "098BBAFE8A957BFB", type: "xp", xp: 80 }
+]
+}
+{
+id: "2ADAD94C350D9AD0"
+title: "Taverna"
+x: 4.0d
+y: -1.0d
+subtitle: "Uma cerveja e um mapa"
+description: [
+"Casarão de madeira que aparece em quase todo bioma. Comida, um bom baú e um teto para a noite."
+]
+icon: "minecraft:barrel"
+dependencies: ["78F4F5A3A5C531DC"]
+tasks: [
+{ id: "10124AAB2DCAE726", type: "advancement", advancement: "nova_structures:adventure/find_tavern", criterion: "", title: "Ache uma taverna", icon: "minecraft:barrel" }
+]
+rewards: [
+{ id: "0463093DDED81607", type: "item", item: "minecraft:cooked_beef", count: 16 }
+{ id: "6715650CDD90AE12", type: "xp", xp: 120 }
+]
+}
+{
+id: "7D929CB93714D1C1"
+title: "Mansão dos illagers"
+x: 6.0d
+y: -1.0d
+subtitle: "Eles não gostam de visita"
+description: [
+"Fica em floresta escura. Vindicator bate forte: escudo na mão, sempre."
+""
+"[\"\", \"Nas mansões, a \", {\"text\": \"biblioteca\", \"color\": \"yellow\"}, \" pode ter o Olho Mágico, um dos 16.\"]"
+]
+icon: "minecraft:crossbow"
+dependencies: ["2ADAD94C350D9AD0"]
+tasks: [
+{ id: "7AF65F005A7418E8", type: "structure", structure: "nova_structures:illager_manor", title: "Entre em um casarão de illager", icon: "minecraft:crossbow" }
+]
+rewards: [
+{ id: "1C0B0C7031AC4A48", type: "item", item: "minecraft:emerald", count: 12 }
+{ id: "4A809AD4277029E4", type: "xp", xp: 300 }
+]
+}
+{
+id: "00DB0BDBCD296DC4"
+title: "Mina abandonada"
+x: 4.0d
+y: 1.0d
+subtitle: "Agora com cenário"
+description: [
+"Cada bioma tem a sua: de gelo, de selva, de cogumelo. Os carrinhos com baú contam como loot individual também."
+""
+"É nelas que se acha o Olho Perdido."
+]
+icon: "minecraft:rail"
+dependencies: ["78F4F5A3A5C531DC"]
+tasks: [
+{ id: "24F9DDED2AF336DF", type: "structure", structure: "#minecraft:mineshaft", title: "Entre em uma mina", icon: "minecraft:rail" }
+]
+rewards: [
+{ id: "37D188CEC82AD866", type: "item", item: "minecraft:rail", count: 32 }
+{ id: "2C563EBA375C4C52", type: "xp", xp: 120 }
+]
+}
+{
+id: "3F7478A976D63F62"
+title: "Monumento do oceano"
+x: 6.0d
+y: 1.0d
+subtitle: "Prenda a respiração"
+description: [
+"O Guardião Ancião dá fadiga em quem tenta minerar. Leite cura."
+""
+"[\"\", \"Truque: um trim de \", {\"text\": \"prismarinho\", \"color\": \"yellow\"}, \" faz os guardiões ignorarem você.\"]"
+"Os anciões às vezes soltam o Olho do Guardião."
+]
+icon: "minecraft:prismarine_bricks"
+dependencies: ["00DB0BDBCD296DC4"]
+tasks: [
+{ id: "609A4DF97AD91EFE", type: "kill", entity: "minecraft:elder_guardian", value: 1L }
+]
+rewards: [
+{ id: "0944E7467F940338", type: "item", item: "minecraft:sponge", count: 4 }
+{ id: "74E67DA8E038CC4B", type: "xp", xp: 300 }
+]
+}
+{
+id: "3F12D9469C5CB07B"
+title: "Casa da bruxa"
+x: 8.0d
+y: 1.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"As cabanas mudaram e tem até um círculo inteiro delas. A bruxa às vezes solta a \", {\"translate\": \"item.endrem.witch_pupil\", \"color\": \"gold\"}, \", que vira o Olho da Bruxa.\"]"
+]
+icon: "minecraft:cauldron"
+dependencies: ["3F7478A976D63F62"]
+optional: true
+tasks: [
+{ id: "768E660BB51155BD", type: "kill", entity: "minecraft:witch", value: 5L }
+]
+rewards: [
+{ id: "66AB4B7D9761279A", type: "item", item: "minecraft:glowstone_dust", count: 16 }
+{ id: "499FDA2D5B06E789", type: "xp", xp: 150 }
+]
+}
+{
+id: "425769B032E90AA5"
+title: "Rato de baú"
+x: 8.0d
+y: -1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "50 baús abertos"
+description: [
+"[\"\", \"Lembre: baú que o amigo já abriu \", {\"text\": \"continua cheio para você\", \"color\": \"yellow\"}, \".\"]"
+]
+icon: "lootr:lootr_chest"
+dependencies: ["7D929CB93714D1C1"]
+optional: true
+tasks: [
+{ id: "39B6B3727539BB89", type: "advancement", advancement: "lootr:50loot", criterion: "", title: "Abra 50 baús de estrutura", icon: "lootr:lootr_chest" }
+]
+rewards: [
+{ id: "17D33C3B52FDB63D", type: "item", item: "minecraft:diamond", count: 4 }
+{ id: "79E96AC2C393E81F", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "37D75E28B19B199B", type: "xp", xp: 500 }
+]
+}
+{
+id: "02363970996827FB"
+title: "Como invadir um castelo"
+x: 0.0d
+y: 7.0d
+shape: "diamond"
+size: 0.9d
+subtitle: "Leia antes de ir. Sério"
+description: [
+"* Vá em dupla, com armadura de ferro no mínimo."
+"[\"\", \"* Marque o lugar no mapa \", {\"text\": \"antes\", \"color\": \"yellow\"}, \" de entrar.\"]"
+"* Suba por fora com blocos e comece pelo topo."
+"* Quebre os spawners no caminho."
+"* Volte para casa com a mochila cheia, não espere a segunda viagem."
+]
+icon: "minecraft:shield"
+optional: true
+tasks: [
+{ id: "4D455DC669318304", type: "checkmark", title: "Li, juro" }
+]
+rewards: [
+{ id: "53E439BC0EE1137E", type: "item", item: "minecraft:shield" }
+{ id: "7052C58CBDB5BC89", type: "item", item: "minecraft:torch", count: 32 }
+]
+}
+{
+id: "7965259CE97D84DA"
+title: "Aquecimento"
+x: 2.0d
+y: 6.0d
+subtitle: "Moinho, acampamento ou farol"
+description: [
+"[\"\", \"Comece pelas menores. O \", {\"text\": \"moinho dos illagers\", \"color\": \"yellow\"}, \", o \", {\"text\": \"farol\", \"color\": \"yellow\"}, \" e o \", {\"text\": \"acampamento\", \"color\": \"yellow\"}, \" têm pouca gente e já pagam bem.\"]"
+]
+icon: "minecraft:campfire"
+dependencies: ["02363970996827FB"]
+tasks: [
+{ id: "7F8B9B176698DAE7", type: "advancement", advancement: "ajustes:quests/aquecimento", criterion: "", title: "Entre em um dos três", icon: "minecraft:campfire" }
+]
+rewards: [
+{ id: "20989BEB4AC97357", type: "item", item: "minecraft:arrow", count: 64 }
+{ id: "5825EE3EC3AAB095", type: "xp", xp: 150 }
+]
+}
+{
+id: "4A1CDB468E03CBE0"
+title: "Forte dos illagers"
+x: 4.0d
+y: 6.0d
+description: [
+"Muralha, torre e uma tropa inteira. Chegue pelo alto e vá limpando de cima para baixo."
+]
+icon: "minecraft:iron_axe"
+dependencies: ["7965259CE97D84DA"]
+tasks: [
+{ id: "09C49E3E479A9F4D", type: "advancement", advancement: "dungeons_arise:find_illager_fort", criterion: "", title: "Ache o forte", icon: "minecraft:iron_axe" }
+]
+rewards: [
+{ id: "6DFCF9EFCF29B1C5", type: "item", item: "minecraft:emerald", count: 16 }
+{ id: "4D0445218FAD2D92", type: "xp", xp: 300 }
+]
+}
+{
+id: "584598CB97F896F0"
+title: "Navio voador"
+x: 4.0d
+y: 8.0d
+subtitle: "Sim, no céu"
+description: [
+"Três navios enormes flutuam por aí. Suba com blocos, escada ou, se tiver, voando."
+""
+"Caiu? É aqui que a mochila de Blaze brilha."
+]
+icon: "minecraft:phantom_membrane"
+dependencies: ["7965259CE97D84DA"]
+tasks: [
+{ id: "6D1D13B667C96341", type: "advancement", advancement: "ajustes:quests/navio", criterion: "", title: "Entre em um navio do céu", icon: "minecraft:phantom_membrane" }
+]
+rewards: [
+{ id: "2917C34D09EB9DBC", type: "item", item: "minecraft:feather", count: 16 }
+{ id: "04A91E0DF1B13D45", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "797CED34C95348D2", type: "xp", xp: 400 }
+]
+}
+{
+id: "2AE2D082516DE36A"
+title: "Coliseu"
+x: 6.0d
+y: 6.0d
+description: [
+"Uma arena gigante no meio do mapa. Adivinha quem é a atração."
+]
+icon: "minecraft:iron_sword"
+dependencies: ["4A1CDB468E03CBE0"]
+tasks: [
+{ id: "0F2B689E216C842F", type: "advancement", advancement: "dungeons_arise:find_coliseum", criterion: "", title: "Ache o coliseu", icon: "minecraft:iron_sword" }
+]
+rewards: [
+{ id: "4D5F733C28D52DCF", type: "item", item: "minecraft:diamond", count: 3 }
+{ id: "57A58EAD94797F42", type: "xp", xp: 400 }
+]
+}
+{
+id: "70F53C419B795586"
+title: "Palácio de Shiraz"
+x: 6.0d
+y: 8.0d
+subtitle: "A maior de todas"
+description: [
+"Fica no deserto. Muitos andares, muito mob, muito ouro. Só vá com o Ato 3 em dia."
+]
+icon: "minecraft:gold_block"
+dependencies: ["584598CB97F896F0"]
+tasks: [
+{ id: "6C6CDD2A6AD8B369", type: "advancement", advancement: "dungeons_arise:find_shiraz_palace", criterion: "", title: "Ache o palácio", icon: "minecraft:gold_block" }
+]
+rewards: [
+{ id: "27AD72C5AC136502", type: "item", item: "minecraft:diamond", count: 4 }
+{ id: "33F2AB0548BF641E", type: "item", item: "minecraft:golden_apple", count: 3 }
+{ id: "423A460BD185925E", type: "xp", xp: 600 }
+]
+}
+{
+id: "7ABF07EE8A460681"
+title: "Cidade Ancestral"
+x: 8.0d
+y: 7.0d
+subtitle: "Shhh"
+description: [
+"Bem no fundo, embaixo das montanhas. Ande agachado e leve lã para pisar."
+""
+"[\"\", \"Trim com \", {\"text\": \"fragmento de eco\", \"color\": \"yellow\"}, \" deixa você mais difícil de ouvir.\"]"
+]
+icon: "minecraft:sculk_sensor"
+dependencies: ["2AE2D082516DE36A", "70F53C419B795586"]
+dependency_requirement: "one_completed"
+tasks: [
+{ id: "5A4B6755E0BEE1AA", type: "structure", structure: "minecraft:ancient_city", title: "Entre na cidade", icon: "minecraft:sculk_sensor" }
+]
+rewards: [
+{ id: "4BE96E85BC8906CB", type: "item", item: "minecraft:echo_shard", count: 3 }
+{ id: "5C63E28F87CA1C79", type: "xp", xp: 600 }
+]
+}
+]
+subtitle: ["O mapa é enorme e quase tudo nele quer matar você"]
+title: "Exploração"
+}

@@ -1,0 +1,18 @@
+{
+icon: "minecraft:chest"
+id: "4985E64975D376D3"
+loot_size: 3
+order_index: 7
+rewards: [
+{ item: "minecraft:diamond", count: 16, weight: 3.0f }
+{ item: "minecraft:netherite_scrap", count: 4, weight: 2.0f }
+{ item: "ae2:fluix_crystal", count: 32, weight: 3.0f }
+{ item: "ae2:sky_stone_block", count: 32, weight: 2.0f }
+{ item: "techreborn:steel_ingot", count: 24, weight: 3.0f }
+{ item: "powah:uraninite", count: 24, weight: 3.0f }
+{ item: "minecraft:experience_bottle", count: 48, weight: 3.0f }
+{ item: "minecraft:ender_pearl", count: 16, weight: 2.0f }
+]
+title: "Caixa do Ato 4"
+use_title: true
+}

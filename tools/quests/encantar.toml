@@ -1,0 +1,184 @@
+titulo = "Encantamentos"
+icone = "minecraft:enchanting_table"
+foco = "infusao"
+sub = ["A mesa vai até o nível 100. Sim, cem"]
+
+[[faixa]]
+arquivo = "encantar"
+texto = "A mesa nova"
+pos = [6.0, -2.4]
+altura = 0.9
+
+[[quest]]
+id = "mesa"
+antigo = "magia/mesa"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Três barras na mesa"
+sub = "Eterna, Quanta e Arcana"
+icone = "minecraft:enchanting_table"
+texto = """
+* **Eterna** é o nível. Eterna 50 é o nível 100.
+* **Quanta** é a loucura: quanto mais, mais o resultado varia, para cima e para baixo.
+* **Arcana** é a qualidade: traz mais encantamentos e mais raros.
+
+Quem manda nos três são as estantes em volta. Passe o mouse em uma para ver o que ela dá.
+"""
+tarefas = ["minecraft:enchanting_table", "minecraft:bookshelf*15"]
+premios = ["minecraft:lapis_lazuli*24", "xp:80"]
+
+[[quest]]
+id = "trinta"
+pos = [2, 0]
+titulo = "Nível 30"
+sub = "O teto do jogo normal. Aqui é o chão"
+icone = "minecraft:bookshelf"
+texto = """
+Quinze estantes comuns, um bloco de distância, nada no meio. Encante algo na terceira opção.
+
+Estante comum para por aqui. Para subir mais, só com as especiais.
+"""
+tarefas = ["adv:zenith:enchanting/30ench|Encante no nível 30|minecraft:enchanted_book"]
+premios = ["minecraft:experience_bottle*8", "xp:50"]
+depois = ["mesa"]
+
+[[quest]]
+id = "hell"
+antigo = "magia/hell"
+pos = [4, -1]
+titulo = "Estante do inferno"
+sub = "Mais Quanta"
+icone = "zenith:hellshelf"
+texto = """
+Leva tijolo do Nether, vara de blaze, estante e uma **Poção de Regeneração**.
+
+Chega a Eterna 22,5, que é nível 45, e dá Quanta. Resultado: encantamentos fortes, com surpresa.
+"""
+tarefas = ["zenith:hellshelf*4"]
+premios = ["minecraft:nether_wart*8", "xp:150"]
+depois = ["trinta"]
+
+[[quest]]
+id = "sea"
+antigo = "magia/sea"
+pos = [4, 1]
+titulo = "Estante do mar"
+sub = "Mais Arcana"
+icone = "zenith:seashelf"
+texto = """
+Tijolo de prismarinho, baiacu, estante e um frasco de água. Mesmo nível da infernal, só que com Arcana.
+
+Misturar as duas é o melhor dos mundos.
+"""
+tarefas = ["zenith:seashelf*4"]
+premios = ["minecraft:prismarine_shard*16", "xp:150"]
+depois = ["trinta"]
+
+[[quest]]
+id = "infusao"
+antigo = "magia/infusao"
+pos = [6, 0]
+titulo = "Infusão"
+sub = "A mesa também fabrica"
+icone = "zenith:infused_hellshelf"
+texto = """
+Coloque uma Estante do inferno **dentro da mesa**, com as barras certas, e ela evolui.
+
+Esta pede Eterna 22,5 e Quanta 30. A do mar pede Eterna 22,5, Quanta 15 e Arcana 10.
+No EMI, procure o item e veja os números de cada receita.
+"""
+tarefas = ["tem:zenith:infused_hellshelf,zenith:infused_seashelf|Uma estante infundida|zenith:infused_hellshelf"]
+premios = ["minecraft:lapis_lazuli*32", "xp:250"]
+depois = ["hell", "sea"]
+
+[[quest]]
+id = "sessenta"
+pos = [8, 0]
+titulo = "Nível 60"
+sub = "Eterna 30"
+icone = "zenith:blazing_hellshelf"
+texto = """
+As infundidas chegam a 54. Para o resto, melhore elas:
+* [zenith:blazing_hellshelf] e [zenith:glowing_hellshelf] no lado do fogo.
+* [zenith:crystal_seashelf] e [zenith:heart_seashelf] no lado da água.
+"""
+tarefas = ["adv:zenith:enchanting/60ench|Encante no nível 60|minecraft:enchanted_book"]
+premios = ["minecraft:experience_bottle*16", "xp:150"]
+depois = ["infusao"]
+
+[[quest]]
+id = "biblioteca"
+antigo = "magia/biblioteca"
+pos = [6, 2]
+titulo = "Biblioteca de encantamentos"
+sub = "O melhor bloco deste mod"
+icone = "zenith:library"
+texto = """
+Jogue os livros encantados nela. Ela **soma tudo**, e depois você tira o encantamento que quiser, no nível que quiser.
+
+Aqueles 40 livros de Afiação I agora valem alguma coisa.
+"""
+tarefas = ["zenith:library"]
+premios = ["minecraft:book*16", "xp:300"]
+depois = ["infusao"]
+
+[[quest]]
+id = "tomo"
+tipo = "opcional"
+pos = [2, 2]
+titulo = "Tomo do Desmonte"
+sub = "Tire o encantamento do lixo"
+icone = "zenith:scrap_tome"
+texto = """
+Na bigorna, com um item encantado: tira **metade** dos encantamentos para um livro. O item se perde.
+
+Existe um melhor, o [zenith:extraction_tome], que tira **todos** e devolve o item.
+"""
+tarefas = ["zenith:scrap_tome"]
+premios = ["minecraft:book*8", "xp:100"]
+depois = ["trinta"]
+
+[[quest]]
+id = "deep"
+tipo = "opcional"
+pos = [8, 2]
+titulo = "Estante das profundezas"
+icone = "zenith:deepshelf"
+texto = """
+Comece pela [zenith:dormant_deepshelf|versão dormente], de deepslate e livro, e infunda com Eterna 30, Quanta 40 e Arcana 40.
+
+Leva a mesa ao nível 70, e as melhorias dela a 75.
+"""
+tarefas = ["zenith:deepshelf*2"]
+premios = ["minecraft:echo_shard*2", "xp:300"]
+depois = ["sessenta"]
+
+[[quest]]
+id = "fim"
+pos = [10, 0]
+titulo = "Estante do End"
+sub = "Nível 90"
+icone = "zenith:endshelf"
+texto = """
+Pede [zenith:infused_breath], que é Bafo de Dragão infundido na mesa com Eterna 40, Quanta entre 15 e 25 e Arcana 60.
+
+Guarde garrafas vazias para a luta com o dragão.
+"""
+tarefas = ["zenith:endshelf*2"]
+premios = ["minecraft:dragon_breath*4", "xp:400"]
+depois = ["sessenta"]
+
+[[quest]]
+id = "cem"
+pos = [12, 0]
+titulo = "Nível 100"
+sub = "Não existe mais nada acima"
+icone = "zenith:draconic_endshelf"
+texto = """
+A [zenith:draconic_endshelf] é a única que chega a Eterna 50. Ela leva uma **cabeça de dragão**, então visite os navios do End.
+
+Encha o resto da sala com Quanta e Arcana, e boa sorte.
+"""
+tarefas = ["adv:zenith:enchanting/100ench|Encante no nível 100|minecraft:enchanted_book"]
+premios = ["minecraft:experience_bottle*32", "xp:1000"]
+depois = ["fim"]

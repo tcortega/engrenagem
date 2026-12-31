@@ -1,0 +1,189 @@
+{
+autofocus_id: "000946018E26C26F"
+default_quest_shape: ""
+filename: "projetos"
+group: "150701A6B7B45EC0"
+icon: "minecraft:brick"
+id: "114CA4240E10AF03"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/projetos.png", order: -1, rotation: 0.0d, width: 3.0000d, x: 5.25d, y: -2.6d }
+]
+order_index: 16
+quest_links: [
+
+]
+quests: [
+{
+id: "6B8751020A062618"
+title: "Uma casa de verdade"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "O cubo de terra já deu"
+description: [
+"[\"\", \"Nos projetos o material é \", {\"text\": \"entregue\", \"color\": \"yellow\"}, \": clique na tarefa e depois em \", {\"text\": \"Submit\", \"color\": \"yellow\"}, \". Ele consome o que você tem no inventário, e cada um pode entregar um pedaço.\"]"
+""
+"[\"\", \"Precisa estar no mesmo time. Veja como em \", {\"text\": \"Vida fácil\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"021BA8A44BE8686E\"}}, \".\"]"
+""
+"O primeiro é simples. Juntem material e façam uma base da qual vocês não tenham vergonha."
+]
+icon: "minecraft:bricks"
+tasks: [
+{ id: "642DF643F465ECCE", type: "item", item: "minecraft:oak_log", count: 256L, consume_items: true }
+{ id: "301BBC63E9281233", type: "item", item: "minecraft:cobblestone", count: 1024L, consume_items: true }
+{ id: "046D5BC4CA310847", type: "item", item: "minecraft:glass", count: 128L, consume_items: true }
+]
+rewards: [
+{ id: "37F22896FA966FC2", type: "item", item: "minecraft:lantern", count: 16 }
+{ id: "058541446E3A8B69", type: "item", item: "minecraft:painting", count: 8 }
+{ id: "2DD3AF42457B7E8F", type: "xp", xp: 300 }
+]
+}
+{
+id: "66753431476D114A"
+title: "Estoque central"
+x: 3.0d
+y: -1.2d
+shape: "gear"
+size: 1.5d
+subtitle: "Um lugar só, com tudo"
+description: [
+"Uma parede de gavetas com controlador, para o grupo todo usar. Combinem uma regra: ninguém guarda diamante em baú escondido."
+]
+icon: "storagedrawers:controller"
+dependencies: ["6B8751020A062618"]
+tasks: [
+{ id: "30ADD380D3DC60EA", type: "item", item: "minecraft:chest", count: 32L, consume_items: true }
+{ id: "2F918DF4376DB633", type: "item", item: "minecraft:iron_ingot", count: 256L, consume_items: true }
+{ id: "19E8AB2033726502", type: "item", item: "minecraft:diamond", count: 8L, consume_items: true }
+]
+rewards: [
+{ id: "789023EAF7B49F23", type: "item", item: "storagedrawers:upgrade_template", count: 16 }
+{ id: "217103C322F5E04F", type: "xp", xp: 500 }
+]
+}
+{
+id: "4DBFA5BB52E998D6"
+title: "Biblioteca do grupo"
+x: 3.0d
+y: 1.2d
+shape: "gear"
+size: 1.5d
+subtitle: "Uma mesa boa serve para cinco"
+description: [
+"[\"\", \"Em vez de cinco mesas ruins, uma sala com as melhores estantes e a \", {\"translate\": \"block.zenith.library\", \"color\": \"gold\"}, \" no meio, para dividir os livros.\"]"
+]
+icon: "minecraft:bookshelf"
+dependencies: ["6B8751020A062618"]
+tasks: [
+{ id: "1D0B514D125EC16B", type: "item", item: "minecraft:book", count: 192L, consume_items: true }
+{ id: "028D8EE8EC5714A4", type: "item", item: "minecraft:obsidian", count: 32L, consume_items: true }
+{ id: "4773B70430B5D49A", type: "item", item: "minecraft:lapis_lazuli", count: 128L, consume_items: true }
+]
+rewards: [
+{ id: "3DC1DE43A2F949CA", type: "item", item: "minecraft:experience_bottle", count: 32 }
+{ id: "1978F182EBB2961B", type: "xp", xp: 500 }
+]
+}
+{
+id: "000946018E26C26F"
+title: "Usina"
+x: 5.5d
+y: -1.2d
+shape: "gear"
+size: 1.5d
+subtitle: "Uma sala que faz barulho"
+description: [
+"Reator, bateria e cabo para a base inteira. Coloque longe dos quartos."
+]
+icon: "powah:reactor_starter"
+dependencies: ["66753431476D114A"]
+tasks: [
+{ id: "7714C041B0A9F678", type: "item", item: "minecraft:redstone", count: 512L, consume_items: true }
+{ id: "3A58ACDC3A0A9B09", type: "item", item: "minecraft:iron_ingot", count: 512L, consume_items: true }
+{ id: "28C2FFA1E54FC973", type: "item", item: "powah:uraninite", count: 64L, consume_items: true }
+]
+rewards: [
+{ id: "415A8667EF5C0320", type: "item", item: "powah:steel_energized", count: 32 }
+{ id: "06D8511E1AD2A3A7", type: "xp", xp: 800 }
+]
+}
+{
+id: "250E99109032EBA6"
+title: "Ferrovia"
+x: 5.5d
+y: 1.2d
+shape: "gear"
+size: 1.5d
+subtitle: "Da base até a vila, com horário"
+description: [
+"Duas estações, um trem e um maquinista. Waystone é mais rápida, mas ninguém tira print de waystone."
+]
+icon: "create:track"
+dependencies: ["4DBFA5BB52E998D6"]
+tasks: [
+{ id: "3A882FCEB2858391", type: "item", item: "create:track", count: 256L, consume_items: true }
+{ id: "4FB11BFCD405BAAC", type: "item", item: "create:brass_ingot", count: 64L, consume_items: true }
+{ id: "25145DA72DED2477", type: "advancement", advancement: "create:train", criterion: "", title: "Alguém montou um trem", icon: "create:controls" }
+]
+rewards: [
+{ id: "659CF412137ECEEF", type: "item", item: "create:railway_casing", count: 16 }
+{ id: "398B174E94F0E0E3", type: "xp", xp: 800 }
+]
+}
+{
+id: "75DE6CC2019481A5"
+title: "Farm do grupo"
+x: 8.0d
+y: 0.0d
+shape: "gear"
+size: 1.5d
+subtitle: "XP para todo mundo"
+description: [
+"Uma farm compartilhada, com fila organizada e sem furar."
+""
+"[\"\", \"O plano está em \", {\"text\": \"Farm de mobs\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"48CF701F30AD11D3\"}}, \".\"]"
+]
+icon: "spikyspikes:diamond_spike"
+dependencies: ["000946018E26C26F", "250E99109032EBA6"]
+dependency_requirement: "one_completed"
+tasks: [
+{ id: "4F590DED27F52FDB", type: "item", item: "minecraft:bone", count: 256L, consume_items: true }
+{ id: "528A3ED85521E612", type: "item", item: "minecraft:rotten_flesh", count: 256L, consume_items: true }
+{ id: "313857CA135D0E1E", type: "item", item: "minecraft:gunpowder", count: 64L, consume_items: true }
+]
+rewards: [
+{ id: "7C93608CC63CEF46", type: "item", item: "minecraft:experience_bottle", count: 48 }
+{ id: "22CBEBDAA13956D9", type: "xp", xp: 800 }
+]
+}
+{
+id: "37CFB9F375C51D82"
+title: "Um monumento inútil"
+x: 10.5d
+y: 0.0d
+shape: "gear"
+size: 1.5d
+subtitle: "O mais importante de todos"
+description: [
+"Construam algo enorme que não serve para nada. Estátua, torre, um pão gigante."
+""
+"Daqui a um ano vocês não vão lembrar do reator. Disto aqui, vão."
+]
+icon: "minecraft:gold_block"
+dependencies: ["75DE6CC2019481A5"]
+tasks: [
+{ id: "4420D3DB93835919", type: "item", item: "minecraft:gold_block", count: 16L, consume_items: true }
+{ id: "4A9352403F06726F", type: "item", item: "minecraft:quartz_block", count: 256L, consume_items: true }
+{ id: "0ED042149AE4D8C3", type: "checkmark", title: "Ficou horrível e nós amamos" }
+]
+rewards: [
+{ id: "025A83C9E3F3D376", type: "item", item: "minecraft:netherite_ingot", count: 2 }
+{ id: "2B9F42EA9D5C4AD9", type: "xp", xp: 2000 }
+]
+}
+]
+subtitle: ["Obra grande, todo mundo carrega tijolo", "Só faz sentido em time"]
+title: "Projetos do grupo"
+}

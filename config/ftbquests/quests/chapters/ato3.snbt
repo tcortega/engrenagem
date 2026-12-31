@@ -1,0 +1,222 @@
+{
+autofocus_id: "25B3EC0E73D0D17B"
+default_quest_shape: ""
+filename: "ato3"
+group: "2E649695A763555F"
+icon: "minecraft:netherite_sword"
+id: "48045BB5C6BC30DF"
+images: [
+{ height: 1.0d, image: "engrenagem:textures/quests/ato3.png", order: -1, rotation: 0.0d, width: 7.7407d, x: 5.25d, y: -3.4d }
+]
+order_index: 2
+quest_links: [
+
+]
+quests: [
+{
+id: "1F5CE8281B1160A4"
+title: "Desça para o Nether"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+description: [
+"[\"\", \"Você precisa de duas coisas de lá: \", {\"text\": \"quartzo\", \"color\": \"yellow\"}, \", para o AE2, e \", {\"text\": \"blaze\", \"color\": \"yellow\"}, \", para quase todo o resto.\"]"
+""
+"Leve uma peça de ouro na armadura para os piglins, e bloco para fechar buraco."
+"[\"\", \"O quartzo está em toda parte. O blaze só nasce na fortaleza. Mais em \", {\"text\": \"Nether e End\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6B7CC6061F90C9F9\"}}, \".\"]"
+]
+icon: "minecraft:netherrack"
+dependencies: ["5AD461F579C99EB8"]
+tasks: [
+{ id: "1F52FA4B4F33E8BA", type: "dimension", dimension: "minecraft:the_nether" }
+{ id: "26C000C44726CD8D", type: "item", item: "minecraft:blaze_rod", count: 6L }
+{ id: "7957D3EBBC28A09D", type: "item", item: "minecraft:quartz", count: 32L }
+]
+rewards: [
+{ id: "707BA90F0ACAA0C4", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "6C00DC927236773D", type: "xp", xp: 150 }
+]
+}
+{
+id: "51565FA6E9F40935"
+title: "Mesa no nível 60"
+x: 2.5d
+y: -2.0d
+subtitle: "O dobro do Minecraft normal"
+description: [
+"Estantes do Nether e do oceano passam do limite das comuns."
+""
+"[\"\", \"Troque as 15 comuns por \", {\"translate\": \"block.zenith.hellshelf\", \"color\": \"gold\"}, \" ou \", {\"translate\": \"block.zenith.seashelf\", \"color\": \"gold\"}, \" e melhore. Passo a passo em \", {\"text\": \"Encantamentos\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"414C4F314F512ABB\"}}, \".\"]"
+]
+icon: "zenith:hellshelf"
+dependencies: ["1F5CE8281B1160A4"]
+tasks: [
+{ id: "3D10F0D513CA3010", type: "advancement", advancement: "zenith:enchanting/60ench", criterion: "", title: "Encante no nível 60", icon: "minecraft:enchanting_table" }
+]
+rewards: [
+{ id: "52D71C72D1089545", type: "item", item: "minecraft:experience_bottle", count: 16 }
+{ id: "1379054B4E280415", type: "item", item: "minecraft:lapis_lazuli", count: 24 }
+]
+}
+{
+id: "74A47838F045FF3D"
+title: "Item com nome estranho"
+x: 2.5d
+y: 0.0d
+subtitle: "Cor no nome quer dizer coisa boa"
+description: [
+"[\"\", \"Mob e baú às vezes dão equipamento com \", {\"text\": \"raridade\", \"color\": \"yellow\"}, \": comum, incomum, raro, épico e mítico. Cada um traz bônus extras.\"]"
+""
+"[\"\", \"Não serviu? A mesa de desmanche transforma em material. \", {\"text\": \"Nunca jogue fora.\", \"color\": \"yellow\"}]"
+"[\"\", \"Tudo sobre isso em \", {\"text\": \"Equipamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"09C78382559B3A1A\"}}, \".\"]"
+]
+icon: "zenith:salvaging_table"
+dependencies: ["1F5CE8281B1160A4"]
+tasks: [
+{ id: "7AF5710C3DB25FBF", type: "item", item: "zenith:salvaging_table" }
+]
+rewards: [
+{ id: "4C5469D592087FAA", type: "item", item: "zenith:common_material", count: 8 }
+{ id: "378F416E51A03E88", type: "xp", xp: 120 }
+]
+}
+{
+id: "25B3EC0E73D0D17B"
+title: "Gema no soquete"
+x: 5.0d
+y: 0.0d
+description: [
+"[\"\", \"Gema dá bônus quando está encaixada em um item com \", {\"text\": \"soquete\", \"color\": \"yellow\"}, \". A mesma gema faz coisas diferentes na espada, no peitoral e na picareta.\"]"
+""
+"Encaixe na bancada de ferraria. Leia a gema antes: ela diz o que faz em cada peça."
+]
+icon: "zenith:gem_cutting_table"
+dependencies: ["74A47838F045FF3D"]
+tasks: [
+{ id: "12DFCEF2549314C6", type: "advancement", advancement: "zenith:affix/socket", criterion: "", title: "Encaixe uma gema", icon: "zenith:gem_dust" }
+]
+rewards: [
+{ id: "6C1B13AE2BBA4DA9", type: "item", item: "zenith:gem_dust", count: 6 }
+{ id: "69CE5D3C3A31CF89", type: "xp", xp: 150 }
+]
+}
+{
+id: "72A031C00E6F5C1F"
+title: "Escolher a sorte"
+x: 5.0d
+y: 2.0d
+description: [
+"A mesa de reforja põe raridade em um item comum, ou sorteia de novo a que ele tem."
+"Você vê três opções antes de pagar."
+""
+"[\"\", \"A mesa simples vai até \", {\"text\": \"raro\", \"color\": \"yellow\"}, \". Já é um salto enorme.\"]"
+]
+icon: "zenith:simple_reforging_table"
+dependencies: ["74A47838F045FF3D", "161AA29580D4D297"]
+tasks: [
+{ id: "1215CEF57E58201C", type: "item", item: "zenith:simple_reforging_table" }
+]
+rewards: [
+{ id: "7B8109410750C5E0", type: "item", item: "zenith:uncommon_material", count: 4 }
+{ id: "1B3AD59B056DBFC3", type: "item", item: "zenith:gem_dust", count: 4 }
+{ id: "502885A996745210", type: "xp", xp: 120 }
+]
+}
+{
+id: "161AA29580D4D297"
+title: "Armadura de diamante"
+x: 2.5d
+y: 2.0d
+description: [
+"Peça de diamante com soquete e bônus é outra vida. Junte a melhor de cada tipo."
+""
+"Sem diamante? Vein Mining com Fortuna, lá embaixo."
+]
+icon: "minecraft:diamond_chestplate"
+dependencies: ["1F5CE8281B1160A4"]
+tasks: [
+{ id: "72A76BA3EF00FACC", type: "advancement", advancement: "ajustes:quests/tem_38c3ea32b7", criterion: "", title: "Peitoral de diamante ou melhor", icon: "minecraft:diamond_chestplate" }
+{ id: "3387987E88D4F3A7", type: "advancement", advancement: "ajustes:quests/tem_4a3b94568c", criterion: "", title: "Calça de diamante ou melhor", icon: "minecraft:diamond_leggings" }
+]
+rewards: [
+{ id: "0858C32A82ACD63A", type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "01B01328938AEA34", type: "xp", xp: 120 }
+]
+}
+{
+id: "2136322DDF432217"
+title: "Enfeite que funciona"
+x: 5.0d
+y: -2.0d
+subtitle: "Trim aqui não é só bonito"
+description: [
+"[\"\", \"O \", {\"text\": \"material\", \"color\": \"yellow\"}, \" do enfeite dá bônus de verdade. Ferro acelera a mineração, redstone acelera a corrida, ouro acalma piglin.\"]"
+""
+"[\"\", \"Lista completa em \", {\"text\": \"Equipamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"27EF4E8EFA3DAF89\"}}, \".\"]"
+]
+icon: "minecraft:sentry_armor_trim_smithing_template"
+dependencies: ["51565FA6E9F40935"]
+tasks: [
+{ id: "62FA3A47D3289E9B", type: "advancement", advancement: "minecraft:adventure/trim_with_any_armor_pattern", criterion: "", title: "Ponha um trim em uma armadura", icon: "minecraft:sentry_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "30C128C8B6339932", type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "7FEDD15AB9E2A154", type: "xp", xp: 100 }
+]
+}
+{
+id: "25509D33541EBD3B"
+title: "Aquele castelo ali"
+x: 7.5d
+y: 0.0d
+subtitle: "Hora de bater na porta"
+description: [
+"Navio voador, forte, coliseu, palácio. São enormes, cheias de mob e com o melhor loot do mundo normal."
+""
+"* Vá em dupla."
+"[\"\", \"* Leve um \", {\"text\": \"Vazio Local\", \"color\": \"gold\"}, \" para fugir.\"]"
+"* Entre por cima quando der."
+""
+"[\"\", \"A lista está em \", {\"text\": \"Exploração\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"70C5ADABFB06F0B3\"}}, \".\"]"
+]
+icon: "minecraft:mossy_stone_bricks"
+dependencies: ["25B3EC0E73D0D17B"]
+tasks: [
+{ id: "6617E3354D10CEDB", type: "structure", structure: "#ajustes:gigantes", title: "Entre em uma estrutura gigante", icon: "minecraft:mossy_stone_bricks" }
+]
+rewards: [
+{ id: "0C40819ECF4B1C74", type: "item", item: "minecraft:golden_apple", count: 3 }
+{ id: "19C4A6A926FE5319", type: "xp", xp: 200 }
+]
+}
+{
+id: "4FE4DDD8192044E8"
+title: "Caçador de chefe"
+x: 10.5d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Fim do Ato 3"
+description: [
+"[\"\", \"Às vezes um \", {\"text\": \"chefe errante\", \"color\": \"yellow\"}, \" aparece por perto, com aviso na tela e um brilho que se vê de longe. Ele é um mob comum com vida, bônus e um item raro garantido.\"]"
+""
+"Eles nascem a céu aberto, e no Nether com mais frequência. Ande pelo mundo que um acha você."
+""
+"[\"\", \"Depois dele, o \", {\"text\": \"Ato 4\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"5A74A3A9B6AB535C\"}}, \": a base trabalhando sozinha.\"]"
+]
+icon: "minecraft:wither_skeleton_skull"
+dependencies: ["25509D33541EBD3B", "2136322DDF432217", "72A031C00E6F5C1F"]
+tasks: [
+{ id: "79B633E97D1275E8", type: "advancement", advancement: "zenith:affix/boss", criterion: "", title: "Mate um chefe errante", icon: "minecraft:wither_skeleton_skull" }
+]
+rewards: [
+{ id: "39F8F92A8A2C6AD2", type: "choice", table_id: 7637867490326031701L, exclude_from_claim_all: true }
+{ id: "6188C00376F74AC5", type: "random", table_id: 7811403568432844804L }
+{ id: "3A9786F2954C376E", type: "xp", xp: 500 }
+]
+}
+]
+subtitle: ["Até agora o mob batia em você. Vamos inverter"]
+title: "&63. &fFicar perigoso"
+}

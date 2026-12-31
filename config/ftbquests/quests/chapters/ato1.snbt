@@ -1,0 +1,362 @@
+{
+autofocus_id: "0067340443BA37F0"
+default_quest_shape: ""
+filename: "ato1"
+group: "2E649695A763555F"
+icon: "minecraft:iron_sword"
+id: "6B793ABFB0A64217"
+images: [
+{ height: 1.0d, image: "engrenagem:textures/quests/ato1.png", order: -1, rotation: 0.0d, width: 6.3704d, x: 6.5d, y: -3.2d }
+]
+order_index: 0
+quest_links: [
+
+]
+quests: [
+{
+id: "73541E0F0D98A754"
+title: "Bem-vindo à Engrenagem"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Leia essa aqui, é rapidinho"
+description: [
+"[\"\", \"Este livro é o mapa do pack. Abre com \", {\"keybind\": \"key.ftbquests.quests\", \"color\": \"green\"}, \".\"]"
+""
+"[\"\", \"A \", {\"text\": \"Campanha\", \"color\": \"yellow\"}, \" são cinco atos, do zero até o fim do jogo. Perdido? O próximo passo está nela.\"]"
+"As outras abas ensinam cada mod no detalhe. Nada fica trancado, pode ir na ordem que quiser."
+""
+"Quando uma quest termina, clique no prêmio do lado direito para pegar. Ele não cai sozinho."
+]
+icon: "create:cogwheel"
+tasks: [
+{ id: "5B26D464B08163BD", type: "checkmark", title: "Bora" }
+]
+rewards: [
+{ id: "588D8C50916B120A", type: "item", item: "minecraft:bread", count: 8 }
+{ id: "1D2A0E7C2211C582", type: "item", item: "minecraft:torch", count: 16 }
+]
+}
+{
+id: "19507715BC36653A"
+title: "Como se faz isso?"
+x: 2.0d
+y: 0.0d
+subtitle: "A tecla mais importante do jogo é R"
+description: [
+"Abra o inventário. A lista na direita é o EMI, com tudo que existe no pack."
+""
+"[\"\", \"Com o mouse em cima de qualquer item, \", {\"text\": \"R\", \"color\": \"yellow\"}, \" mostra como faz e \", {\"text\": \"U\", \"color\": \"yellow\"}, \" mostra onde usa.\"]"
+"[\"\", \"Pesquisar \", {\"text\": \"@create\", \"color\": \"yellow\"}, \" lista só as coisas do Create. Funciona com qualquer mod.\"]"
+""
+"Aqui no livro também: clique no item de uma tarefa e a receita abre."
+]
+icon: "minecraft:crafting_table"
+dependencies: ["73541E0F0D98A754"]
+tasks: [
+{ id: "425A50B827D8A7B0", type: "item", item: "minecraft:crafting_table" }
+]
+rewards: [
+{ id: "366F3726C0B8E079", type: "xp", xp: 20 }
+]
+}
+{
+id: "50A236972E2D1807"
+title: "Uma machadada só"
+x: 4.0d
+y: 0.0d
+subtitle: "A árvore cai inteira"
+description: [
+"Com um machado, quebre o tronco de baixo e a árvore toda vem junto."
+""
+"[\"\", \"Quer tirar só um bloco? Faça agachado, com \", {\"keybind\": \"key.sneak\", \"color\": \"green\"}, \".\"]"
+"Cuidado com casa de madeira encostada em árvore. Você foi avisado."
+]
+icon: "minecraft:stone_axe"
+dependencies: ["19507715BC36653A"]
+tasks: [
+{ id: "5FDA415DF5BEBD86", type: "advancement", advancement: "ajustes:quests/tem_52467cfd87", criterion: "", title: "Tenha 32 troncos iguais", icon: "minecraft:oak_log" }
+]
+rewards: [
+{ id: "7174115DB4B0660C", type: "item", item: "minecraft:apple", count: 6 }
+{ id: "0B518B5925772651", type: "xp", xp: 20 }
+]
+}
+{
+id: "561023D6247056F2"
+title: "Colher sem replantar"
+x: 4.0d
+y: 1.8d
+subtitle: "Clique com o direito na plantação madura"
+description: [
+"Botão direito na plantação madura colhe e já deixa a semente no lugar."
+""
+"Passe o mouse em uma comida para ver quanto ela enche. A barra também mostra a saturação, que é o que segura a fome de verdade."
+]
+icon: "minecraft:wheat"
+dependencies: ["50A236972E2D1807"]
+tasks: [
+{ id: "70A25CD72EA7F1B0", type: "item", item: "minecraft:bread", count: 16L }
+]
+rewards: [
+{ id: "6EC2CE79C1257114", type: "item", item: "minecraft:bone_meal", count: 16 }
+{ id: "3394AFFCACBAA7AB", type: "xp", xp: 20 }
+]
+}
+{
+id: "015F1D0F3A494046"
+title: "Cama de bolso"
+x: 4.0d
+y: -1.8d
+subtitle: "Três lãs e acabou o problema de noite"
+description: [
+"[\"\", \"O saco de dormir funciona em qualquer lugar e \", {\"text\": \"não muda onde você renasce\", \"color\": \"yellow\"}, \". Perfeito para viagem.\"]"
+""
+"Use no chão e você já deita. Quando acorda, ele volta para o inventário."
+"[\"\", \"A rede é o contrário: pula o dia. Ela precisa de duas \", {\"translate\": \"block.comforts.rope_and_nail\", \"color\": \"gold\"}, \" na parede para pendurar.\"]"
+]
+icon: "comforts:sleeping_bag_red"
+dependencies: ["50A236972E2D1807"]
+tasks: [
+{ id: "6C0378FE9F86BEFE", type: "advancement", advancement: "ajustes:quests/tem_a197da87ba", criterion: "", title: "Faça um saco de dormir", icon: "comforts:sleeping_bag_red" }
+]
+rewards: [
+{ id: "702F0750BB8D1341", type: "item", item: "minecraft:torch", count: 32 }
+{ id: "370DF8264E6747B2", type: "xp", xp: 20 }
+]
+}
+{
+id: "0366A3C8BB8E2D35"
+title: "Onde fica a minha casa mesmo?"
+x: 2.0d
+y: -1.8d
+shape: "diamond"
+size: 0.9d
+subtitle: "Mapa, pontos e como não se perder"
+description: [
+"[\"\", {\"keybind\": \"gui.xaero_open_map\", \"color\": \"green\"}, \" abre o mapa do mundo, que vai se desenhando enquanto você anda.\"]"
+"[\"\", {\"keybind\": \"gui.xaero_new_waypoint\", \"color\": \"green\"}, \" marca um ponto onde você está. Ele aparece na tela mesmo de longe.\"]"
+""
+"[\"\", \"Marque a base \", {\"text\": \"agora\", \"color\": \"yellow\"}, \". Todo mundo acha que vai lembrar.\"]"
+]
+icon: "minecraft:filled_map"
+dependencies: ["19507715BC36653A"]
+optional: true
+tasks: [
+{ id: "5379BDD69C559EC7", type: "checkmark", title: "Marquei a base" }
+]
+rewards: [
+{ id: "79F899D96A4F1234", type: "item", item: "minecraft:compass" }
+]
+}
+{
+id: "75FCFB4A971059E0"
+title: "Morreu? Calma"
+x: 2.0d
+y: 1.8d
+shape: "diamond"
+size: 0.9d
+subtitle: "Ninguém perde nada, se voltar lá"
+description: [
+"Tudo que estava com você vai para um túmulo no lugar da morte. O chat mostra onde ele ficou."
+"Volte lá e clique nele com o botão direito: os itens voltam para você."
+""
+"[\"\", \"O túmulo não some. Mas \", {\"text\": \"depois de uma hora os amigos já podem abrir\", \"color\": \"yellow\"}, \". Escolha bem os amigos.\"]"
+]
+icon: "yigd:grave"
+dependencies: ["19507715BC36653A"]
+optional: true
+tasks: [
+{ id: "37342A7849DA9C7B", type: "checkmark", title: "Tranquilo" }
+]
+rewards: [
+{ id: "16C0D0DEC0A5AA56", type: "item", item: "minecraft:cooked_beef", count: 8 }
+]
+}
+{
+id: "0067340443BA37F0"
+title: "Idade do ferro"
+x: 6.0d
+y: 0.0d
+subtitle: "E do cobre, que aqui presta"
+description: [
+"Quase tudo no pack começa com esses dois."
+""
+"Guarde também o estanho, o chumbo e o zinco que aparecer. Agora parece lixo, no Ato 2 é ouro."
+]
+icon: "minecraft:iron_ingot"
+dependencies: ["50A236972E2D1807"]
+tasks: [
+{ id: "1C32F34E313B53C7", type: "item", item: "minecraft:iron_ingot", count: 16L }
+{ id: "4E2F57BDD8D9C555", type: "item", item: "minecraft:copper_ingot", count: 16L }
+]
+rewards: [
+{ id: "2DDFE52B60AC3187", type: "item", item: "minecraft:coal", count: 16 }
+{ id: "1BB5DE5C2DFED37F", type: "xp", xp: 50 }
+]
+}
+{
+id: "21F78F916974B4FA"
+title: "Mochila nas costas"
+x: 8.0d
+y: -1.8d
+subtitle: "27 espaços a mais, de graça"
+description: [
+"[\"\", \"Vista a mochila e abra com \", {\"keybind\": \"key.travelersbackpack.inventory\", \"color\": \"green\"}, \". Para vestir, segure ela e clique com o direito.\"]"
+""
+"Ela tem espaço para melhorias do lado direito: ímã, bancada, fornalha e por aí vai."
+"As mochilas de bicho e de bloco têm poder. A do Blaze, por exemplo, tira o dano de queda."
+""
+"[\"\", \"Os detalhes estão em \", {\"text\": \"Armazenamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"1DA3EF8902A2C378\"}}, \".\"]"
+]
+icon: "travelersbackpack:standard"
+dependencies: ["0067340443BA37F0"]
+tasks: [
+{ id: "073C0225D9C3F047", type: "advancement", advancement: "ajustes:quests/tem_7bb3e7665a", criterion: "", title: "Tenha uma mochila", icon: "travelersbackpack:standard" }
+]
+rewards: [
+{ id: "27AC637A80E01158", type: "item", item: "travelersbackpack:blank_upgrade", count: 2 }
+{ id: "673355CAE47CFF63", type: "xp", xp: 50 }
+]
+}
+{
+id: "4FE5A600E40D647A"
+title: "Vestido para apanhar"
+x: 8.0d
+y: 0.0d
+subtitle: "Conjunto completo de ferro, ou melhor"
+description: [
+"As dungeons daqui são bem maiores que as normais. De couro você não passa da porta."
+""
+"[\"\", \"Repare que cada peça feita vem com uma \", {\"text\": \"qualidade\", \"color\": \"yellow\"}, \" no nome. É sorte, e sempre ajuda. Dá para tentar de novo depois, em \", {\"text\": \"Equipamento\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"6216FA01A3966674\"}}, \".\"]"
+]
+icon: "minecraft:iron_chestplate"
+dependencies: ["0067340443BA37F0"]
+tasks: [
+{ id: "7C476A5E40563D1D", type: "advancement", advancement: "ajustes:quests/tem_daba9c5dce", criterion: "", title: "Capacete de ferro ou melhor", icon: "minecraft:iron_helmet" }
+{ id: "517D2C3E1E416CD0", type: "advancement", advancement: "ajustes:quests/tem_3853ec8ee7", criterion: "", title: "Peitoral de ferro ou melhor", icon: "minecraft:iron_chestplate" }
+{ id: "132291D77E663EB2", type: "advancement", advancement: "ajustes:quests/tem_0581b2d568", criterion: "", title: "Calça de ferro ou melhor", icon: "minecraft:iron_leggings" }
+{ id: "40FC2B520E3C348D", type: "advancement", advancement: "ajustes:quests/tem_880172924a", criterion: "", title: "Botas de ferro ou melhor", icon: "minecraft:iron_boots" }
+]
+rewards: [
+{ id: "74C76217F1BDFA7D", type: "item", item: "minecraft:shield" }
+{ id: "4AD58C2CAD43E8D2", type: "item", item: "minecraft:golden_apple" }
+{ id: "7878570164F3F5CD", type: "xp", xp: 80 }
+]
+}
+{
+id: "7D84F69B786DBBCF"
+title: "Pedra que teleporta"
+x: 8.0d
+y: 1.8d
+subtitle: "A maioria das vilas tem uma"
+description: [
+"Clique em uma waystone para descobrir ela. Depois, de qualquer waystone você vai para todas as que já descobriu, por 1 nível de XP."
+""
+"[\"\", \"Leve uma para a base: a receita pede \", {\"translate\": \"item.fwaystones.abyss_watcher\", \"color\": \"gold\"}, \", esmeralda e obsidiana.\"]"
+]
+icon: "fwaystones:waystone"
+dependencies: ["0067340443BA37F0"]
+tasks: [
+{ id: "0314E432615177E0", type: "advancement", advancement: "ajustes:quests/usar_c75371ad1e", criterion: "", title: "Use uma waystone", icon: "fwaystones:waystone" }
+]
+rewards: [
+{ id: "359B1ABE97F395DB", type: "item", item: "minecraft:ender_pearl", count: 2 }
+{ id: "260A857475981ACD", type: "xp", xp: 50 }
+]
+}
+{
+id: "0F72EA91369FA631"
+title: "Cada um com seu baú"
+x: 10.0d
+y: 1.8d
+subtitle: "Não precisa correr na frente do amigo"
+description: [
+"[\"\", \"Baú de estrutura é individual. Vocês dois abrem o mesmo baú e \", {\"text\": \"cada um acha um loot diferente\", \"color\": \"yellow\"}, \".\"]"
+""
+"Então chame todo mundo antes de sair abrindo. E não quebre o baú: quem vier depois também tem direito."
+]
+icon: "lootr:lootr_chest"
+dependencies: ["4FE5A600E40D647A", "7D84F69B786DBBCF"]
+dependency_requirement: "one_completed"
+tasks: [
+{ id: "27E53839C3CEF786", type: "advancement", advancement: "lootr:1chest", criterion: "", title: "Abra um baú de estrutura", icon: "lootr:lootr_chest" }
+]
+rewards: [
+{ id: "10133349EB38729C", type: "item", item: "minecraft:iron_nugget", count: 32 }
+{ id: "751EA658889CA882", type: "xp", xp: 50 }
+]
+}
+{
+id: "405FE09EC68BBFD1"
+title: "Primeira dungeon"
+x: 10.0d
+y: 0.0d
+subtitle: "Zumbi, esqueleto ou aranha, você escolhe"
+description: [
+"As salas de spawner viraram dungeons de verdade, com corredor, armadilha e bem mais baú."
+""
+"* Leve tocha, bloco e comida. Muita tocha."
+"* Quebre o spawner por último se quiser XP, primeiro se quiser viver."
+"* Volte com a mochila vazia, não com ela cheia de terra."
+]
+icon: "minecraft:mossy_cobblestone"
+dependencies: ["4FE5A600E40D647A"]
+tasks: [
+{ id: "7B27B424AD19CDF4", type: "structure", structure: "#betterdungeons:better_dungeons", title: "Entre em uma dungeon" }
+]
+rewards: [
+{ id: "72F7746D6E22F690", type: "item", item: "minecraft:golden_apple" }
+{ id: "224CB6D91956695C", type: "xp", xp: 100 }
+]
+}
+{
+id: "5E39391423A92A93"
+title: "Azul é a cor mais bonita"
+x: 10.0d
+y: -1.8d
+subtitle: "Fundo, muito fundo"
+description: [
+"Diamante aparece mais perto do fundo do mundo. Desça até o Y negativo e abra túnel."
+""
+"Com o encantamento Vein Mining, o veio inteiro quebra de uma vez. Ele sai na mesa, em livro e em baú."
+]
+icon: "minecraft:diamond"
+dependencies: ["4FE5A600E40D647A", "21F78F916974B4FA"]
+tasks: [
+{ id: "2C3617560CA1CB09", type: "item", item: "minecraft:diamond", count: 5L }
+]
+rewards: [
+{ id: "4D5EB8D0E267F2CD", type: "item", item: "minecraft:obsidian", count: 4 }
+{ id: "41CB49C0509676FB", type: "xp", xp: 80 }
+]
+}
+{
+id: "5175D63FA92F9939"
+title: "Sobrevivente"
+x: 13.0d
+y: 0.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Fim do Ato 1"
+description: [
+"Você come, dorme, viaja e bate em zumbi. Já é mais do que muita gente."
+""
+"[\"\", \"Falta uma coisa: parar de fazer tudo na mão. O \", {\"text\": \"Ato 2\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"56A2BDE64AA240A2\"}}, \" resolve.\"]"
+]
+icon: "minecraft:totem_of_undying"
+dependencies: ["405FE09EC68BBFD1", "5E39391423A92A93", "0F72EA91369FA631"]
+tasks: [
+{ id: "50D5CA39C72E4FCC", type: "stat", stat: "minecraft:mob_kills", value: 50, title: "Mate 50 mobs, contando os de antes", icon: "minecraft:iron_sword" }
+]
+rewards: [
+{ id: "3A2E300C01E53ADC", type: "choice", table_id: 4807101489177204066L, exclude_from_claim_all: true }
+{ id: "566964D13B9A9EDE", type: "random", table_id: 6036112341093382961L }
+{ id: "3F4A6AAFD044E3EC", type: "xp", xp: 200 }
+]
+}
+]
+subtitle: ["Do primeiro pão até a primeira dungeon"]
+title: "&61. &fSobreviver"
+}

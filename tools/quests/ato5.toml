@@ -1,0 +1,143 @@
+titulo = "&65. &fO fim"
+icone = "minecraft:dragon_head"
+foco = "quantum"
+sub = ["Tudo que você aprendeu, de uma vez"]
+
+[[faixa]]
+arquivo = "ato5"
+texto = "Ato 5: O fim"
+pos = [5.25, -3.4]
+altura = 1
+
+[[quest]]
+id = "olhos"
+antigo = "aventura/olhos"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Doze olhos diferentes"
+sub = "O olho comum não abre mais o portal"
+icone = "endrem:old_eye"
+texto = """
+Existem **16 olhos** pelo mundo e o portal pede 12 diferentes.
+Uns estão em baú de estrutura, outros caem de mob, e tem os que se fabricam ou compram.
+
+Jogue qualquer um para achar a fortaleza. A lista com a origem de cada um está em [[colecoes|Coleções]].
+
+Divida com a turma: cada um caça uns, e no fim junta.
+"""
+tarefas = ["adv:minecraft:story/follow_ender_eye|Entre na fortaleza do portal|minecraft:end_portal_frame"]
+premios = ["minecraft:ender_pearl*8", "xp:500"]
+depois = ["ato4/marco"]
+
+[[quest]]
+id = "wither"
+pos = [2.5, -2]
+titulo = "Três cabeças"
+sub = "Luta embaixo da terra, por favor"
+icone = "minecraft:wither_skeleton_skull"
+texto = """
+Longe da base. **Muito** longe da base.
+
+Lutar em túnel estreito impede ele de voar. Com metade da vida ele fica imune a flecha, então vá de espada.
+A estrela dele vira farol, olho do Wither e melhoria do AE2 e do Powah.
+"""
+tarefas = ["mob:minecraft:wither"]
+premios = ["minecraft:netherite_scrap*2", "xp:600"]
+depois = ["olhos"]
+
+[[quest]]
+id = "mesa100"
+pos = [2.5, 2]
+titulo = "Mesa no nível 100"
+sub = "O máximo que existe"
+icone = "zenith:draconic_endshelf"
+texto = """
+Eterna 50, que é o topo. Precisa das estantes do End ou das de sculk.
+
+Os números de cada estante estão em [[encantar|Encantamentos]].
+"""
+tarefas = ["adv:zenith:enchanting/100ench|Encante no nível 100|minecraft:enchanting_table"]
+premios = ["minecraft:experience_bottle*48", "xp:500"]
+depois = ["dragao"]
+
+[[quest]]
+id = "dragao"
+antigo = "aventura/dragao"
+pos = [2.5, 0]
+titulo = "O dragão"
+sub = "Mudou de casa e de humor"
+icone = "minecraft:dragon_egg"
+texto = """
+A ilha central é outra. Tem uma torre no meio, e o dragão **só aparece quando alguém chega perto dela**.
+
+Quebre os cristais primeiro. Leve blocos, arco e algo contra queda.
+Mochila de Blaze nas costas tira o dano de queda. É aqui que ela se paga.
+"""
+tarefas = ["adv:minecraft:end/kill_dragon|Mate o dragão|minecraft:dragon_head"]
+premios = ["minecraft:shulker_shell*2", "xp:1000"]
+depois = ["olhos"]
+
+[[quest]]
+id = "warden"
+pos = [5, -2]
+titulo = "Não faça barulho"
+sub = "Ou faça, e aguente"
+icone = "minecraft:sculk_shrieker"
+texto = """
+O Warden bate mais forte que o dragão. Ele aparece na Cidade Ancestral depois de alguns gritos do sculk.
+
+Ele solta o tentáculo que faz as estantes de sculk, as melhores que existem.
+"""
+tarefas = ["mob:minecraft:warden"]
+premios = ["minecraft:echo_shard*4", "xp:800"]
+depois = ["wither"]
+
+[[quest]]
+id = "quantum"
+antigo = "techreborn/quantum"
+pos = [5, 0]
+titulo = "Armadura Quântica"
+sub = "Voar, correr, não morrer"
+icone = "techreborn:quantum_chestplate"
+texto = """
+O fim da linha do Tech Reborn. O peitoral **voa**.
+
+Ela funciona com energia. Sem carga, é uma fantasia cara. Um Player Transmitter do Powah carrega ela à distância.
+"""
+tarefas = ["techreborn:quantum_chestplate"]
+premios = ["xp:1500"]
+depois = ["dragao"]
+
+[[quest]]
+id = "marco"
+tipo = "marco"
+pos = [7.5, 0]
+titulo = "Zerou"
+sub = "Fim do Ato 5"
+icone = "minecraft:nether_star"
+texto = """
+Dragão, Wither, Warden, mesa no máximo e armadura voadora.
+
+Não tem mais nada no mundo que assuste você. Fora o preço da conta de luz.
+"""
+tarefas = ["ok:Fim de jogo"]
+premios = ["escolha:marco5", "caixa:ato5", "xp:2000"]
+depois = ["warden", "quantum", "mesa100"]
+
+[[quest]]
+id = "final"
+tipo = "marco"
+pos = [10.5, 0]
+titulo = "A Engrenagem"
+sub = "Os cinco atos, completos"
+icone = "create:cogwheel"
+texto = """
+Você começou com dez pães e uma espada de madeira.
+
+Guarde o troféu em um lugar bonito. E depois vá ver as [[secretas|secretas]], os [[projetos|projetos]] e as [[colecoes|coleções]], porque o mundo continua.
+
+**Obrigado por jogar.**
+"""
+tarefas = ["ok:Pegar o troféu"]
+premios = ["minecraft:beacon", "minecraft:enchanted_golden_apple*2"]
+depois = ["marco", "ato1/marco", "ato2/marco", "ato3/marco", "ato4/marco"]

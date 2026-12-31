@@ -1,0 +1,17 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "spikyspikes:diamond_spike",
+       "spikyspikes:netherite_spike"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

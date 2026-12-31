@@ -1,0 +1,38 @@
+{
+ "criteria": {
+  "ferramenta": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "enchantments": [
+       {
+        "enchantment": "veinmining:vein_mining"
+       }
+      ]
+     }
+    ]
+   }
+  },
+  "livro": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "stored_enchantments": [
+       {
+        "enchantment": "veinmining:vein_mining"
+       }
+      ]
+     }
+    ]
+   }
+  }
+ },
+ "requirements": [
+  [
+   "ferramenta",
+   "livro"
+  ]
+ ]
+}

@@ -1,0 +1,399 @@
+titulo = "Create"
+icone = "create:cogwheel"
+foco = "prensa"
+sub = ["Tudo gira. Você também vai"]
+
+[[faixa]]
+arquivo = "giro"
+texto = "Fazer girar"
+pos = [4.0, -3.2]
+altura = 0.9
+
+[[faixa]]
+arquivo = "latao"
+texto = "A era do latão"
+pos = [4.0, 4.7]
+altura = 0.9
+
+[[faixa]]
+arquivo = "trilhos"
+texto = "Trens"
+pos = [3.0, 12.6]
+altura = 0.9
+
+[[quest]]
+id = "liga"
+antigo = "create/liga"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "O mod das engrenagens"
+sub = "Sem cabo, sem caixa, só movimento"
+icone = "create:andesite_alloy"
+texto = """
+No Create as máquinas ficam no mundo, e você **vê** elas trabalharem.
+
+O básico de tudo é a [create:andesite_alloy]: andesito com pepita de ferro ou de zinco.
+Faça muita. Muita mesmo.
+
+O zinco só aparece em pedaço do mapa que ninguém visitou antes. Não achou perto da base? Ande.
+"""
+tarefas = ["create:andesite_alloy*16"]
+premios = ["minecraft:andesite*32", "xp:50"]
+
+[[quest]]
+id = "ponder"
+antigo = "create/ponder"
+tipo = "dica"
+pos = [0, 1.8]
+titulo = "Tutorial de graça"
+sub = "Segure W em cima do item"
+icone = "minecraft:spyglass"
+texto = """
+Passe o mouse em uma peça do Create e segure {key.ponder.ponder}. Abre uma animação 3D ensinando a usar.
+
+Sério, use isto. É melhor que qualquer vídeo e que qualquer texto daqui.
+"""
+tarefas = ["ok:Vi uma animação"]
+premios = ["xp:30"]
+depois = ["liga"]
+
+[[quest]]
+id = "roda"
+antigo = "create/roda"
+pos = [2, 0]
+titulo = "Primeira rotação"
+icone = "create:water_wheel"
+texto = """
+Coloque a roda e faça água **correr** encostada nela. Água parada não gira.
+
+Eixo leva o giro em linha reta. Engrenagem leva para o lado e inverte o sentido.
+Engrenagem pequena ligada na grande muda a velocidade.
+"""
+tarefas = ["create:water_wheel", "create:shaft*8", "create:cogwheel*4"]
+premios = ["create:andesite_alloy*8", "xp:80"]
+depois = ["liga"]
+
+[[quest]]
+id = "goggles"
+antigo = "create/goggles"
+pos = [2, 1.8]
+titulo = "Óculos de engenheiro"
+sub = "Por que parou? Os óculos contam"
+icone = "create:goggles"
+texto = """
+Com eles no rosto, olhe para uma peça e veja velocidade e **stress**.
+
+Cada máquina pesa um tanto. Quando a soma passa do que a sua fonte aguenta, **tudo para** ao mesmo tempo.
+Solução: mais rodas, nunca menos máquinas.
+"""
+tarefas = ["create:goggles"]
+premios = ["create:wrench", "xp:50"]
+depois = ["roda"]
+
+[[quest]]
+id = "roda2"
+tipo = "opcional"
+pos = [2, -1.8]
+titulo = "Roda grande ou moinho"
+sub = "Mais força, mesma preguiça"
+icone = "create:large_water_wheel"
+texto = """
+A roda de água grande aguenta bem mais que a pequena.
+Tem lã sobrando? O moinho de vento usa velas em volta de um [create:windmill_bearing] e não precisa de água.
+"""
+tarefas = ["tem:create:large_water_wheel,create:windmill_bearing|Roda grande ou moinho|create:large_water_wheel"]
+premios = ["create:andesite_alloy*12", "xp:80"]
+depois = ["roda"]
+
+[[quest]]
+id = "prensa"
+antigo = "create/prensa"
+pos = [4, 0]
+titulo = "Prensa"
+sub = "BONK"
+icone = "create:mechanical_press"
+texto = """
+Transforma lingote em chapa. Coloque o lingote em um [create:depot] embaixo dela.
+
+Com uma bacia embaixo, ela compacta: nove lingotes viram bloco.
+"""
+tarefas = ["create:mechanical_press", "create:depot"]
+premios = ["minecraft:iron_ingot*12", "xp:80"]
+depois = ["roda"]
+
+[[quest]]
+id = "esteira"
+pos = [6, 0]
+titulo = "Esteira e funil"
+sub = "Aqui começa a fábrica"
+icone = "create:belt_connector"
+texto = """
+Clique com a esteira em dois eixos e ela liga um no outro. Itens andam em cima dela, e você também.
+
+O [create:andesite_funnel|Funil] põe e tira coisas de baú e de máquina. Clique nele com a chave para trocar o sentido.
+"""
+tarefas = ["create:belt_connector*2", "create:andesite_funnel*2"]
+premios = ["minecraft:dried_kelp*16", "xp:80"]
+depois = ["prensa"]
+
+[[quest]]
+id = "vento"
+pos = [4, -1.8]
+titulo = "Ventilador faz tudo"
+sub = "Lava, água e fogo de alma"
+icone = "create:encased_fan"
+texto = """
+O que passa na frente do vento muda conforme o que está entre os dois:
+* **Lava:** assa pilhas inteiras de graça.
+* **Água:** lava. Minério triturado vira pepita, e cascalho pode dar ferro.
+* **Fogo:** defuma comida.
+"""
+tarefas = ["create:encased_fan"]
+premios = ["minecraft:lava_bucket", "xp:80"]
+depois = ["roda"]
+
+[[quest]]
+id = "triturar"
+pos = [6, -1.8]
+titulo = "Rodas de Trituração"
+sub = "Não coloque o dedo"
+icone = "create:crushing_wheel"
+texto = """
+Duas rodas lado a lado, girando uma **contra** a outra. O que cai no meio sai triturado.
+
+Bloco de minério rende um e muitas vezes dois triturados, e ainda solta XP. Depois lave no ventilador.
+Monte com o [create:mechanical_crafter|Fabricador Mecânico]: a receita não cabe na bancada.
+"""
+tarefas = ["create:crushing_wheel*2"]
+premios = ["minecraft:raw_iron*16", "xp:150"]
+depois = ["vento", "prensa"]
+
+[[quest]]
+id = "mixer"
+antigo = "create/mixer"
+pos = [4, 1.8]
+titulo = "Misturador"
+icone = "create:mechanical_mixer"
+texto = """
+Vai em cima de uma bacia, com **um bloco de ar entre os dois**. Mistura itens e líquidos.
+
+Aqui a liga de andesito sai mais fácil, e é aqui que nasce o latão.
+"""
+tarefas = ["create:mechanical_mixer", "create:basin"]
+premios = ["create:andesite_alloy*8", "xp:80"]
+depois = ["roda"]
+
+[[quest]]
+id = "serra"
+tipo = "opcional"
+pos = [8, 0]
+titulo = "Serra, broca e colheitadeira"
+sub = "Coloque em um carrinho. Confie"
+icone = "create:mechanical_saw"
+texto = """
+Paradas, serra corta madeira e broca quebra bloco.
+
+O segredo é colar elas em algo que **anda**. Com um [create:cart_assembler] ou um pistão, sai um túnel, uma fazenda ou um desmatamento.
+"""
+tarefas = ["tem:create:mechanical_saw,create:mechanical_drill,create:mechanical_harvester|Faça uma das três|create:mechanical_saw", "create:super_glue"]
+premios = ["create:andesite_alloy*16", "xp:100"]
+depois = ["esteira"]
+
+[[quest]]
+id = "energia"
+antigo = "create/energia"
+pos = [8, -1.8]
+titulo = "Giro vira energia"
+sub = "A ponte para os outros mods"
+icone = "createaddition:alternator"
+texto = """
+O Alternator transforma rotação em energia. Ela alimenta o Tech Reborn, o Powah e o AE2.
+
+O [createaddition:electric_motor|Motor Elétrico] faz o contrário: gira usando energia. Com um reator do Powah, adeus roda de água.
+"""
+tarefas = ["createaddition:alternator"]
+premios = ["createaddition:copper_spool*2", "xp:150"]
+depois = ["triturar"]
+
+[[quest]]
+id = "burner"
+antigo = "create/burner"
+pos = [0, 7]
+titulo = "Prenda um blaze"
+sub = "Ele até gosta"
+icone = "create:blaze_burner"
+texto = """
+Clique com o [create:empty_blaze_burner|Queimador Vazio] em um blaze, ou em um spawner de blaze.
+
+Coloque ele embaixo da bacia e dê combustível: carvão, madeira, o que queimar.
+"""
+tarefas = ["create:blaze_burner"]
+premios = ["minecraft:coal*32", "xp:120"]
+depois = ["mixer"]
+sem_linha = true
+
+[[quest]]
+id = "latao"
+antigo = "create/latao"
+pos = [2, 7]
+titulo = "Latão"
+sub = "Metade do mod estava trancada atrás disto"
+icone = "create:brass_ingot"
+texto = """
+Um cobre e um zinco, na bacia com misturador e queimador aceso. Saem dois.
+
+O latão do Tech Reborn também serve. Aqui um metal é um metal, não importa de que mod.
+"""
+tarefas = ["create:brass_ingot*8"]
+premios = ["create:zinc_ingot*8", "xp:120"]
+depois = ["burner"]
+
+[[quest]]
+id = "braco"
+pos = [4, 6.1]
+titulo = "Fabricador e Executor"
+icone = "create:mechanical_crafter"
+texto = """
+Os Fabricadores montam receitas **maiores que 3x3**. Encoste vários e aponte todos na mesma direção com a chave.
+
+O [create:deployer|Executor] é uma mão: coloca, usa e bate com o que você der para ele.
+"""
+tarefas = ["create:mechanical_crafter*9", "create:deployer"]
+premios = ["create:brass_ingot*8", "xp:180"]
+depois = ["latao"]
+
+[[quest]]
+id = "precisao"
+antigo = "create/precisao"
+pos = [6, 6.1]
+titulo = "Mecanismo de Precisão"
+sub = "A primeira linha de montagem"
+icone = "create:precision_mechanism"
+texto = """
+Uma chapa de ouro recebe engrenagem, engrenagem grande e pepita de ferro. **Cinco voltas.**
+
+Faça a esteira dar a volta por três Executores. Às vezes sai errado e vira sucata, é normal.
+"""
+tarefas = ["create:precision_mechanism*2"]
+premios = ["minecraft:gold_ingot*12", "xp:250"]
+depois = ["braco"]
+
+[[quest]]
+id = "bracomec"
+tipo = "opcional"
+pos = [8, 6.1]
+titulo = "Braço Mecânico"
+sub = "Seu primeiro funcionário"
+icone = "create:mechanical_arm"
+texto = """
+Com ele **na mão**, clique de onde ele tira e aonde ele põe. Só depois coloque no chão.
+
+Todo mundo coloca primeiro e fica olhando para um braço parado.
+"""
+tarefas = ["create:mechanical_arm"]
+premios = ["xp:200"]
+depois = ["precisao"]
+
+[[quest]]
+id = "vapor"
+pos = [4, 7.9]
+titulo = "Motor a vapor"
+sub = "A maior força do Create"
+icone = "create:steam_engine"
+texto = """
+Uma caldeira de [create:fluid_tank|tanques], queimadores embaixo e motores na lateral. Ela precisa de **água entrando sem parar**.
+
+Quanto maior a caldeira, mais fogo e mais água ela pede. Os óculos mostram o que está faltando.
+"""
+tarefas = ["create:steam_engine*2", "create:fluid_tank*8"]
+premios = ["minecraft:copper_block*4", "xp:250"]
+depois = ["latao"]
+
+[[quest]]
+id = "foguete"
+tipo = "opcional"
+pos = [2, 8.8]
+titulo = "Canhão de batata"
+sub = "Não perguntamos o porquê"
+icone = "create:potato_cannon"
+texto = """
+Atira batata, cenoura, melancia e até bolo. Cada munição faz uma coisa.
+
+É uma arma de verdade. Uma arma muito boba de verdade.
+"""
+tarefas = ["create:potato_cannon"]
+premios = ["minecraft:potato*64", "xp:150"]
+depois = ["latao"]
+
+[[quest]]
+id = "canhao"
+tipo = "opcional"
+pos = [6, 8.8]
+titulo = "Construção impressa"
+icone = "create:schematicannon"
+texto = """
+Salve uma construção em um [create:empty_schematic|esquema] e o canhão monta outra igual, usando blocos de um baú ao lado. Ele anda a pólvora.
+
+Ótimo para copiar aquela farm que deu certo.
+"""
+tarefas = ["create:schematicannon"]
+premios = ["minecraft:gunpowder*16", "xp:150"]
+depois = ["vapor"]
+
+[[quest]]
+id = "trem"
+antigo = "create/trem"
+pos = [0, 14]
+titulo = "Trilho e estação"
+icone = "create:track_station"
+texto = """
+Coloque dois trilhos e clique de um para o outro: a curva se monta sozinha.
+
+A estação fica ao lado do trilho e é nela que o trem é montado. Agachar enquanto coloca deixa a curva mais certinha.
+"""
+tarefas = ["create:track*32", "create:track_station"]
+premios = ["create:railway_casing*4", "xp:250"]
+depois = ["precisao"]
+sem_linha = true
+
+[[quest]]
+id = "piuii"
+pos = [2, 14]
+titulo = "Todos a bordo"
+icone = "create:controls"
+texto = """
+Na estação, modo de montagem: coloque um rodeiro no trilho, construa em cima com cola, e ponha os [create:controls|Controles] no vagão da frente.
+
+Clique nos controles para dirigir.
+"""
+tarefas = ["adv:create:train|Monte um trem|create:controls"]
+premios = ["create:track*64", "xp:300"]
+depois = ["trem"]
+
+[[quest]]
+id = "horario"
+pos = [4, 14]
+titulo = "Trem sem motorista"
+sub = "Pontual, ao contrário de você"
+icone = "create:schedule"
+texto = """
+Um blaze no queimador ou um maquinista do Steam 'n' Rails segura o [create:schedule|Horário] e o trem viaja sozinho.
+
+Escreva as estações na ordem e o tempo de espera em cada uma. Com sinais no trilho, dois trens dividem a mesma linha.
+"""
+tarefas = ["create:schedule", "create:track_signal*2"]
+premios = ["create:track*64", "xp:300"]
+depois = ["piuii"]
+
+[[quest]]
+id = "maquinista"
+tipo = "opcional"
+pos = [6, 14]
+titulo = "Contrate um maquinista"
+icone = "railways:white_conductor_cap"
+texto = """
+Coloque um boné de maquinista em cima de um [create:andesite_casing]. Ele ganha pernas, olhos e carteira de trabalho.
+"""
+tarefas = ["tem:#railways:conductor_caps|Tenha um boné de maquinista|railways:white_conductor_cap"]
+premios = ["railways:conductor_whistle", "xp:150"]
+depois = ["horario"]

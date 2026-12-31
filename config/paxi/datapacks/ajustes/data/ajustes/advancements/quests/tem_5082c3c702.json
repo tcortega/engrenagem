@@ -1,0 +1,25 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "powah:energy_cell_starter",
+       "powah:energy_cell_basic",
+       "powah:energy_cell_hardened",
+       "powah:energy_cell_blazing",
+       "powah:energy_cell_niotic",
+       "powah:energy_cell_spirited",
+       "techreborn:low_voltage_su",
+       "techreborn:medium_voltage_su",
+       "techreborn:high_voltage_su",
+       "createaddition:modular_accumulator"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

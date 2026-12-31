@@ -1,53 +1,82 @@
 {
+autofocus_id: "72BBD77A75337DFF"
 default_quest_shape: ""
 filename: "techreborn"
-group: ""
+group: "56AD0ABDFB3DE269"
 icon: "techreborn:industrial_grinder"
 id: "2B49F7E2BB3422A9"
-order_index: 1
-quest_links: [ ]
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/bancada_tr.png", order: -1, rotation: 0.0d, width: 5.3333d, x: 4.0d, y: -3.4d }
+{ height: 0.9d, image: "engrenagem:textures/quests/industria.png", order: -1, rotation: 0.0d, width: 3.1333d, x: 5.0d, y: 5.8d }
+]
+order_index: 7
+quest_links: [
+
+]
 quests: [
 {
 id: "2EFECA8101913EE1"
 title: "Seringueira"
 x: 0.0d
 y: 0.0d
-description: ["Procure a Rubber Tree. Use o treetap nos pontos de resina do tronco para tirar sap.", "Plante algumas perto da base."]
+shape: "gear"
+size: 1.6d
+subtitle: "Toda a indústria começa com uma árvore"
+description: [
+"Máquinas elétricas que resolvem: moer, assar, misturar, comprimir. É o caminho mais direto do pack."
+""
+"[\"\", \"Ache uma \", {\"text\": \"seringueira\", \"color\": \"yellow\"}, \" no mato. Use o \", {\"translate\": \"item.techreborn.treetap\", \"color\": \"gold\"}, \" nos pontos de resina do tronco.\"]"
+"Plante umas quatro perto da base. O ponto de resina se enche de novo com o tempo."
+]
+icon: "techreborn:sap"
 tasks: [
 { id: "5E0A8C54BF7EAA9E", type: "item", item: "techreborn:treetap" }
 { id: "5BB6A3C9A6DA95D0", type: "item", item: "techreborn:sap", count: 8L }
 ]
 rewards: [
-{ id: "6AE097515D206B2B", type: "item", item: "techreborn:rubber_sapling", count: 2 }
+{ id: "6AE097515D206B2B", type: "item", item: "techreborn:rubber_sapling", count: 4 }
 { id: "6857C269FB7DBC4D", type: "xp", xp: 50 }
 ]
 }
 {
 id: "2F2D5D014A2D8FBA"
-title: "Borracha e cabos"
+title: "Borracha e cabo"
 x: 2.0d
-y: 0.0d
-description: ["Asse o sap para virar borracha. Ela isola os cabos de cobre."]
+y: -1.0d
+description: [
+"Asse a seiva e use a borracha para encapar o cabo de cobre."
+""
+"[\"\", \"Cabo sem capa \", {\"text\": \"dá choque\", \"color\": \"yellow\"}, \". Dá para descobrir isso sozinho, mas não precisa.\"]"
+]
+icon: "techreborn:insulated_copper_cable"
 dependencies: ["2EFECA8101913EE1"]
 tasks: [
 { id: "3DE3C4511F119341", type: "item", item: "techreborn:rubber", count: 6L }
 { id: "79679D274B7F1177", type: "item", item: "techreborn:insulated_copper_cable", count: 3L }
 ]
 rewards: [
-{ id: "77683642079B8A1C", type: "xp", xp: 50 }
+{ id: "77683642079B8A1C", type: "item", item: "minecraft:copper_ingot", count: 16 }
+{ id: "658B2942316FDD5B", type: "xp", xp: 50 }
 ]
 }
 {
 id: "5A8EFAA90E3E1F72"
-title: "Ferro refinado"
+title: "Ferro assado de novo"
 x: 2.0d
-y: 2.0d
-description: ["Asse o lingote de ferro mais uma vez. É a base das primeiras máquinas."]
+y: 1.0d
+description: [
+"[\"\", \"Coloque \", {\"text\": \"lingote\", \"color\": \"yellow\"}, \" de ferro na fornalha. Ele sai refinado. Sim, é só isso.\"]"
+""
+"Oito em volta de nada fazem a Carcaça de Máquina, que vai em todas."
+]
+icon: "techreborn:refined_iron_ingot"
+dependencies: ["2EFECA8101913EE1"]
 tasks: [
-{ id: "5B2A18EC2B006825", type: "item", item: "techreborn:refined_iron_ingot", count: 8L }
+{ id: "5B2A18EC2B006825", type: "item", item: "techreborn:refined_iron_ingot", count: 16L }
 ]
 rewards: [
-{ id: "2E61E044D23D0ADD", type: "xp", xp: 50 }
+{ id: "2E61E044D23D0ADD", type: "item", item: "minecraft:iron_ingot", count: 16 }
+{ id: "352ED9914F3341ED", type: "xp", xp: 50 }
 ]
 }
 {
@@ -55,109 +84,181 @@ id: "72BBD77A75337DFF"
 title: "Circuito eletrônico"
 x: 4.0d
 y: 0.0d
-description: ["Você vai precisar de muitos."]
+subtitle: "Faça dez. Depois faça mais dez"
+description: [
+"Seis cabos encapados, dois redstones e um ferro refinado no meio. Toda máquina pede pelo menos um."
+]
+icon: "techreborn:electronic_circuit"
 dependencies: ["2F2D5D014A2D8FBA", "5A8EFAA90E3E1F72"]
 tasks: [
-{ id: "26B255B618B317FC", type: "item", item: "techreborn:electronic_circuit" }
+{ id: "26B255B618B317FC", type: "item", item: "techreborn:electronic_circuit", count: 4L }
+{ id: "688F835F0797C29F", type: "item", item: "techreborn:basic_machine_frame" }
 ]
 rewards: [
-{ id: "46990CBDA4072705", type: "item", item: "minecraft:redstone", count: 16 }
-{ id: "69306A4B127285CF", type: "xp", xp: 50 }
-]
-}
-{
-id: "0449A786BDC7F885"
-title: "Machine Frame"
-x: 4.0d
-y: 2.0d
-description: ["Oito ferros refinados. O corpo de toda máquina básica."]
-dependencies: ["5A8EFAA90E3E1F72"]
-tasks: [
-{ id: "161913F1E1DE7C5C", type: "item", item: "techreborn:basic_machine_frame" }
-]
-rewards: [
-{ id: "2EE6B1D8E0EA5651", type: "xp", xp: 50 }
+{ id: "46990CBDA4072705", type: "item", item: "minecraft:redstone", count: 32 }
+{ id: "69306A4B127285CF", type: "xp", xp: 80 }
 ]
 }
 {
 id: "19020486EB151CF0"
-title: "Primeira energia"
+title: "Ligou!"
 x: 6.0d
-y: 2.0d
-description: ["O Solid Fuel Generator queima carvão.", "Quem preferir pode começar pelo Furnator, do Powah."]
-dependencies: ["0449A786BDC7F885", "72BBD77A75337DFF"]
+y: 0.0d
+subtitle: "O gerador a carvão"
+description: [
+"Queima qualquer combustível de fornalha. Encoste na máquina ou leve com cabo."
+""
+"Já tem um Furnator do Powah? Pode usar ele no lugar, a energia é a mesma."
+]
+icon: "techreborn:solid_fuel_generator"
+dependencies: ["72BBD77A75337DFF"]
 tasks: [
 { id: "50951639DC6D7431", type: "item", item: "techreborn:solid_fuel_generator" }
 ]
 rewards: [
-{ id: "0D1E316CBF996D6C", type: "item", item: "minecraft:coal", count: 16 }
+{ id: "0D1E316CBF996D6C", type: "item", item: "minecraft:coal", count: 32 }
 { id: "513AE6F66BB56F36", type: "xp", xp: 80 }
 ]
 }
 {
 id: "2FA23FCBA1CCDE20"
-title: "Grinder"
+title: "Moedor"
 x: 8.0d
-y: 1.0d
-description: ["Um bloco de minério vira 2 brutos. Minere com Toque Suave para levar o bloco inteiro."]
+y: -1.0d
+subtitle: "Um bloco de minério vira dois brutos"
+description: [
+"[\"\", \"Repare: é o \", {\"text\": \"bloco de minério\", \"color\": \"yellow\"}, \" que dobra. O ferro bruto que cai da picareta não dobra.\"]"
+""
+"Por isso, minere com Toque Suave e traga o bloco inteiro."
+]
+icon: "techreborn:grinder"
 dependencies: ["19020486EB151CF0"]
 tasks: [
 { id: "4D5A4ADC31E40EF0", type: "item", item: "techreborn:grinder" }
 ]
 rewards: [
-{ id: "3770CFF982639412", type: "xp", xp: 100 }
+{ id: "3770CFF982639412", type: "item", item: "minecraft:iron_ore", count: 16 }
+{ id: "3E6D91C09DBF39A3", type: "xp", xp: 100 }
 ]
 }
 {
 id: "6F92A81F0BE5E2B6"
 title: "Fornalha elétrica"
 x: 8.0d
-y: 3.0d
-description: ["Assa sem gastar carvão."]
+y: 1.0d
+description: [
+"Assa sem carvão. Moedor de um lado, fornalha do outro, funil no meio: pronto, sua primeira linha automática."
+""
+"As máquinas deixam escolher por qual lado entra e sai item. Clique nas abas da lateral da tela."
+]
+icon: "techreborn:electric_furnace"
 dependencies: ["19020486EB151CF0"]
 tasks: [
 { id: "7F27DABE98D0A025", type: "item", item: "techreborn:electric_furnace" }
 ]
 rewards: [
-{ id: "48661E68FF5AFE72", type: "xp", xp: 80 }
+{ id: "48661E68FF5AFE72", type: "item", item: "minecraft:hopper", count: 2 }
+{ id: "2B4C31B4688959F5", type: "xp", xp: 80 }
 ]
 }
 {
 id: "67A4F56554AEC1AB"
-title: "Extractor"
-x: 8.0d
-y: -1.0d
-description: ["Rende 3 borrachas por sap, contra 1 da fornalha."]
-dependencies: ["19020486EB151CF0"]
+title: "Extrator"
+x: 4.0d
+y: -2.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Três borrachas por seiva"
+description: [
+"[\"\", \"A fornalha dá uma borracha por seiva. O extrator dá \", {\"text\": \"três\", \"color\": \"yellow\"}, \". Ele também tira borracha do próprio tronco da seringueira.\"]"
+]
+icon: "techreborn:extractor"
+dependencies: ["72BBD77A75337DFF"]
+optional: true
 tasks: [
 { id: "3B0ED13701BDDCBA", type: "item", item: "techreborn:extractor" }
 ]
 rewards: [
-{ id: "3A5ABD1E1F62C64E", type: "xp", xp: 80 }
+{ id: "3A5ABD1E1F62C64E", type: "item", item: "techreborn:sap", count: 8 }
+{ id: "0790A215114B567B", type: "xp", xp: 80 }
+]
+}
+{
+id: "2703AC2307810133"
+title: "Furadeira e motosserra"
+x: 6.0d
+y: -2.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Ferramenta que não quebra, só descarrega. Coloque em uma bateria do Tech Reborn para carregar."
+]
+icon: "techreborn:basic_drill"
+dependencies: ["72BBD77A75337DFF"]
+optional: true
+tasks: [
+{ id: "663F6F1E52FBE0AB", type: "advancement", advancement: "ajustes:quests/tem_7f4948b5ec", criterion: "", title: "Furadeira ou motosserra", icon: "techreborn:basic_drill" }
+]
+rewards: [
+{ id: "4655ACFAEB8AA492", type: "item", item: "techreborn:red_cell_battery" }
+{ id: "7CCDC5A6F032D1F3", type: "xp", xp: 80 }
+]
+}
+{
+id: "08DBD32BBD634E5B"
+title: "Guardar energia"
+x: 6.0d
+y: 2.0d
+description: [
+"Fica entre o gerador e as máquinas. A sobra fica guardada, e ela carrega ferramentas também."
+""
+"[\"\", \"O lado com o \", {\"text\": \"ponto\", \"color\": \"yellow\"}, \" é a saída. Se nada recebe energia, é porque está virado.\"]"
+]
+icon: "techreborn:low_voltage_su"
+dependencies: ["19020486EB151CF0"]
+tasks: [
+{ id: "6AC3195050A2CEEA", type: "item", item: "techreborn:low_voltage_su" }
+]
+rewards: [
+{ id: "5CDA4FB35931CEB1", type: "item", item: "techreborn:insulated_copper_cable", count: 12 }
+{ id: "5D4ECA9630107C65", type: "xp", xp: 80 }
 ]
 }
 {
 id: "1505EB8DAA0B4D42"
-title: "Alloy Smelter"
-x: 10.0d
-y: 2.0d
-description: ["Mistura metais. Cobre com estanho vira bronze."]
+title: "Fundição de ligas"
+x: 0.0d
+y: 9.0d
+description: [
+"Dois metais entram, uma liga sai. Três cobres com um estanho dão bronze."
+""
+"Bronze faz a chave de boca, e a chave faz você parar de quebrar máquina no soco."
+]
+icon: "techreborn:alloy_smelter"
 dependencies: ["2FA23FCBA1CCDE20", "6F92A81F0BE5E2B6"]
+hide_dependency_lines: true
 tasks: [
 { id: "2EE5630F501AC874", type: "item", item: "techreborn:alloy_smelter" }
-{ id: "46B8AD39FCA1F248", type: "item", item: "techreborn:bronze_ingot", count: 4L }
+{ id: "46B8AD39FCA1F248", type: "item", item: "techreborn:bronze_ingot", count: 8L }
 ]
 rewards: [
-{ id: "69BB7B72E91EE630", type: "xp", xp: 100 }
+{ id: "69BB7B72E91EE630", type: "item", item: "minecraft:copper_ingot", count: 24 }
+{ id: "48C62F6FEF8C10C3", type: "xp", xp: 100 }
 ]
 }
 {
 id: "6B73F0BA681E40AE"
-title: "Wrench"
-x: 10.0d
-y: 4.0d
-description: ["Agachado, ela desmonta máquinas sem perder nada."]
+title: "Chave de boca"
+x: 0.0d
+y: 10.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Agachado, um clique desmonta a máquina e devolve ela inteira."
+]
+icon: "techreborn:wrench"
 dependencies: ["1505EB8DAA0B4D42"]
+optional: true
 tasks: [
 { id: "4482627CE391F95A", type: "item", item: "techreborn:wrench" }
 ]
@@ -166,83 +267,38 @@ rewards: [
 ]
 }
 {
-id: "08DBD32BBD634E5B"
-title: "Guardar energia"
-x: 6.0d
-y: 4.0d
-description: ["O Low Voltage SU segura a sobra do gerador."]
-dependencies: ["19020486EB151CF0"]
-tasks: [
-{ id: "6AC3195050A2CEEA", type: "item", item: "techreborn:low_voltage_su" }
-]
-rewards: [
-{ id: "5CDA4FB35931CEB1", type: "xp", xp: 80 }
-]
-}
-{
-id: "2703AC2307810133"
-title: "Furadeira"
-x: 6.0d
-y: -2.0d
-description: ["Carregue na bateria ou em uma máquina de carga e saia minerando."]
-dependencies: ["72BBD77A75337DFF"]
-tasks: [
-{ id: "663F6F1E52FBE0AB", type: "item", item: "techreborn:basic_drill" }
-]
-rewards: [
-{ id: "4655ACFAEB8AA492", type: "xp", xp: 80 }
-]
-}
-{
 id: "66CD779BD1810779"
-title: "Circuito avançado"
-x: 12.0d
-y: 2.0d
-description: ["Abre o segundo nível de máquinas."]
+title: "Segundo nível"
+x: 2.0d
+y: 9.0d
+subtitle: "Circuito e carcaça avançados"
+description: [
+"[\"\", \"O circuito é o de sempre com lápis-lazúli e glowstone. A carcaça pede placa de carbono e de liga avançada, e para as duas você precisa do \", {\"text\": \"Compressor\", \"color\": \"gold\"}, \".\"]"
+]
+icon: "techreborn:advanced_machine_frame"
 dependencies: ["1505EB8DAA0B4D42"]
 tasks: [
 { id: "644364662A7D64F4", type: "item", item: "techreborn:advanced_circuit", count: 4L }
 { id: "5B7B1A373E18CFA4", type: "item", item: "techreborn:advanced_machine_frame" }
 ]
 rewards: [
-{ id: "77335C9F026AB234", type: "xp", xp: 150 }
-]
-}
-{
-id: "7FA1F381470ABD91"
-title: "Industrial Blast Furnace"
-x: 14.0d
-y: 1.0d
-description: ["É um multibloco. Abra a máquina e aperte o H: ele mostra no mundo onde vai cada bloco.", "Faz aço, titânio e tungstênio, conforme o calor."]
-dependencies: ["66CD779BD1810779"]
-tasks: [
-{ id: "6A028548DFDA9562", type: "item", item: "techreborn:industrial_blast_furnace" }
-]
-rewards: [
-{ id: "76DC07C1F434D141", type: "xp", xp: 250 }
-]
-}
-{
-id: "75F2EF59EC181278"
-title: "Industrial Grinder"
-x: 14.0d
-y: 3.0d
-description: ["Outro multibloco. Mói minério e ainda solta subprodutos."]
-dependencies: ["66CD779BD1810779"]
-tasks: [
-{ id: "3F775E806C8E3593", type: "item", item: "techreborn:industrial_grinder" }
-]
-rewards: [
-{ id: "79AD70D38642FC80", type: "xp", xp: 250 }
+{ id: "77335C9F026AB234", type: "item", item: "minecraft:glowstone_dust", count: 16 }
+{ id: "07035270FE231C6D", type: "xp", xp: 150 }
 ]
 }
 {
 id: "71459BA6A8D6851E"
-title: "Auto Crafting Table"
-x: 12.0d
-y: 4.0d
-description: ["Monta sozinha uma receita fixa. Boa antes do autocraft do AE2."]
+title: "Bancada que trabalha sozinha"
+x: 2.0d
+y: 10.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Mostre uma receita e ela repete enquanto tiver material. Boa para tocha, tábua e circuito, antes do autocraft do AE2."
+]
+icon: "techreborn:auto_crafting_table"
 dependencies: ["66CD779BD1810779"]
+optional: true
 tasks: [
 { id: "532539B8916A7E56", type: "item", item: "techreborn:auto_crafting_table" }
 ]
@@ -251,33 +307,153 @@ rewards: [
 ]
 }
 {
-id: "4B1CF75FE3C81395"
-title: "Quantum Suit"
-x: 16.0d
-y: 0.0d
-description: ["O peitoral voa. Mas voar gasta muita energia, então leve bateria."]
-dependencies: ["7FA1F381470ABD91"]
+id: "08BB19769F1D5020"
+title: "Lava que vira energia"
+x: 2.0d
+y: 7.2d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Um balde de lava dura bastante, e o Nether inteiro é feito disso."
+]
+icon: "techreborn:thermal_generator"
+dependencies: ["66CD779BD1810779"]
+optional: true
 tasks: [
-{ id: "54A479A367BCC0C4", type: "item", item: "techreborn:quantum_chestplate" }
+{ id: "7D5F896A6FF4032F", type: "item", item: "techreborn:thermal_generator" }
 ]
 rewards: [
-{ id: "2E18216D3D441CDF", type: "xp", xp: 500 }
+{ id: "5CE1ED7E19E68B78", type: "item", item: "minecraft:lava_bucket", count: 1 }
+{ id: "35140CB196437B18", type: "xp", xp: 120 }
+]
+}
+{
+id: "7FA1F381470ABD91"
+title: "Alto-forno industrial"
+x: 4.0d
+y: 8.2d
+subtitle: "O portão do aço"
+description: [
+"[\"\", \"É uma estrutura. Abra a máquina e aperte o botão do \", {\"text\": \"holograma\", \"color\": \"yellow\"}, \": ela mostra no mundo onde vai cada bloco.\"]"
+""
+"[\"\", \"A carcaça usada muda o \", {\"text\": \"calor\", \"color\": \"yellow\"}, \". Aço pede 1000. Titânio e tungstênio pedem bem mais, então troque as carcaças por melhores.\"]"
+]
+icon: "techreborn:industrial_blast_furnace"
+dependencies: ["66CD779BD1810779"]
+tasks: [
+{ id: "6A028548DFDA9562", type: "item", item: "techreborn:industrial_blast_furnace" }
+]
+rewards: [
+{ id: "76DC07C1F434D141", type: "item", item: "techreborn:basic_machine_casing", count: 8 }
+{ id: "48813DF339904F91", type: "xp", xp: 250 }
+]
+}
+{
+id: "75F2EF59EC181278"
+title: "Triturador industrial"
+x: 4.0d
+y: 9.8d
+subtitle: "O minério de verdade estava nos restos"
+description: [
+"[\"\", \"Outra estrutura, com água dentro. Rende mais que o moedor e ainda solta \", {\"text\": \"subprodutos\", \"color\": \"yellow\"}, \": é daqui que vêm metais que você não acha minerando.\"]"
+]
+icon: "techreborn:industrial_grinder"
+dependencies: ["66CD779BD1810779"]
+tasks: [
+{ id: "3F775E806C8E3593", type: "item", item: "techreborn:industrial_grinder" }
+]
+rewards: [
+{ id: "79AD70D38642FC80", type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "5FA1A288315E08FF", type: "xp", xp: 250 }
+]
+}
+{
+id: "1B519539FEB9B2E4"
+title: "Centrífuga e eletrolisador"
+x: 6.0d
+y: 9.8d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Separar tudo em tudo"
+description: [
+"[\"\", \"Os dois quebram um material nas partes dele. Quase tudo pede \", {\"text\": \"Células\", \"color\": \"gold\"}, \" vazias para guardar o que sai.\"]"
+""
+"Procure no EMI o metal que falta e veja de onde ele sai. É o jogo dentro do jogo."
+]
+icon: "techreborn:industrial_centrifuge"
+dependencies: ["75F2EF59EC181278"]
+optional: true
+tasks: [
+{ id: "18FBA0B8222F6E28", type: "item", item: "techreborn:industrial_centrifuge" }
+{ id: "61F3C10D9D8441DC", type: "item", item: "techreborn:industrial_electrolyzer" }
+]
+rewards: [
+{ id: "6F49A115EE089F4E", type: "item", item: "techreborn:cell", count: 16 }
+{ id: "5728F0420AE710F4", type: "xp", xp: 200 }
+]
+}
+{
+id: "7ECF6A9B5B1DF2DD"
+title: "Armadura Nano"
+x: 6.0d
+y: 8.2d
+description: [
+"Placa de carbono, circuito e cristal de energia. Ela gasta energia no lugar de durabilidade."
+""
+"Mantenha carregada. A visão noturna do capacete liga com {key.techreborn.suitNightVision}."
+]
+icon: "techreborn:nano_chestplate"
+dependencies: ["7FA1F381470ABD91"]
+tasks: [
+{ id: "709FD5C798E6A200", type: "item", item: "techreborn:nano_chestplate" }
+]
+rewards: [
+{ id: "34E2249D6AE5B964", type: "item", item: "techreborn:carbon_plate", count: 4 }
+{ id: "7A5BCA011B08170E", type: "xp", xp: 300 }
+]
+}
+{
+id: "7561F36D5D068E8D"
+title: "Irídio"
+x: 8.0d
+y: 9.0d
+subtitle: "O metal do fim do jogo"
+description: [
+"[\"\", \"Raro demais para achar no chão. A placa se faz no Implosion Compressor, com o lingote e \", {\"text\": \"oito TNTs\", \"color\": \"yellow\"}, \".\"]"
+""
+"É segura. A gente acha."
+]
+icon: "techreborn:iridium_alloy_plate"
+dependencies: ["7ECF6A9B5B1DF2DD", "75F2EF59EC181278"]
+tasks: [
+{ id: "2C579EA561C92AC4", type: "item", item: "techreborn:iridium_alloy_plate" }
+]
+rewards: [
+{ id: "1EEA7997B2455F6B", type: "item", item: "minecraft:tnt", count: 16 }
+{ id: "27444DC7A81E389A", type: "xp", xp: 400 }
 ]
 }
 {
 id: "317850E2445AF837"
 title: "Fusão"
-x: 16.0d
-y: 2.0d
-description: ["O reator de fusão é o topo da energia do Tech Reborn."]
-dependencies: ["7FA1F381470ABD91", "75F2EF59EC181278"]
+x: 10.0d
+y: 9.0d
+subtitle: "Um sol no quintal"
+description: [
+"[\"\", \"Um anel de bobinas em volta do computador. Precisa de \", {\"text\": \"muita\", \"color\": \"yellow\"}, \" energia só para dar a partida, e depois devolve com juros.\"]"
+""
+"Não tem nada maior que isto no Tech Reborn. Tire print."
+]
+icon: "techreborn:fusion_control_computer"
+dependencies: ["7561F36D5D068E8D"]
 tasks: [
 { id: "1C7AE8AFF7116F80", type: "item", item: "techreborn:fusion_control_computer" }
 ]
 rewards: [
-{ id: "280472D03CCEF191", type: "xp", xp: 1000 }
+{ id: "280472D03CCEF191", type: "xp", xp: 3000 }
 ]
 }
 ]
+subtitle: ["Máquina de caixa, cabo e um manual grosso"]
 title: "Tech Reborn"
 }

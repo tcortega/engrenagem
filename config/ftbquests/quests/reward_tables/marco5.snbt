@@ -1,0 +1,14 @@
+{
+icon: "minecraft:bundle"
+id: "2C5EA09154E934E6"
+loot_size: 1
+order_index: 8
+rewards: [
+{ item: "minecraft:nether_star" }
+{ item: "minecraft:netherite_ingot", count: 4 }
+{ item: "zenith:mythic_material", count: 4 }
+{ item: "techreborn:iridium_ingot", count: 4 }
+]
+title: "Escolha um: você mereceu"
+use_title: true
+}

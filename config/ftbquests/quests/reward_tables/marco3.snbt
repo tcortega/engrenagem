@@ -1,0 +1,14 @@
+{
+icon: "minecraft:bundle"
+id: "69FF2803EA632D55"
+loot_size: 1
+order_index: 4
+rewards: [
+{ item: "zenith:gem_dust", count: 24 }
+{ item: "zenith:rare_material", count: 8 }
+{ item: "zenith:sigil_of_socketing", count: 2 }
+{ item: "minecraft:totem_of_undying" }
+]
+title: "Escolha um: para bater mais"
+use_title: true
+}

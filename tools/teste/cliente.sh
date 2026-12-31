@@ -1,6 +1,6 @@
 #!/bin/bash
 # cliente de teste sem tela em outra maquina Linux, ligado no servidor.sh por um tunel ssh
-# uso: cliente.sh abrir <mrpack> | reabrir | print <saida.png> | tecla <tecla> | mouse <x> <y> | fechar
+# uso: cliente.sh abrir <mrpack> | reabrir | print <saida.png> | tecla <tecla> | mouse <x> <y> | clique <x> <y> [botao] | fechar
 set -euo pipefail
 VM=${VM:-$(git config engrenagem.vm || true)}
 [ -n "$VM" ] || { echo "diga a maquina Linux: VM=nome ou git config engrenagem.vm nome"; exit 1; }
@@ -35,6 +35,7 @@ R
   print) vm 'export DISPLAY=:77; scrot -o /tmp/mc-test.png && cat /tmp/mc-test.png && rm /tmp/mc-test.png' > "$2" ;;
   tecla) vm "$XDO; xdotool key --window \$W '$2'" ;;
   mouse) vm "export DISPLAY=:77; xdotool mousemove $2 $3" ;;
+  clique) vm "export DISPLAY=:77; xdotool mousemove $2 $3; sleep .2; xdotool click ${4:-1}" ;;
   fechar)
     vm "$MATA; pkill -f '[X]vfb :77'; sleep 2; rm -rf ~/.cache/mc-test"
     pkill -f "$TUNEL" || true ;;

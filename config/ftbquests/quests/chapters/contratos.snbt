@@ -1,0 +1,310 @@
+{
+autofocus_id: "6F00E1674779E1C1"
+default_quest_shape: ""
+filename: "contratos"
+group: "150701A6B7B45EC0"
+icon: "minecraft:writable_book"
+id: "20114E00AEBBDCED"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/cacada.png", order: -1, rotation: 0.0d, width: 2.5333d, x: 4.0d, y: -2.6d }
+{ height: 0.9d, image: "engrenagem:textures/quests/encomenda.png", order: -1, rotation: 0.0d, width: 3.8667d, x: 5.0d, y: 2.2d }
+]
+order_index: 17
+quest_links: [
+
+]
+quests: [
+{
+id: "04353A3853C4EBE4"
+title: "Como funciona"
+x: -2.0d
+y: -1.2d
+shape: "diamond"
+size: 0.9d
+description: [
+"[\"\", \"Cumpriu, pegou o prêmio, e \", {\"text\": \"20 horas depois\", \"color\": \"yellow\"}, \" o contrato abre de novo.\"]"
+""
+"[\"\", \"Em time o prêmio é \", {\"text\": \"um só para todos\", \"color\": \"yellow\"}, \": quem clicar primeiro leva. Combinem antes.\"]"
+"Caçada conta só o que você matar depois que o contrato abriu."
+]
+icon: "minecraft:paper"
+optional: true
+tasks: [
+{ id: "1B1010131285BF9D", type: "checkmark", title: "Combinado" }
+]
+rewards: [
+{ id: "093F2E251A212B59", type: "xp", xp: 20 }
+]
+}
+{
+id: "5A0FAAA4B456A88C"
+title: "Limpeza"
+x: 0.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Trinta a menos no bairro"
+description: [
+"Zumbi comum. Faça de noite, ou em uma dungeon."
+]
+icon: "minecraft:zombie_head"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "2D160E61D3C1710B", type: "kill", entity: "minecraft:zombie", value: 30L }
+]
+rewards: [
+{ id: "1B2A2D5C1A2DBB7D", team_reward: true, type: "item", item: "minecraft:iron_ingot", count: 12 }
+{ id: "2DEECC77DE8823EA", team_reward: true, type: "xp", xp: 150 }
+]
+}
+{
+id: "0B0A6E818893A161"
+title: "Osso duro"
+x: 2.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Leve escudo"
+description: [
+"Eles erram menos do que você lembra."
+]
+icon: "minecraft:bone"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "49D92E70B03B218A", type: "kill", entity: "minecraft:skeleton", value: 25L }
+]
+rewards: [
+{ id: "2C6BF6ED943E5C3A", team_reward: true, type: "item", item: "minecraft:arrow", count: 48 }
+{ id: "78945CCF5073B18E", team_reward: true, type: "xp", xp: 150 }
+]
+}
+{
+id: "6F00E1674779E1C1"
+title: "Pavor"
+x: 4.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Oito patas, vinte vezes"
+description: [
+"Aranha normal conta. Se você tem fobia, passe para um amigo."
+]
+icon: "minecraft:spider_eye"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "2A1375432C63930D", type: "kill", entity: "minecraft:spider", value: 20L }
+]
+rewards: [
+{ id: "1798A4149BB4271A", team_reward: true, type: "item", item: "minecraft:string", count: 24 }
+{ id: "0E8CCE27A7A66ECE", team_reward: true, type: "item", item: "minecraft:slime_ball", count: 4 }
+{ id: "03BC41F94AD92EA2", team_reward: true, type: "xp", xp: 150 }
+]
+}
+{
+id: "44C77F2B21785069"
+title: "Desarmamento"
+x: 6.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Antes que ele desarme você"
+description: [
+"Bata e recue, bata e recue. Escudo também segura a explosão."
+]
+icon: "minecraft:creeper_head"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "4DCC981DC60DA2DE", type: "kill", entity: "minecraft:creeper", value: 12L }
+]
+rewards: [
+{ id: "4345F3F62FFE8768", team_reward: true, type: "item", item: "minecraft:gunpowder", count: 16 }
+{ id: "4DB59400A929DAB3", team_reward: true, type: "xp", xp: 200 }
+]
+}
+{
+id: "5B402C61B46A124B"
+title: "Não olhe"
+x: 8.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Dez Endermen"
+description: [
+"Fique embaixo de um teto de dois blocos. Ele tem três."
+]
+icon: "minecraft:ender_pearl"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "438E3BFE5BBA7470", type: "kill", entity: "minecraft:enderman", value: 10L }
+]
+rewards: [
+{ id: "33323783AE9E92F2", team_reward: true, type: "item", item: "minecraft:ender_pearl", count: 6 }
+{ id: "395CA0FA36DA2B90", team_reward: true, type: "xp", xp: 250 }
+]
+}
+{
+id: "1521D0EB1B59B33C"
+title: "Bombeiro"
+x: 10.0d
+y: -1.2d
+shape: "octagon"
+size: 1.2d
+subtitle: "Blaze no cardápio"
+description: [
+"Bola de neve machuca blaze. Leve umas pilhas."
+]
+icon: "minecraft:blaze_powder"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "73B17BAA8C5413DB", type: "kill", entity: "minecraft:blaze", value: 15L }
+]
+rewards: [
+{ id: "37F810CB4DE1CC1F", team_reward: true, type: "item", item: "minecraft:quartz", count: 24 }
+{ id: "1C2E13ACB53F890E", team_reward: true, type: "item", item: "minecraft:glowstone_dust", count: 12 }
+{ id: "20D6EE9BFBD82C0F", team_reward: true, type: "xp", xp: 300 }
+]
+}
+{
+id: "4BEC8138E54AED9E"
+title: "Merenda"
+x: 0.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "A escola da vila ligou"
+description: [
+"Pão, simples assim. Uma plantação média resolve."
+]
+icon: "minecraft:bread"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "2E35EAD54F780824", type: "item", item: "minecraft:bread", count: 48L, consume_items: true }
+]
+rewards: [
+{ id: "563AADBB3F51AEBE", team_reward: true, type: "item", item: "minecraft:emerald", count: 4 }
+{ id: "00C7CFECA5AF83DD", team_reward: true, type: "xp", xp: 100 }
+]
+}
+{
+id: "4EE5F0A884953700"
+title: "Empreiteira"
+x: 2.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "Eles nunca dizem para quê"
+description: [
+"Finalmente um uso para aquela gaveta."
+]
+icon: "minecraft:cobblestone"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "5BD5053B899C57DF", type: "item", item: "minecraft:cobblestone", count: 512L, consume_items: true }
+]
+rewards: [
+{ id: "244C810CB75D4785", team_reward: true, type: "item", item: "minecraft:coal", count: 24 }
+{ id: "428E99769E8061E7", team_reward: true, type: "xp", xp: 100 }
+]
+}
+{
+id: "151A53BBEDE3F3F3"
+title: "Madeireira"
+x: 4.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "De qualquer carvalho"
+description: [
+"Carvalho comum. O machado derruba a árvore inteira, então é rápido."
+]
+icon: "minecraft:oak_log"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "37A2DA2322DEC64D", type: "item", item: "minecraft:oak_log", count: 96L, consume_items: true }
+]
+rewards: [
+{ id: "787DF7576F83BA45", team_reward: true, type: "item", item: "minecraft:iron_ingot", count: 8 }
+{ id: "2C7DF53614FCE1A7", team_reward: true, type: "xp", xp: 100 }
+]
+}
+{
+id: "79AE7F5650A7E10A"
+title: "Feira"
+x: 6.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "Cenoura e batata"
+description: [
+"Direto da terra. Colha com o botão direito."
+]
+icon: "minecraft:carrot"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "37DD02B96E801C1F", type: "item", item: "minecraft:carrot", count: 64L, consume_items: true }
+{ id: "59F51900DE1FF429", type: "item", item: "minecraft:potato", count: 64L, consume_items: true }
+]
+rewards: [
+{ id: "6402BD44885575D3", team_reward: true, type: "item", item: "minecraft:emerald", count: 5 }
+{ id: "706FCEE877E70431", team_reward: true, type: "xp", xp: 120 }
+]
+}
+{
+id: "0E75189E060DC2A8"
+title: "Metalúrgica"
+x: 8.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "A prensa que se vire"
+description: [
+"Chapa de ferro do Create. Monte uma linha e esqueça ela ligada."
+]
+icon: "create:iron_sheet"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "2C5F0CAA296C17CB", type: "item", item: "create:iron_sheet", count: 48L, consume_items: true }
+]
+rewards: [
+{ id: "2211BA592D887F2B", team_reward: true, type: "item", item: "minecraft:redstone", count: 32 }
+{ id: "3DB60787B99A752C", team_reward: true, type: "item", item: "minecraft:gold_ingot", count: 6 }
+{ id: "625204F6EA75C60A", team_reward: true, type: "xp", xp: 200 }
+]
+}
+{
+id: "2768C9D6E578A6B9"
+title: "Informática"
+x: 10.0d
+y: 3.6d
+shape: "octagon"
+size: 1.2d
+subtitle: "Processador de lógica"
+description: [
+"Com autocraft, este contrato é dinheiro parado."
+]
+icon: "ae2:logic_processor"
+can_repeat: true
+repeat_cooldown: 72000
+tasks: [
+{ id: "0B27EC7E8D1D5E49", type: "item", item: "ae2:logic_processor", count: 16L, consume_items: true }
+]
+rewards: [
+{ id: "01B506DF57F6DEFE", team_reward: true, type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "12E47F8484985DD4", team_reward: true, type: "xp", xp: 300 }
+]
+}
+]
+subtitle: ["Trabalho que volta todo dia", "Um prêmio por time, a cada 20 horas"]
+title: "Contratos"
+}

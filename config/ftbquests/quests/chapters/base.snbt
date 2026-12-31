@@ -1,0 +1,458 @@
+{
+autofocus_id: "75294897CD7AC358"
+default_quest_shape: ""
+filename: "base"
+group: "0FB16CC3229F4740"
+icon: "minecraft:chest"
+id: "4AE662172FD450BB"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/guardar.png", order: -1, rotation: 0.0d, width: 2.8000d, x: 3.0d, y: -5.9d }
+{ height: 0.9d, image: "engrenagem:textures/quests/costas.png", order: -1, rotation: 0.0d, width: 3.9000d, x: 4.0d, y: 2.0d }
+{ height: 0.9d, image: "engrenagem:textures/quests/conforto.png", order: -1, rotation: 0.0d, width: 3.1333d, x: 3.0d, y: 8.0d }
+]
+order_index: 5
+quest_links: [
+
+]
+quests: [
+{
+id: "4D74B78BB059B459"
+title: "Arrumar com um clique"
+x: 0.0d
+y: -3.0d
+shape: "diamond"
+size: 0.9d
+subtitle: "O botão do meio do mouse é mágico"
+description: [
+"[\"\", \"Dentro de qualquer inventário, clique com o \", {\"text\": \"botão do meio\", \"color\": \"yellow\"}, \" e ele se arruma sozinho.\"]"
+""
+"Com o baú aberto aparecem também botões para mandar tudo para lá, ou só o que o baú já tem."
+"[\"\", \"Segurar \", {\"keybind\": \"key.sneak\", \"color\": \"green\"}, \" e arrastar o mouse move várias pilhas de uma vez.\"]"
+]
+icon: "minecraft:hopper"
+optional: true
+tasks: [
+{ id: "0D7A656BEB2951F2", type: "checkmark", title: "Arrumei a bagunça" }
+]
+rewards: [
+{ id: "0A2E4BA5C6CF8D23", type: "item", item: "minecraft:chest", count: 2 }
+]
+}
+{
+id: "75294897CD7AC358"
+title: "O baú que cresce"
+x: 2.0d
+y: -3.0d
+subtitle: "Sem esvaziar, sem trocar de lugar"
+description: [
+"[\"\", \"Agachado, clique com \", {\"translate\": \"item.ironchests.copper_chest_upgrade\", \"color\": \"gold\"}, \" em um baú que já está no chão. Ele vira um baú de cobre \", {\"text\": \"com tudo dentro\", \"color\": \"yellow\"}, \".\"]"
+""
+"Erro clássico: tentar no baú duplo. Separe em dois e faça uma metade de cada vez."
+]
+icon: "ironchests:copper_chest"
+tasks: [
+{ id: "65B2DC58021BA356", type: "item", item: "ironchests:copper_chest_upgrade" }
+]
+rewards: [
+{ id: "0056E0AB643A62E6", type: "item", item: "ironchests:blank_chest_upgrade", count: 2 }
+{ id: "21D2CC8761DCC451", type: "xp", xp: 50 }
+]
+}
+{
+id: "6D4B6923E5FEF6E6"
+title: "Baú de ferro"
+x: 4.0d
+y: -3.0d
+subtitle: "E depois ouro, diamante..."
+description: [
+"Os níveis vão em ordem: cobre, ferro, ouro, diamante. Cada upgrade serve no nível anterior."
+""
+"Depois do diamante tem o de cristal, que mostra o que está dentro, e o de obsidiana, que aguenta explosão. Creeper não gosta desse."
+]
+icon: "ironchests:iron_chest"
+dependencies: ["75294897CD7AC358"]
+tasks: [
+{ id: "33BF8EA20E943856", type: "item", item: "ironchests:iron_chest_upgrade" }
+]
+rewards: [
+{ id: "2DA6D1597886B14F", type: "item", item: "minecraft:iron_ingot", count: 8 }
+{ id: "6EE3247F8CE19451", type: "xp", xp: 80 }
+]
+}
+{
+id: "2D7BCA70A1767F26"
+title: "Baú de gente rica"
+x: 6.0d
+y: -3.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Dois diamantes e seis ouros por upgrade. Parece caro, até você ver o tamanho."
+]
+icon: "ironchests:diamond_chest"
+dependencies: ["6D4B6923E5FEF6E6"]
+optional: true
+tasks: [
+{ id: "1E07F2A71BCAF54A", type: "item", item: "ironchests:diamond_chest_upgrade" }
+]
+rewards: [
+{ id: "593EF3DBEB404139", type: "item", item: "minecraft:diamond" }
+{ id: "7E62BB5D7D8D5E3F", type: "xp", xp: 120 }
+]
+}
+{
+id: "7547E7EE1A1ADE6D"
+title: "Leva o baú inteiro"
+x: 2.0d
+y: -4.5d
+shape: "diamond"
+size: 0.9d
+subtitle: "Cheio mesmo"
+description: [
+"[\"\", \"Com as \", {\"text\": \"duas mãos vazias\", \"color\": \"yellow\"}, \", agache e clique com o direito em um baú. Você carrega ele no braço, com tudo dentro.\"]"
+""
+"Também funciona com animal e com aldeão. Aquele aldeão que não quer andar? Pronto."
+"Mob que ataca e outro jogador não dá. Nós pensamos nisso."
+]
+icon: "minecraft:chest_minecart"
+dependencies: ["75294897CD7AC358"]
+optional: true
+tasks: [
+{ id: "4B8BF0E386D162EC", type: "checkmark", title: "Fiz a mudança" }
+]
+rewards: [
+{ id: "0480E47E3AD9D812", type: "xp", xp: 30 }
+]
+}
+{
+id: "087864C9B6F5EE9B"
+title: "Gavetas"
+x: 2.0d
+y: -1.3d
+subtitle: "Pedra tem lugar, e não é no baú"
+description: [
+"[\"\", \"Uma gaveta guarda \", {\"text\": \"muito de uma coisa só\", \"color\": \"yellow\"}, \". Perfeita para pedra, minério, trigo e tudo que você tem demais.\"]"
+""
+"Botão direito guarda a pilha da mão. Clicar duas vezes guarda tudo que você tem daquele item."
+"Botão esquerdo tira um. Agachado, tira a pilha."
+]
+icon: "storagedrawers:oak_full_drawers_1"
+dependencies: ["4D74B78BB059B459"]
+tasks: [
+{ id: "2B92C1C37D1ABD39", type: "advancement", advancement: "ajustes:quests/tem_58b6349efb", criterion: "", title: "Faça uma gaveta", icon: "storagedrawers:oak_full_drawers_1" }
+]
+rewards: [
+{ id: "626B8034CF7BC4C0", type: "item", item: "storagedrawers:upgrade_template", count: 2 }
+{ id: "0E3D65CAF7D0FB4B", type: "xp", xp: 50 }
+]
+}
+{
+id: "3DF8A182D2E69299"
+title: "Gaveta turbinada"
+x: 4.0d
+y: -1.3d
+description: [
+"Clique com o direito em uma gaveta segurando o upgrade e a capacidade multiplica."
+"O de cobre é baratinho. Vários upgrades na mesma gaveta somam."
+""
+"[\"\", \"Quer jogar fora o que sobra? O upgrade de vazio, \", {\"translate\": \"item.storagedrawers.void_upgrade\", \"color\": \"gold\"}, \", some com o excesso em vez de travar a fila.\"]"
+]
+icon: "storagedrawers:copper_storage_upgrade"
+dependencies: ["087864C9B6F5EE9B"]
+tasks: [
+{ id: "2F8FEFE02D3F2533", type: "item", item: "storagedrawers:copper_storage_upgrade" }
+]
+rewards: [
+{ id: "1A2381476F80E466", type: "item", item: "storagedrawers:upgrade_template", count: 2 }
+{ id: "68600C7C2FC98B85", type: "xp", xp: 50 }
+]
+}
+{
+id: "6878B0B820FC94F2"
+title: "Gaveta que faz conta"
+x: 6.0d
+y: -0.3d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Coloque pepitas, lingotes ou blocos do mesmo metal: ela junta e separa sozinha."
+"Tire o que precisar na hora, sem passar na bancada."
+]
+icon: "storagedrawers:compacting_drawers_3"
+dependencies: ["3DF8A182D2E69299"]
+optional: true
+tasks: [
+{ id: "3B6BEECA077BA357", type: "item", item: "storagedrawers:compacting_drawers_3" }
+]
+rewards: [
+{ id: "354A560B35879600", type: "xp", xp: 100 }
+]
+}
+{
+id: "7020F32850E9353C"
+title: "Controlador de gavetas"
+x: 6.0d
+y: -1.8d
+subtitle: "Joga tudo nele e ele se vira"
+description: [
+"Encoste gavetas umas nas outras e o controlador em qualquer uma delas. Clicar nele guarda cada item na gaveta certa."
+""
+"[\"\", \"Mais tarde o AE2 lê todas de uma vez por aqui. Veja em \", {\"text\": \"Applied Energistics\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"504FF110FF504B0C\"}}, \".\"]"
+]
+icon: "storagedrawers:controller"
+dependencies: ["3DF8A182D2E69299"]
+tasks: [
+{ id: "2FE7B8FCB4AFB2EA", type: "item", item: "storagedrawers:controller" }
+]
+rewards: [
+{ id: "53F106C7C392EA2C", type: "item", item: "storagedrawers:upgrade_template", count: 4 }
+{ id: "2E68E879005D0474", type: "xp", xp: 120 }
+]
+}
+{
+id: "1DA3EF8902A2C378"
+title: "Mochila maior"
+x: 2.0d
+y: 4.2d
+subtitle: "45 espaços e 3 melhorias"
+description: [
+"[\"\", \"Na bancada de ferraria, nesta ordem: couro, mochila e \", {\"translate\": \"item.travelersbackpack.iron_tier_upgrade\", \"color\": \"gold\"}, \". O que está dentro fica.\"]"
+""
+"Depois vêm ouro (63), diamante (81) e netherite (99). A de diamante carrega mais que um baú duplo inteiro."
+]
+icon: "travelersbackpack:iron_tier_upgrade"
+tasks: [
+{ id: "4F576DEE45BE2AD8", type: "item", item: "travelersbackpack:iron_tier_upgrade" }
+]
+rewards: [
+{ id: "35A5A91AC733DCBD", type: "item", item: "travelersbackpack:blank_upgrade", count: 2 }
+{ id: "66C32C307B332E8C", type: "xp", xp: 80 }
+]
+}
+{
+id: "7DC17D599D895878"
+title: "Ímã"
+x: 4.0d
+y: 4.2d
+subtitle: "Nunca mais corra atrás de item"
+description: [
+"Puxa o que está no chão em volta direto para a mochila. Coloque em um dos espaços de melhoria, na lateral da tela dela."
+""
+"[\"\", \"Tem também \", {\"translate\": \"item.travelersbackpack.pickup_upgrade\", \"color\": \"gold\"}, \", que guarda na mochila o que você pega andando.\"]"
+]
+icon: "travelersbackpack:magnet_upgrade"
+dependencies: ["1DA3EF8902A2C378"]
+tasks: [
+{ id: "24DA6287E09D3452", type: "item", item: "travelersbackpack:magnet_upgrade" }
+]
+rewards: [
+{ id: "66BDC736468D972D", type: "item", item: "minecraft:ender_pearl", count: 2 }
+{ id: "65C8D15EE437C143", type: "xp", xp: 80 }
+]
+}
+{
+id: "54A1223669F0BC6F"
+title: "Marmita automática"
+x: 6.0d
+y: 3.4d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Deixe comida na mochila e ela alimenta você sozinha. Sua mãe aprovaria."
+]
+icon: "travelersbackpack:feeding_upgrade"
+dependencies: ["7DC17D599D895878"]
+optional: true
+tasks: [
+{ id: "430F2360D1D24F43", type: "item", item: "travelersbackpack:feeding_upgrade" }
+]
+rewards: [
+{ id: "64F8F23BB08C462B", type: "item", item: "minecraft:golden_carrot", count: 16 }
+{ id: "16F796A4E7049BF4", type: "xp", xp: 80 }
+]
+}
+{
+id: "37DC9822FCD918DC"
+title: "Oficina portátil"
+x: 6.0d
+y: 5.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Uma bancada dentro da mochila. Existem também as versões de fornalha, bigorna e cortador de pedra."
+]
+icon: "travelersbackpack:crafting_upgrade"
+dependencies: ["7DC17D599D895878"]
+optional: true
+tasks: [
+{ id: "568B807EE54C9E24", type: "item", item: "travelersbackpack:crafting_upgrade" }
+]
+rewards: [
+{ id: "16176A4935409688", type: "item", item: "travelersbackpack:blank_upgrade" }
+{ id: "33B8A9BE6AD39CBF", type: "xp", xp: 60 }
+]
+}
+{
+id: "78C999058DABE1AC"
+title: "Mochila com poder"
+x: 2.0d
+y: 5.9d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Escolha o bicho"
+description: [
+"Algumas mochilas dão um poder enquanto estão vestidas:"
+"[\"\", \"* \", {\"text\": \"Aranha:\", \"color\": \"yellow\"}, \" sobe parede.\"]"
+"[\"\", \"* \", {\"text\": \"Blaze:\", \"color\": \"yellow\"}, \" sem dano de queda.\"]"
+"[\"\", \"* \", {\"text\": \"Morcego:\", \"color\": \"yellow\"}, \" visão noturna.\"]"
+"[\"\", \"* \", {\"text\": \"Lula:\", \"color\": \"yellow\"}, \" respira na água.\"]"
+"[\"\", \"* \", {\"text\": \"Ghast:\", \"color\": \"yellow\"}, \" ghast não ataca primeiro.\"]"
+""
+"No EMI, segure Shift em cima de uma mochila para ler o poder dela."
+]
+icon: "travelersbackpack:spider"
+dependencies: ["1DA3EF8902A2C378"]
+optional: true
+tasks: [
+{ id: "632C0624847BA48F", type: "advancement", advancement: "ajustes:quests/tem_2deb8296ea", criterion: "", title: "Tenha uma mochila com poder", icon: "travelersbackpack:spider" }
+]
+rewards: [
+{ id: "5C462F807E021BF1", type: "item", item: "travelersbackpack:blank_upgrade", count: 2 }
+{ id: "664D3ADE6EEADA78", type: "xp", xp: 120 }
+]
+}
+{
+id: "650EF0D6C8303691"
+title: "Mudança nas costas"
+x: 4.0d
+y: 5.9d
+shape: "rsquare"
+size: 0.9d
+description: [
+"81 espaços e 5 melhorias. A essa altura a mochila é a base e você é o acessório."
+]
+icon: "travelersbackpack:diamond_tier_upgrade"
+dependencies: ["1DA3EF8902A2C378"]
+optional: true
+tasks: [
+{ id: "60953B17AB17421B", type: "item", item: "travelersbackpack:diamond_tier_upgrade" }
+]
+rewards: [
+{ id: "5C637C346C25F305", type: "xp", xp: 200 }
+]
+}
+{
+id: "25FC953FF434D183"
+title: "O veio inteiro de uma vez"
+x: 2.0d
+y: 10.2d
+subtitle: "Um encantamento, um clique, 50 blocos"
+description: [
+"Vein Mining é um encantamento de um nível só. Sai na mesa, em livro e em baú."
+"Com ele na ferramenta, quebrar um minério leva o veio todo."
+""
+"[\"\", \"Erro clássico: minerar agachado. Agachado ele \", {\"text\": \"desliga\", \"color\": \"yellow\"}, \" e quebra um bloco só.\"]"
+]
+icon: "minecraft:iron_pickaxe"
+tasks: [
+{ id: "07BD09073815BB7A", type: "advancement", advancement: "ajustes:quests/veio", criterion: "", title: "Tenha o encantamento Vein Mining", icon: "minecraft:enchanted_book" }
+]
+rewards: [
+{ id: "19F1B6434A160563", type: "item", item: "minecraft:lapis_lazuli", count: 12 }
+{ id: "0955DC5353254403", type: "xp", xp: 80 }
+]
+}
+{
+id: "021BA8A44BE8686E"
+title: "Jogar em time"
+x: 0.0d
+y: 10.2d
+shape: "diamond"
+size: 0.9d
+subtitle: "Um faz, todo mundo avança"
+description: [
+"[\"\", \"Um de vocês digita no chat \", {\"text\": \"/ftbteams party create\", \"color\": \"yellow\"}, \" e um nome.\"]"
+"[\"\", \"Depois \", {\"text\": \"/ftbteams party invite\", \"color\": \"yellow\"}, \" e o nick do amigo. O chat dele mostra o convite para aceitar.\"]"
+""
+"[\"\", \"O progresso das quests se junta, e \", {\"text\": \"cada um pega o próprio prêmio\", \"color\": \"yellow\"}, \".\"]"
+"Quem sair do time volta ao progresso que tinha antes."
+]
+icon: "minecraft:white_banner"
+optional: true
+tasks: [
+{ id: "1CC656367256389A", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "5E89132B1B83E2DC", type: "item", item: "minecraft:cake" }
+]
+}
+{
+id: "57366B51EB2550A3"
+title: "Waystone em casa"
+x: 4.0d
+y: 10.2d
+subtitle: "Voltar para a base custa 1 nível"
+description: [
+"Faça uma para a base e outra para levar na mochila. Achou lugar bom? Planta a pedra e volta quando quiser."
+""
+"A distância não muda o preço. É 1 nível para o vizinho ou para o outro lado do mapa."
+]
+icon: "fwaystones:stone_brick_waystone"
+dependencies: ["25FC953FF434D183"]
+tasks: [
+{ id: "362D4BF663612C46", type: "advancement", advancement: "ajustes:quests/tem_c75371ad1e", criterion: "", title: "Faça uma waystone", icon: "fwaystones:stone_brick_waystone" }
+]
+rewards: [
+{ id: "1A9B096BE2CE8B5F", type: "item", item: "minecraft:ender_pearl", count: 4 }
+{ id: "6A20EA5ECA11F651", type: "xp", xp: 80 }
+]
+}
+{
+id: "1D812A76924094DD"
+title: "Saída de emergência"
+x: 6.0d
+y: 9.4d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Quando a dungeon deu errado"
+description: [
+"[\"\", \"Guarda uma waystone e leva você até ela \", {\"text\": \"de graça\", \"color\": \"yellow\"}, \", uma vez. Clique com ele na waystone para marcar.\"]"
+""
+"Deixe um sempre na mochila. Você vai lembrar deste conselho com 2 corações."
+]
+icon: "fwaystones:local_void"
+dependencies: ["57366B51EB2550A3"]
+optional: true
+tasks: [
+{ id: "24B7B8C308D81177", type: "item", item: "fwaystones:local_void" }
+]
+rewards: [
+{ id: "2ADE04F3D7C65322", type: "item", item: "minecraft:blaze_powder", count: 4 }
+{ id: "088524AD2B7F61D6", type: "xp", xp: 80 }
+]
+}
+{
+id: "480BECD452B68C60"
+title: "Dormir de dia"
+x: 6.0d
+y: 11.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"A rede pula o \", {\"text\": \"dia\", \"color\": \"yellow\"}, \" e chega na noite. Serve para quem quer caçar mob sem esperar.\"]"
+"[\"\", \"Ela pendura entre duas \", {\"translate\": \"block.comforts.rope_and_nail\", \"color\": \"gold\"}, \".\"]"
+]
+icon: "comforts:hammock_white"
+dependencies: ["57366B51EB2550A3"]
+optional: true
+tasks: [
+{ id: "7FFC7F48A0A829E3", type: "advancement", advancement: "ajustes:quests/tem_648a22f00f", criterion: "", title: "Faça uma rede", icon: "comforts:hammock_white" }
+]
+rewards: [
+{ id: "378AF8B8A0265D2D", type: "xp", xp: 50 }
+]
+}
+]
+subtitle: ["Onde enfiar tudo isso, e como parar de sofrer à toa"]
+title: "Armazenamento e conforto"
+}

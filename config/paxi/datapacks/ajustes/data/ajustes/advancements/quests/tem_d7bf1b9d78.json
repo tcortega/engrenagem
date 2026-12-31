@@ -1,0 +1,20 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "ae2:1k_crafting_storage",
+       "ae2:4k_crafting_storage",
+       "ae2:16k_crafting_storage",
+       "ae2:64k_crafting_storage",
+       "ae2:256k_crafting_storage"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

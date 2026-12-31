@@ -1,0 +1,14 @@
+{
+icon: "minecraft:bundle"
+id: "58C265E95BC19771"
+loot_size: 1
+order_index: 6
+rewards: [
+{ item: "ae2:engineering_processor", count: 16 }
+{ item: "techreborn:advanced_circuit", count: 12 }
+{ item: "powah:crystal_niotic", count: 4 }
+{ item: "create:precision_mechanism", count: 6 }
+]
+title: "Escolha um: a base agradece"
+use_title: true
+}

@@ -1,0 +1,169 @@
+titulo = "&62. &fA primeira máquina"
+icone = "create:water_wheel"
+foco = "energia"
+sub = ["Parar de fazer tudo na mão"]
+
+[[faixa]]
+arquivo = "ato2"
+texto = "Ato 2: Ligar a primeira máquina"
+pos = [5.25, -3.4]
+altura = 1
+
+[[quest]]
+id = "escolha"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Três caminhos"
+sub = "Todos chegam no mesmo lugar"
+icone = "minecraft:compass"
+texto = """
+* [[create|Create]]: engrenagem, água e esteira. Bonito, barato e viciante.
+* [[techreborn|Tech Reborn]]: máquinas de caixa com cabo. Direto ao ponto.
+* [[powah|Powah]]: só energia, e muita. Combina com qualquer um dos dois.
+
+A energia dos três é compatível, então não existe escolha errada. Em grupo, cada um pega um caminho e todo mundo sai ganhando.
+"""
+tarefas = ["ok:Já sei qual é o meu"]
+premios = ["minecraft:redstone*16", "minecraft:clay_ball*8", "minecraft:andesite*32"]
+depois = ["ato1/marco"]
+
+[[quest]]
+id = "giro"
+pos = [2.5, -2]
+titulo = "Caminho do giro"
+sub = "Create"
+icone = "create:water_wheel"
+texto = """
+Faça uma roda de água e coloque água correndo nela. Pronto, tudo que estiver ligado nela gira.
+
+O passo a passo está na aba [[create/roda|Create]].
+"""
+tarefas = ["create:water_wheel", "create:shaft*8"]
+premios = ["create:andesite_alloy*12", "xp:80"]
+depois = ["escolha"]
+
+[[quest]]
+id = "carvao"
+pos = [2.5, 0]
+titulo = "Caminho do cabo"
+sub = "Tech Reborn"
+icone = "techreborn:solid_fuel_generator"
+texto = """
+Seringueira, ferro refinado, circuito e gerador. Dá um pouco de trabalho, e depois disso **toda** máquina fica fácil.
+
+Comece pela borracha, na aba [[techreborn/treetap|Tech Reborn]].
+"""
+tarefas = ["techreborn:solid_fuel_generator"]
+premios = ["minecraft:coal*32", "xp:80"]
+depois = ["escolha"]
+
+[[quest]]
+id = "fornalha"
+pos = [2.5, 2]
+titulo = "Caminho da força bruta"
+sub = "Powah"
+icone = "powah:furnator_starter"
+texto = """
+O jeito mais rápido de ter energia. Argila, carvão, um balde de lava e pouco mais.
+
+Comece pela pasta, na aba [[powah/pasta|Powah]].
+"""
+tarefas = ["powah:furnator_starter"]
+premios = ["minecraft:coal*32", "xp:80"]
+depois = ["escolha"]
+
+[[quest]]
+id = "energia"
+pos = [5, 0]
+titulo = "Energia no bolso"
+sub = "Gerar é fácil. Guardar é que é esperto"
+icone = "powah:energy_cell_starter"
+texto = """
+Sem bateria, o que o gerador faz sem ninguém usar é perdido.
+
+Qualquer uma serve. A célula do Powah é a mais barata para começar.
+Se o seu caminho é o Create, o Alternator transforma giro em energia: [[create/energia|veja aqui]].
+"""
+tarefas = ["tem:powah:energy_cell_starter,powah:energy_cell_basic,powah:energy_cell_hardened,powah:energy_cell_blazing,powah:energy_cell_niotic,powah:energy_cell_spirited,techreborn:low_voltage_su,techreborn:medium_voltage_su,techreborn:high_voltage_su,createaddition:modular_accumulator|Tenha uma bateria|powah:energy_cell_starter"]
+premios = ["minecraft:redstone*32", "xp:120"]
+depois = ["giro", "carvao", "fornalha"]
+qualquer = true
+
+[[quest]]
+id = "dobrar"
+pos = [7.5, 0]
+titulo = "Minério rende mais"
+sub = "Fornalha pura é para amador"
+icone = "techreborn:grinder"
+texto = """
+Moer antes de assar rende mais lingote por minério.
+
+* **Tech Reborn:** o Grinder. Pequeno e simples.
+* **Create:** as Rodas de Trituração. Grandes, barulhentas e lindas.
+
+Minere com Toque Suave quando for usar o Grinder: o **bloco** de minério rende mais.
+"""
+tarefas = ["tem:techreborn:grinder,create:crushing_wheel,techreborn:industrial_grinder|Tenha um moedor de minério|techreborn:grinder"]
+premios = ["minecraft:raw_iron*24", "minecraft:raw_gold*12", "xp:120"]
+depois = ["energia"]
+
+[[quest]]
+id = "estoque"
+pos = [5, -2]
+titulo = "Lugar para tudo"
+icone = "storagedrawers:controller"
+texto = """
+Máquina que funciona faz MUITO item. Resolva isso agora, antes da crise dos vinte baús sem nome.
+
+Aba [[base/controle|Armazenamento]].
+"""
+tarefas = ["storagedrawers:controller"]
+premios = ["storagedrawers:upgrade_template*4", "xp:80"]
+depois = ["energia"]
+
+[[quest]]
+id = "liga"
+pos = [7.5, 2]
+titulo = "Misturar metal"
+sub = "Bronze ou latão"
+icone = "create:brass_ingot"
+texto = """
+* **Bronze:** cobre com estanho, no Alloy Smelter.
+* **Latão:** cobre com zinco, no Mixer do Create com fogo embaixo.
+
+Ligas abrem o segundo nível dos dois mods.
+"""
+tarefas = ["tem:create:brass_ingot*8,techreborn:bronze_ingot*8,techreborn:brass_ingot*8|Tenha 8 de bronze ou latão|create:brass_ingot"]
+premios = ["minecraft:copper_ingot*24", "xp:100"]
+depois = ["energia"]
+
+[[quest]]
+id = "encantar"
+pos = [7.5, -2]
+titulo = "Mesa de encantamento"
+sub = "Ela mudou. Bastante"
+icone = "minecraft:enchanting_table"
+texto = """
+A mesa daqui passa do nível 30 e vai até o 100, dependendo das estantes em volta.
+
+Para já, 15 estantes comuns resolvem. O resto está em [[encantar|Encantamentos]].
+"""
+tarefas = ["minecraft:enchanting_table"]
+premios = ["minecraft:lapis_lazuli*16", "minecraft:book*6", "xp:100"]
+depois = ["estoque"]
+
+[[quest]]
+id = "marco"
+tipo = "marco"
+pos = [10.5, 0]
+titulo = "Tem luz!"
+sub = "Fim do Ato 2"
+icone = "minecraft:redstone_lamp"
+texto = """
+Energia guardada, minério moído, metal misturado. A base trabalha e você aproveita.
+
+Agora dá para ficar forte de verdade. O [[ato3|Ato 3]] é a parte do soco.
+"""
+tarefas = ["minecraft:iron_block*8", "minecraft:gold_ingot*16"]
+premios = ["escolha:marco2", "caixa:ato2", "xp:300"]
+depois = ["dobrar", "liga", "encantar"]

@@ -1,0 +1,18 @@
+{
+icon: "minecraft:chest"
+id: "6C67AE28ADA89004"
+loot_size: 3
+order_index: 5
+rewards: [
+{ item: "minecraft:diamond", count: 8, weight: 3.0f }
+{ item: "minecraft:quartz", count: 48, weight: 4.0f }
+{ item: "minecraft:blaze_rod", count: 12, weight: 3.0f }
+{ item: "zenith:uncommon_material", count: 12, weight: 3.0f }
+{ item: "zenith:gem_dust", count: 12, weight: 3.0f }
+{ item: "minecraft:ender_pearl", count: 12, weight: 3.0f }
+{ item: "minecraft:golden_apple", count: 4, weight: 3.0f }
+{ item: "minecraft:netherite_scrap", count: 2, weight: 1.0f }
+]
+title: "Caixa do Ato 3"
+use_title: true
+}

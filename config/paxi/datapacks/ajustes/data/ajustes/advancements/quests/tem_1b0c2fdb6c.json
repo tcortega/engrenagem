@@ -1,0 +1,21 @@
+{
+ "criteria": {
+  "n8": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "create:brass_ingot",
+       "techreborn:bronze_ingot",
+       "techreborn:brass_ingot"
+      ],
+      "count": {
+       "min": 8
+      }
+     }
+    ]
+   }
+  }
+ }
+}

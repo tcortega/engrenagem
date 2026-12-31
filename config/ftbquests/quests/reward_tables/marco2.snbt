@@ -1,0 +1,14 @@
+{
+icon: "minecraft:bundle"
+id: "0B045616C7ED1850"
+loot_size: 1
+order_index: 2
+rewards: [
+{ item: "create:brass_ingot", count: 16 }
+{ item: "techreborn:electronic_circuit", count: 8 }
+{ item: "powah:capacitor_basic", count: 16 }
+{ item: "storagedrawers:upgrade_template", count: 16 }
+]
+title: "Escolha um: empurrão na base"
+use_title: true
+}

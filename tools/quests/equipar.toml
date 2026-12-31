@@ -1,0 +1,246 @@
+titulo = "Equipamento"
+icone = "minecraft:netherite_chestplate"
+foco = "gema"
+sub = ["Quatro jeitos de deixar uma espada absurda, e eles se somam"]
+
+[[faixa]]
+arquivo = "raridade"
+texto = "Raridade e gemas"
+pos = [4.0, -2.4]
+altura = 0.9
+
+[[faixa]]
+arquivo = "enfeites"
+texto = "Qualidade, trims e acessórios"
+pos = [3.0, 4.2]
+altura = 0.9
+
+[[quest]]
+id = "afixo"
+antigo = "aventura/afixo"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Cada cor é uma raridade"
+sub = "Comum, incomum, raro, épico, mítico"
+icone = "zenith:gem_dust"
+texto = """
+O nome colorido vem com **bônus**: dano extra, vida roubada, mineração em área e muito mais.
+
+Quem dá isso: alguns mobs, baús de estrutura e chefes errantes. O Nether solta raridades melhores que a superfície, e o End melhores que o Nether.
+"""
+tarefas = ["feito:raridade|Tenha um item com raridade|minecraft:golden_sword"]
+premios = ["zenith:common_material*4", "xp:100"]
+
+[[quest]]
+id = "salvar"
+pos = [2, 0]
+titulo = "Desmanche"
+sub = "Não venda, não jogue fora"
+icone = "zenith:salvaging_table"
+texto = """
+Item com raridade vira material daquela raridade. Gema vira [zenith:gem_dust|pó].
+
+Para a mesa você precisa do primeiro pó: jogue uma gema ruim no chão e deixe uma **bigorna cair em cima**.
+
+Item sem raridade não entra. Ter um nome bonito, ou uma qualidade, não é raridade.
+"""
+tarefas = ["zenith:salvaging_table", "zenith:gem_dust*4"]
+premios = ["zenith:common_material*8", "xp:150"]
+depois = ["afixo"]
+
+[[quest]]
+id = "gema"
+antigo = "aventura/gema"
+pos = [4, -1]
+titulo = "Lapidar gemas"
+sub = "Duas iguais viram uma melhor"
+icone = "zenith:gem_cutting_table"
+texto = """
+Duas gemas **do mesmo tipo e do mesmo nível**, mais pó e material de raridade, dão uma do nível acima.
+
+A ordem é: rachada, lascada, defeituosa, normal, impecável e **perfeita**.
+Escolha uma ou duas gemas e invista nelas. As outras viram pó.
+"""
+tarefas = ["zenith:gem_cutting_table"]
+premios = ["zenith:gem_dust*8", "xp:150"]
+depois = ["salvar"]
+
+[[quest]]
+id = "soquete"
+pos = [6, -1]
+titulo = "Encaixar"
+icone = "minecraft:smithing_table"
+texto = """
+Na bancada de ferraria: item na esquerda, gema na direita.
+
+Sem espaço? O [zenith:sigil_of_socketing|Sigilo] abre mais um soquete.
+Quer a gema de volta? O [zenith:sigil_of_withdrawal|Sigilo de Retirada] tira todas sem quebrar nada.
+"""
+tarefas = ["adv:zenith:affix/socket|Encaixe uma gema|minecraft:smithing_table"]
+premios = ["zenith:gem_fused_slate*4", "xp:150"]
+depois = ["gema"]
+
+[[quest]]
+id = "reforja"
+antigo = "aventura/reforja"
+pos = [4, 1]
+titulo = "Reforja"
+sub = "Pagar para ter sorte"
+icone = "zenith:simple_reforging_table"
+texto = """
+Coloque o item, material da raridade que você quer e pó de gema. Ela mostra três resultados, e você escolhe.
+
+Os bônus antigos **somem**. Não reforje aquela espada boa que você achou sem pensar duas vezes.
+"""
+tarefas = ["zenith:simple_reforging_table"]
+premios = ["zenith:uncommon_material*4", "zenith:gem_dust*4", "xp:200"]
+depois = ["salvar"]
+
+[[quest]]
+id = "reforja2"
+pos = [6, 1]
+titulo = "Reforja de verdade"
+sub = "Épico e mítico"
+icone = "zenith:reforging_table"
+texto = """
+A mesa simples para no raro. Esta vai até o fim, e gasta [zenith:sigil_of_rebirth].
+
+Pede netherite e dois [zenith:epic_material]. Desmanche épicos para conseguir.
+"""
+tarefas = ["zenith:reforging_table"]
+premios = ["zenith:rare_material*4", "zenith:sigil_of_rebirth*4", "xp:400"]
+depois = ["reforja"]
+
+[[quest]]
+id = "aumentar"
+tipo = "opcional"
+pos = [8, 1]
+titulo = "Mesa de Aprimoramento"
+sub = "Mexa em um bônus só"
+icone = "zenith:augmenting_table"
+texto = """
+Melhora ou troca **um** bônus e deixa os outros em paz. É o acabamento final do seu item preferido.
+"""
+tarefas = ["zenith:augmenting_table"]
+premios = ["xp:800"]
+depois = ["reforja2"]
+
+[[quest]]
+id = "mitico"
+tipo = "opcional"
+pos = [8, -1]
+titulo = "Mítico"
+sub = "Laranja combina com você"
+icone = "zenith:mythic_material"
+texto = """
+Caia de um chefe ou saia da mesa de reforja, um item mítico é um item mítico.
+"""
+tarefas = ["adv:zenith:affix/mythic|Tenha um item mítico|zenith:mythic_material"]
+premios = ["zenith:gem_dust*16", "xp:800"]
+depois = ["soquete"]
+
+[[quest]]
+id = "qualidade"
+tipo = "dica"
+pos = [0, 6.5]
+titulo = "Qualidade"
+sub = "O outro nome estranho no item"
+icone = "minecraft:anvil"
+texto = """
+Ferramenta, arma e armadura **feitas na bancada** já nascem com uma qualidade, que dá atributos. Não tem nada a ver com a raridade: um item pode ter as duas.
+
+Não gostou? Abra uma bigorna e use a aba de **reforja**, com um [tiered:limestone_chunk|fragmento]. O item precisa estar inteiro, sem desgaste.
+O de calcário sai de diorito no cortador de pedra. Nenhuma qualidade piora o item.
+"""
+tarefas = ["tem:tiered:limestone_chunk,tiered:pyrite_chunk,tiered:galena_chunk|Um fragmento de reforja|tiered:limestone_chunk"]
+premios = ["tiered:limestone_chunk*4", "xp:80"]
+
+[[quest]]
+id = "trim"
+antigo = "magia/trim"
+pos = [2, 5.6]
+titulo = "Trims com efeito"
+sub = "O que conta é o material, não o desenho"
+icone = "minecraft:coast_armor_trim_smithing_template"
+texto = """
+Vale por peça, e quatro peças somam:
+* **Ferro:** minera mais rápido.
+* **Redstone:** anda mais rápido.
+* **Quartzo:** mais XP.
+* **Diamante:** menos dano.
+* **Esmeralda:** desconto com aldeão.
+* **Netherite:** menos dano de fogo.
+---
+E os esquisitos, que são ótimos:
+* **Ouro:** piglin ignora você, com uma peça só.
+* **Tijolo do Nether:** blaze ignora você. Com duas, o esqueleto Wither também.
+* **Prismarinho:** guardião ignora você.
+* **Bola de slime:** menos dano de queda, e você quica.
+* **Couro:** sobe bloco sem pular.
+"""
+tarefas = ["adv:minecraft:adventure/trim_with_any_armor_pattern|Ponha um trim|minecraft:coast_armor_trim_smithing_template"]
+premios = ["minecraft:diamond*2", "xp:150"]
+
+[[quest]]
+id = "trim2"
+antigo = "magia/trim2"
+tipo = "opcional"
+pos = [4, 5.6]
+titulo = "Costureiro das ruínas"
+icone = "minecraft:silence_armor_trim_smithing_template"
+texto = """
+Use todos os moldes raros, um de cada. A coleção está em [[colecoes|Coleções]].
+"""
+tarefas = ["adv:minecraft:adventure/trim_with_all_exclusive_armor_patterns|Use todos os moldes raros|minecraft:silence_armor_trim_smithing_template"]
+premios = ["minecraft:netherite_scrap*4", "xp:1500"]
+depois = ["trim"]
+
+[[quest]]
+id = "artefato"
+antigo = "aventura/artefato"
+pos = [2, 7.4]
+titulo = "Artefatos"
+sub = "Pulo duplo, garra, chapéu que dá sorte"
+icone = "artifacts:cloud_in_a_bottle"
+texto = """
+Itens de **vestir**, cada um com um poder que não acaba. Ficam em baús de estrutura e em acampamentos abandonados embaixo da terra.
+
+Clique com o direito para vestir, ou use os espaços do lado da armadura no inventário.
+**Cuidado:** alguns desses baús são mímicos. Eles mordem, e por dentro têm artefato.
+"""
+tarefas = ["tem:#artifacts:artifacts|Ache um artefato|artifacts:cloud_in_a_bottle"]
+premios = ["minecraft:golden_apple", "xp:200"]
+
+[[quest]]
+id = "vestir"
+tipo = "opcional"
+pos = [4, 7.4]
+titulo = "O baú mordeu"
+sub = "Mate um mímico"
+icone = "minecraft:chest"
+texto = """
+Baú no escuro, embaixo da terra, sozinho? Desconfie. Bata antes de abrir.
+
+Boas combinações para o que sair:
+* **Mineração:** [artifacts:digging_claws], [artifacts:lucky_scarf] e [artifacts:pickaxe_heater].
+* **Farm de XP:** [artifacts:golden_hook] e [artifacts:superstitious_hat].
+* **Sobrevivência:** [artifacts:crystal_heart] e [artifacts:cross_necklace].
+"""
+tarefas = ["adv:artifacts:chest_slayer|Mate um mímico|minecraft:chest"]
+premios = ["minecraft:diamond*2", "xp:300"]
+depois = ["artefato"]
+
+[[quest]]
+id = "charm"
+pos = [6, 7.4]
+titulo = "Poção que não acaba"
+sub = "Amuletos de poção"
+icone = "zenith:potion_charm"
+texto = """
+Três poções iguais e pó de blaze viram um **amuleto**, que mantém o efeito enquanto dura.
+
+Erro clássico: deixar no inventário. Ele só funciona **vestido**, no espaço de amuleto. Clique com o direito para ligar.
+"""
+tarefas = ["zenith:potion_charm"]
+premios = ["minecraft:blaze_powder*8", "xp:200"]
+depois = ["artefato"]

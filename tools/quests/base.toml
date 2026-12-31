@@ -1,0 +1,331 @@
+titulo = "Armazenamento e conforto"
+icone = "minecraft:chest"
+foco = "bau"
+sub = ["Onde enfiar tudo isso, e como parar de sofrer à toa"]
+
+[[faixa]]
+arquivo = "guardar"
+texto = "Guardar"
+pos = [3.0, -5.9]
+altura = 0.9
+
+[[faixa]]
+arquivo = "costas"
+texto = "Nas costas"
+pos = [4.0, 2.0]
+altura = 0.9
+
+[[faixa]]
+arquivo = "conforto"
+texto = "Vida fácil"
+pos = [3.0, 8.0]
+altura = 0.9
+
+[[quest]]
+id = "organizar"
+tipo = "dica"
+pos = [0, -3]
+titulo = "Arrumar com um clique"
+sub = "O botão do meio do mouse é mágico"
+icone = "minecraft:hopper"
+texto = """
+Dentro de qualquer inventário, clique com o **botão do meio** e ele se arruma sozinho.
+
+Com o baú aberto aparecem também botões para mandar tudo para lá, ou só o que o baú já tem.
+Segurar {key.sneak} e arrastar o mouse move várias pilhas de uma vez.
+"""
+tarefas = ["ok:Arrumei a bagunça"]
+premios = ["minecraft:chest*2"]
+
+[[quest]]
+id = "bau"
+antigo = "comeco/bau"
+pos = [2, -3]
+titulo = "O baú que cresce"
+sub = "Sem esvaziar, sem trocar de lugar"
+icone = "ironchests:copper_chest"
+texto = """
+Agachado, clique com [ironchests:copper_chest_upgrade] em um baú que já está no chão. Ele vira um baú de cobre **com tudo dentro**.
+
+Erro clássico: tentar no baú duplo. Separe em dois e faça uma metade de cada vez.
+"""
+tarefas = ["ironchests:copper_chest_upgrade"]
+premios = ["ironchests:blank_chest_upgrade*2", "xp:50"]
+
+[[quest]]
+id = "bau2"
+antigo = "comeco/bau2"
+pos = [4, -3]
+titulo = "Baú de ferro"
+sub = "E depois ouro, diamante..."
+icone = "ironchests:iron_chest"
+texto = """
+Os níveis vão em ordem: cobre, ferro, ouro, diamante. Cada upgrade serve no nível anterior.
+
+Depois do diamante tem o de cristal, que mostra o que está dentro, e o de obsidiana, que aguenta explosão. Creeper não gosta desse.
+"""
+tarefas = ["ironchests:iron_chest_upgrade"]
+premios = ["minecraft:iron_ingot*8", "xp:80"]
+depois = ["bau"]
+
+[[quest]]
+id = "bau3"
+tipo = "opcional"
+pos = [6, -3]
+titulo = "Baú de gente rica"
+icone = "ironchests:diamond_chest"
+texto = """
+Dois diamantes e seis ouros por upgrade. Parece caro, até você ver o tamanho.
+"""
+tarefas = ["ironchests:diamond_chest_upgrade"]
+premios = ["minecraft:diamond", "xp:120"]
+depois = ["bau2"]
+
+[[quest]]
+id = "carregar"
+tipo = "dica"
+pos = [2, -4.5]
+titulo = "Leva o baú inteiro"
+sub = "Cheio mesmo"
+icone = "minecraft:chest_minecart"
+texto = """
+Com as **duas mãos vazias**, agache e clique com o direito em um baú. Você carrega ele no braço, com tudo dentro.
+
+Também funciona com animal e com aldeão. Aquele aldeão que não quer andar? Pronto.
+Mob que ataca e outro jogador não dá. Nós pensamos nisso.
+"""
+tarefas = ["ok:Fiz a mudança"]
+premios = ["xp:30"]
+depois = ["bau"]
+
+[[quest]]
+id = "gaveta"
+antigo = "comeco/gaveta"
+pos = [2, -1.3]
+titulo = "Gavetas"
+sub = "Pedra tem lugar, e não é no baú"
+icone = "storagedrawers:oak_full_drawers_1"
+texto = """
+Uma gaveta guarda **muito de uma coisa só**. Perfeita para pedra, minério, trigo e tudo que você tem demais.
+
+Botão direito guarda a pilha da mão. Clicar duas vezes guarda tudo que você tem daquele item.
+Botão esquerdo tira um. Agachado, tira a pilha.
+"""
+tarefas = ["tem:#storagedrawers:drawers|Faça uma gaveta|storagedrawers:oak_full_drawers_1"]
+premios = ["storagedrawers:upgrade_template*2", "xp:50"]
+depois = ["organizar"]
+
+[[quest]]
+id = "gaveta2"
+antigo = "comeco/gaveta2"
+pos = [4, -1.3]
+titulo = "Gaveta turbinada"
+icone = "storagedrawers:copper_storage_upgrade"
+texto = """
+Clique com o direito em uma gaveta segurando o upgrade e a capacidade multiplica.
+O de cobre é baratinho. Vários upgrades na mesma gaveta somam.
+
+Quer jogar fora o que sobra? O upgrade de vazio, [storagedrawers:void_upgrade], some com o excesso em vez de travar a fila.
+"""
+tarefas = ["storagedrawers:copper_storage_upgrade"]
+premios = ["storagedrawers:upgrade_template*2", "xp:50"]
+depois = ["gaveta"]
+
+[[quest]]
+id = "compacta"
+tipo = "opcional"
+pos = [6, -0.3]
+titulo = "Gaveta que faz conta"
+icone = "storagedrawers:compacting_drawers_3"
+texto = """
+Coloque pepitas, lingotes ou blocos do mesmo metal: ela junta e separa sozinha.
+Tire o que precisar na hora, sem passar na bancada.
+"""
+tarefas = ["storagedrawers:compacting_drawers_3"]
+premios = ["xp:100"]
+depois = ["gaveta2"]
+
+[[quest]]
+id = "controle"
+antigo = "comeco/controle"
+pos = [6, -1.8]
+titulo = "Controlador de gavetas"
+sub = "Joga tudo nele e ele se vira"
+icone = "storagedrawers:controller"
+texto = """
+Encoste gavetas umas nas outras e o controlador em qualquer uma delas. Clicar nele guarda cada item na gaveta certa.
+
+Mais tarde o AE2 lê todas de uma vez por aqui. Veja em [[ae2/bus|Applied Energistics]].
+"""
+tarefas = ["storagedrawers:controller"]
+premios = ["storagedrawers:upgrade_template*4", "xp:120"]
+depois = ["gaveta2"]
+
+[[quest]]
+id = "mochila2"
+antigo = "comeco/mochila2"
+pos = [2, 4.2]
+titulo = "Mochila maior"
+sub = "45 espaços e 3 melhorias"
+icone = "travelersbackpack:iron_tier_upgrade"
+texto = """
+Na bancada de ferraria, nesta ordem: couro, mochila e [travelersbackpack:iron_tier_upgrade]. O que está dentro fica.
+
+Depois vêm ouro (63), diamante (81) e netherite (99). A de diamante carrega mais que um baú duplo inteiro.
+"""
+tarefas = ["travelersbackpack:iron_tier_upgrade"]
+premios = ["travelersbackpack:blank_upgrade*2", "xp:80"]
+
+[[quest]]
+id = "ima"
+antigo = "comeco/ima"
+pos = [4, 4.2]
+titulo = "Ímã"
+sub = "Nunca mais corra atrás de item"
+icone = "travelersbackpack:magnet_upgrade"
+texto = """
+Puxa o que está no chão em volta direto para a mochila. Coloque em um dos espaços de melhoria, na lateral da tela dela.
+
+Tem também [travelersbackpack:pickup_upgrade], que guarda na mochila o que você pega andando.
+"""
+tarefas = ["travelersbackpack:magnet_upgrade"]
+premios = ["minecraft:ender_pearl*2", "xp:80"]
+depois = ["mochila2"]
+
+[[quest]]
+id = "marmita"
+tipo = "opcional"
+pos = [6, 3.4]
+titulo = "Marmita automática"
+icone = "travelersbackpack:feeding_upgrade"
+texto = """
+Deixe comida na mochila e ela alimenta você sozinha. Sua mãe aprovaria.
+"""
+tarefas = ["travelersbackpack:feeding_upgrade"]
+premios = ["minecraft:golden_carrot*16", "xp:80"]
+depois = ["ima"]
+
+[[quest]]
+id = "bancada"
+tipo = "opcional"
+pos = [6, 5]
+titulo = "Oficina portátil"
+icone = "travelersbackpack:crafting_upgrade"
+texto = """
+Uma bancada dentro da mochila. Existem também as versões de fornalha, bigorna e cortador de pedra.
+"""
+tarefas = ["travelersbackpack:crafting_upgrade"]
+premios = ["travelersbackpack:blank_upgrade", "xp:60"]
+depois = ["ima"]
+
+[[quest]]
+id = "especial"
+tipo = "opcional"
+pos = [2, 5.9]
+titulo = "Mochila com poder"
+sub = "Escolha o bicho"
+icone = "travelersbackpack:spider"
+texto = """
+Algumas mochilas dão um poder enquanto estão vestidas:
+* **Aranha:** sobe parede.
+* **Blaze:** sem dano de queda.
+* **Morcego:** visão noturna.
+* **Lula:** respira na água.
+* **Ghast:** ghast não ataca primeiro.
+
+No EMI, segure Shift em cima de uma mochila para ler o poder dela.
+"""
+tarefas = ["tem:travelersbackpack:spider,travelersbackpack:blaze,travelersbackpack:bat,travelersbackpack:squid,travelersbackpack:ghast,travelersbackpack:magma_cube,travelersbackpack:lapis,travelersbackpack:enderman,travelersbackpack:creeper,travelersbackpack:cactus,travelersbackpack:bee,travelersbackpack:ocelot,travelersbackpack:cow,travelersbackpack:chicken,travelersbackpack:pumpkin,travelersbackpack:cake,travelersbackpack:dragon,travelersbackpack:wither|Tenha uma mochila com poder|travelersbackpack:spider"]
+premios = ["travelersbackpack:blank_upgrade*2", "xp:120"]
+depois = ["mochila2"]
+
+[[quest]]
+id = "mochila4"
+tipo = "opcional"
+pos = [4, 5.9]
+titulo = "Mudança nas costas"
+icone = "travelersbackpack:diamond_tier_upgrade"
+texto = """
+81 espaços e 5 melhorias. A essa altura a mochila é a base e você é o acessório.
+"""
+tarefas = ["travelersbackpack:diamond_tier_upgrade"]
+premios = ["xp:200"]
+depois = ["mochila2"]
+
+[[quest]]
+id = "veio"
+antigo = "comeco/veio"
+pos = [2, 10.2]
+titulo = "O veio inteiro de uma vez"
+sub = "Um encantamento, um clique, 50 blocos"
+icone = "minecraft:iron_pickaxe"
+texto = """
+Vein Mining é um encantamento de um nível só. Sai na mesa, em livro e em baú.
+Com ele na ferramenta, quebrar um minério leva o veio todo.
+
+Erro clássico: minerar agachado. Agachado ele **desliga** e quebra um bloco só.
+"""
+tarefas = ["feito:veio|Tenha o encantamento Vein Mining|minecraft:enchanted_book"]
+premios = ["minecraft:lapis_lazuli*12", "xp:80"]
+
+[[quest]]
+id = "time"
+tipo = "dica"
+pos = [0, 10.2]
+titulo = "Jogar em time"
+sub = "Um faz, todo mundo avança"
+icone = "minecraft:white_banner"
+texto = """
+Um de vocês digita no chat **/ftbteams party create** e um nome.
+Depois **/ftbteams party invite** e o nick do amigo. O chat dele mostra o convite para aceitar.
+
+O progresso das quests se junta, e **cada um pega o próprio prêmio**.
+Quem sair do time volta ao progresso que tinha antes.
+"""
+tarefas = ["ok:Entendi"]
+premios = ["minecraft:cake"]
+
+[[quest]]
+id = "wsbase"
+pos = [4, 10.2]
+titulo = "Waystone em casa"
+sub = "Voltar para a base custa 1 nível"
+icone = "fwaystones:stone_brick_waystone"
+texto = """
+Faça uma para a base e outra para levar na mochila. Achou lugar bom? Planta a pedra e volta quando quiser.
+
+A distância não muda o preço. É 1 nível para o vizinho ou para o outro lado do mapa.
+"""
+tarefas = ["tem:#fwaystones:waystones|Faça uma waystone|fwaystones:stone_brick_waystone"]
+premios = ["minecraft:ender_pearl*4", "xp:80"]
+depois = ["veio"]
+
+[[quest]]
+id = "vazio"
+tipo = "opcional"
+pos = [6, 9.4]
+titulo = "Saída de emergência"
+sub = "Quando a dungeon deu errado"
+icone = "fwaystones:local_void"
+texto = """
+Guarda uma waystone e leva você até ela **de graça**, uma vez. Clique com ele na waystone para marcar.
+
+Deixe um sempre na mochila. Você vai lembrar deste conselho com 2 corações.
+"""
+tarefas = ["fwaystones:local_void"]
+premios = ["minecraft:blaze_powder*4", "xp:80"]
+depois = ["wsbase"]
+
+[[quest]]
+id = "rede"
+tipo = "opcional"
+pos = [6, 11]
+titulo = "Dormir de dia"
+icone = "comforts:hammock_white"
+texto = """
+A rede pula o **dia** e chega na noite. Serve para quem quer caçar mob sem esperar.
+Ela pendura entre duas [comforts:rope_and_nail].
+"""
+tarefas = ["tem:#comforts:hammocks|Faça uma rede|comforts:hammock_white"]
+premios = ["xp:50"]
+depois = ["wsbase"]

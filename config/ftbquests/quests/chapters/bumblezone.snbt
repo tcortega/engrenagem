@@ -1,0 +1,238 @@
+{
+autofocus_id: "1ADD8A9168C36B70"
+default_quest_shape: ""
+filename: "bumblezone"
+group: "7FBEFD466FE18FC1"
+icon: "the_bumblezone:honey_crystal"
+id: "60C022DBA184F8C3"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/bumblezone.png", order: -1, rotation: 0.0d, width: 7.0667d, x: 6.0d, y: -2.4d }
+]
+order_index: 15
+quest_links: [
+
+]
+quests: [
+{
+id: "72F953557AB0118B"
+title: "Entre na colmeia"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Jogue uma pérola nela"
+description: [
+"[\"\", \"Jogue uma \", {\"text\": \"pérola do End\", \"color\": \"yellow\"}, \" em um ninho ou colmeia e você vai parar lá dentro. Um mundo inteiro de favo e mel.\"]"
+""
+"Para sair, caia no fundo ou suba até o teto. Ninguém morre com isso."
+""
+"[\"\", \"Leve comida e \", {\"text\": \"não leve fogo\", \"color\": \"yellow\"}, \".\"]"
+]
+icon: "minecraft:bee_nest"
+tasks: [
+{ id: "1E505422F6AE5D6C", type: "advancement", advancement: "the_bumblezone:teleportation/teleport_to_bumblezone_pearl", criterion: "", title: "Entre com uma pérola", icon: "minecraft:ender_pearl" }
+]
+rewards: [
+{ id: "77129C10C47FD6EA", type: "item", item: "minecraft:honey_bottle", count: 4 }
+{ id: "3A07F6D9105B6449", type: "xp", xp: 150 }
+]
+}
+{
+id: "4DCFAA838E8E6268"
+title: "Não irrite as abelhas"
+x: 2.0d
+y: 1.4d
+shape: "diamond"
+size: 0.9d
+subtitle: "Quebrou favo, pegou mel, arrumou briga"
+description: [
+"[\"\", \"Mexer no mel delas dá \", {\"text\": \"Ira da Colmeia\", \"color\": \"yellow\"}, \", e aí vem o enxame.\"]"
+""
+"[\"\", \"Alimente as abelhas e você ganha \", {\"text\": \"Proteção da Colmeia\", \"color\": \"yellow\"}, \", e elas defendem você. Flor, garrafa de mel, água com açúcar: elas aceitam quase tudo que é doce.\"]"
+]
+icon: "minecraft:bee_spawn_egg"
+dependencies: ["72F953557AB0118B"]
+optional: true
+tasks: [
+{ id: "03E170063859740E", type: "advancement", advancement: "the_bumblezone:effects/getting_protection", criterion: "", title: "Ganhe a proteção delas", icon: "minecraft:honey_bottle" }
+]
+rewards: [
+{ id: "154C01C46AA01E9E", type: "item", item: "minecraft:poppy", count: 16 }
+{ id: "424D4DB58998F076", type: "xp", xp: 120 }
+]
+}
+{
+id: "654BA4AF4A660BBA"
+title: "Cristal de mel"
+x: 2.0d
+y: -1.0d
+description: [
+"Brilha, enfeita e vira escudo, bússola e canhão. Cresce nas cavernas de lá."
+]
+icon: "the_bumblezone:honey_crystal_shards"
+dependencies: ["72F953557AB0118B"]
+tasks: [
+{ id: "3DA7480F458B5E08", type: "item", item: "the_bumblezone:honey_crystal_shards", count: 8L }
+]
+rewards: [
+{ id: "11358F9DA834F934", type: "item", item: "minecraft:honeycomb", count: 16 }
+{ id: "1865589BEC70420D", type: "xp", xp: 80 }
+]
+}
+{
+id: "2F3DA15D6B3DC557"
+title: "Lança de Ferrão"
+x: 4.0d
+y: -1.0d
+subtitle: "Envenena de longe"
+description: [
+"[\"\", \"Um ferrão e dois gravetos. Dá para \", {\"text\": \"arremessar\", \"color\": \"yellow\"}, \" como tridente, e ela envenena.\"]"
+""
+"Aceita Veneno Potente e Neurotoxinas, que chega a paralisar."
+]
+icon: "the_bumblezone:stinger_spear"
+dependencies: ["654BA4AF4A660BBA"]
+tasks: [
+{ id: "7018450DFB65EAC9", type: "item", item: "the_bumblezone:stinger_spear" }
+]
+rewards: [
+{ id: "27A6CB725C9C3556", type: "item", item: "the_bumblezone:bee_stinger", count: 8 }
+{ id: "20EF5C9F0F3A15B0", type: "xp", xp: 120 }
+]
+}
+{
+id: "5C051D09654A205D"
+title: "Fantasia de abelha"
+x: 4.0d
+y: 1.4d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Cada peça faz uma coisa"
+description: [
+"[\"\", \"* \", {\"text\": \"Peitoral:\", \"color\": \"yellow\"}, \" voa um pouquinho.\"]"
+"[\"\", \"* \", {\"text\": \"Botas:\", \"color\": \"yellow\"}, \" agarram na parede.\"]"
+"[\"\", \"* \", {\"text\": \"Calça:\", \"color\": \"yellow\"}, \" junta pólen.\"]"
+"[\"\", \"* \", {\"text\": \"Capacete:\", \"color\": \"yellow\"}, \" enxerga abelhas de longe.\"]"
+""
+"Você fica ridículo. Vale a pena."
+]
+icon: "the_bumblezone:bumble_bee_chestplate_1"
+dependencies: ["4DCFAA838E8E6268"]
+optional: true
+tasks: [
+{ id: "318F8F99F49E11DE", type: "advancement", advancement: "ajustes:quests/tem_f77800bcc1", criterion: "", title: "Uma peça de abelha", icon: "the_bumblezone:bumble_bee_chestplate_1" }
+]
+rewards: [
+{ id: "3658E5EA0A1845F8", type: "item", item: "minecraft:honey_block", count: 8 }
+{ id: "50DC05FC316905F2", type: "xp", xp: 200 }
+]
+}
+{
+id: "1ADD8A9168C36B70"
+title: "Labirinto de Células"
+x: 6.0d
+y: 0.0d
+subtitle: "É aqui que está a próxima pista"
+description: [
+"[\"\", \"A \", {\"text\": \"Bússola de Mel\", \"color\": \"yellow\"}, \" aponta para um labirinto. Entre com a Proteção da Colmeia ligada, senão vira picadinho.\"]"
+""
+"[\"\", \"Nos casulos de mel lá dentro aparece uma bússola rara, que aponta para o \", {\"text\": \"trono\", \"color\": \"yellow\"}, \".\"]"
+]
+icon: "the_bumblezone:honey_compass"
+dependencies: ["2F3DA15D6B3DC557", "4DCFAA838E8E6268"]
+tasks: [
+{ id: "41213E2FF38751C8", type: "advancement", advancement: "the_bumblezone:structures/enter_cell_maze", criterion: "", title: "Entre no labirinto", icon: "the_bumblezone:honey_compass" }
+]
+rewards: [
+{ id: "148FE80E60982847", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "37863BDE6B2038DF", type: "xp", xp: 300 }
+]
+}
+{
+id: "1DF8F4B158BA801A"
+title: "Diante da Rainha"
+x: 8.0d
+y: 0.0d
+subtitle: "Seja educado"
+description: [
+"[\"\", \"Siga a bússola rara até o Pilar do Trono. Clique nela e ela faz \", {\"text\": \"trocas\", \"color\": \"yellow\"}, \": coloque itens na mão e veja o que ela devolve.\"]"
+""
+"Ela também tem uma lista de pedidos, o Desejo da Rainha."
+]
+icon: "minecraft:honey_block"
+dependencies: ["1ADD8A9168C36B70"]
+tasks: [
+{ id: "25AF33270B1EE5FA", type: "advancement", advancement: "the_bumblezone:the_queens_desire/the_beginning", criterion: "", title: "Conheça a Rainha", icon: "minecraft:honey_block" }
+]
+rewards: [
+{ id: "48C3B5AB7BBAA6F2", type: "item", item: "the_bumblezone:royal_jelly_bottle", count: 2 }
+{ id: "74C51DACAE19B48B", type: "xp", xp: 400 }
+]
+}
+{
+id: "6CC09CB2F2D30BD5"
+title: "Abelhão de montaria"
+x: 8.0d
+y: 1.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"O Beehemoth é um abelhão que dá para \", {\"text\": \"domar e montar voando\", \"color\": \"yellow\"}, \". Use \", {\"text\": \"baldes de mel\", \"color\": \"yellow\"}, \" até ele gostar de você e coloque uma sela.\"]"
+]
+icon: "minecraft:saddle"
+dependencies: ["1DF8F4B158BA801A"]
+optional: true
+tasks: [
+{ id: "36225A72196186B3", type: "advancement", advancement: "the_bumblezone:beehemoth/tamed_beehemoth", criterion: "", title: "Dome um Beehemoth", icon: "minecraft:saddle" }
+]
+rewards: [
+{ id: "2ACABAA3F7B8CFB5", type: "item", item: "minecraft:honey_bottle", count: 16 }
+{ id: "7E7E05C2ED24F918", type: "xp", xp: 300 }
+]
+}
+{
+id: "2AF1156543A6DB07"
+title: "O Desejo da Rainha"
+x: 10.0d
+y: 0.0d
+subtitle: "A maior missão do mod"
+description: [
+"[\"\", \"São vários pedidos: criar abelha, beber mel, matar traça, atirar ferrão. Abra as conquistas com \", {\"keybind\": \"key.advancements\", \"color\": \"green\"}, \" e procure a aba dela.\"]"
+""
+"[\"\", \"Cumpriu todos? Clique nela de novo. O prêmio é a \", {\"text\": \"Essência das Abelhas\", \"color\": \"yellow\"}, \".\"]"
+]
+icon: "the_bumblezone:essence_of_the_bees"
+dependencies: ["1DF8F4B158BA801A"]
+tasks: [
+{ id: "51830026D18EC6AF", type: "advancement", advancement: "the_bumblezone:the_queens_desire/journeys_end", criterion: "", title: "Cumpra todos os desejos", icon: "the_bumblezone:essence_of_the_bees" }
+]
+rewards: [
+{ id: "265CD38CF6CD7F4C", type: "item", item: "minecraft:diamond", count: 8 }
+{ id: "294F6D699ED5B303", type: "xp", xp: 1500 }
+]
+}
+{
+id: "1A464E0BD7D7FD56"
+title: "Santuários Eternos"
+x: 12.0d
+y: 0.0d
+subtitle: "Seis provas, seis poderes"
+description: [
+"Com a Essência consumida, os santuários abrem para você. Cada cor é uma prova diferente, e cada uma dá uma essência com poder próprio."
+""
+"São difíceis, e as melhores lutas do pack."
+]
+icon: "the_bumblezone:essence_raging"
+dependencies: ["2AF1156543A6DB07"]
+tasks: [
+{ id: "49F4DD15A8742989", type: "advancement", advancement: "the_bumblezone:structures/enter_sempiternal_sanctum", criterion: "", title: "Entre em um santuário", icon: "the_bumblezone:essence_raging" }
+]
+rewards: [
+{ id: "568FB672803D7E96", type: "item", item: "minecraft:enchanted_golden_apple" }
+{ id: "1389A97365F8D552", type: "xp", xp: 1500 }
+]
+}
+]
+subtitle: ["Uma dimensão dentro da colmeia. Sim, você leu certo"]
+title: "Bumblezone"
+}

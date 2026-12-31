@@ -1,61 +1,56 @@
 {
+autofocus_id: "43FBB4D1A47ECA6B"
 default_quest_shape: ""
 filename: "ae2"
-group: ""
+group: "56AD0ABDFB3DE269"
 icon: "ae2:controller"
 id: "1081222EC66CD764"
-order_index: 4
-quest_links: [ ]
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/cristal.png", order: -1, rotation: 0.0d, width: 6.2667d, x: 2.0d, y: -3.8d }
+{ height: 0.9d, image: "engrenagem:textures/quests/rede.png", order: -1, rotation: 0.0d, width: 2.2667d, x: 10.0d, y: -3.8d }
+{ height: 0.9d, image: "engrenagem:textures/quests/autocraft.png", order: -1, rotation: 0.0d, width: 3.4333d, x: 6.0d, y: 5.3d }
+]
+order_index: 9
+quest_links: [
+
+]
 quests: [
 {
 id: "4C7E9D46144540D0"
-title: "Certus Quartz"
+title: "Siga a bússola"
 x: 0.0d
 y: 0.0d
-description: ["Meteoritos têm certus e as prensas do Inscriber.", "Carregue uma bússola no Charger para achar o mais próximo."]
+shape: "gear"
+size: 1.6d
+subtitle: "Existe um meteorito perto de você"
+description: [
+"O AE2 guarda tudo digitalmente, com busca, e fabrica por conta própria. É o melhor mod de base que existe."
+""
+"[\"\", \"Ligue energia no \", {\"text\": \"Carregador\", \"color\": \"gold\"}, \" e coloque uma \", {\"text\": \"bússola\", \"color\": \"yellow\"}, \" nele. Ela passa a apontar para o meteorito mais próximo.\"]"
+""
+"[\"\", \"Dúvida em qualquer item do AE2? Segure \", {\"keybind\": \"key.ae2.guide\", \"color\": \"green\"}, \" em cima dele.\"]"
+]
+icon: "ae2:meteorite_compass"
 tasks: [
 { id: "6B6111B260DBD3ED", type: "item", item: "ae2:charger" }
 { id: "11D5736ABFDAC044", type: "item", item: "ae2:meteorite_compass" }
 ]
 rewards: [
-{ id: "5EA3175E051FFD56", type: "xp", xp: 80 }
-]
-}
-{
-id: "13970853F99ECEB9"
-title: "Certus carregado"
-x: 2.0d
-y: 0.0d
-description: ["Coloque certus no Charger com energia."]
-dependencies: ["4C7E9D46144540D0"]
-tasks: [
-{ id: "76BCA0F1ED66532E", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 4L }
-]
-rewards: [
-{ id: "1D0D21B5086C329A", type: "xp", xp: 50 }
-]
-}
-{
-id: "36300584FEA64A4A"
-title: "Fluix"
-x: 4.0d
-y: 0.0d
-description: ["Jogue na água, juntos: certus carregado, redstone e quartzo do Nether."]
-dependencies: ["13970853F99ECEB9"]
-tasks: [
-{ id: "24088110150C7DA7", type: "item", item: "ae2:fluix_crystal", count: 8L }
-]
-rewards: [
-{ id: "04808ECE2A49FC15", type: "item", item: "minecraft:quartz", count: 8 }
-{ id: "7F728CE3E7211465", type: "xp", xp: 80 }
+{ id: "5EA3175E051FFD56", type: "item", item: "minecraft:torch", count: 32 }
+{ id: "17B4BA74D9728B4C", type: "xp", xp: 80 }
 ]
 }
 {
 id: "666CCD4B4A91D9E5"
 title: "As quatro prensas"
 x: 2.0d
-y: 2.0d
-description: ["Ficam no centro dos meteoritos."]
+y: 1.0d
+description: [
+"No centro do meteorito tem um bloco diferente. Quebre ele e leve as prensas."
+""
+"[\"\", \"Se faltar alguma, procure outro meteorito. Uma prensa se \", {\"text\": \"copia\", \"color\": \"yellow\"}, \" no Inscriber com um bloco de ferro, então o amigo não precisa achar as dele.\"]"
+]
+icon: "ae2:logic_processor_press"
 dependencies: ["4C7E9D46144540D0"]
 tasks: [
 { id: "0AF5D8BA959F04A4", type: "item", item: "ae2:logic_processor_press" }
@@ -64,31 +59,109 @@ tasks: [
 { id: "114727CF1C5DEB00", type: "item", item: "ae2:silicon_press" }
 ]
 rewards: [
-{ id: "40AF78A8FD59C2C3", type: "xp", xp: 200 }
+{ id: "40AF78A8FD59C2C3", type: "item", item: "ae2:sky_stone_block", count: 16 }
+{ id: "59D6BE8D3CD21782", type: "xp", xp: 200 }
+]
+}
+{
+id: "13970853F99ECEB9"
+title: "Certus carregado"
+x: 2.0d
+y: -1.0d
+description: [
+"[\"\", \"O cristal nasce nos blocos que brotam dentro do meteorito. \", {\"text\": \"Não quebre o bloco que brota\", \"color\": \"yellow\"}, \", só os cristais já crescidos.\"]"
+""
+"Coloque o cristal no Carregador, e ele começa a brilhar."
+]
+icon: "ae2:charged_certus_quartz_crystal"
+dependencies: ["4C7E9D46144540D0"]
+tasks: [
+{ id: "76BCA0F1ED66532E", type: "item", item: "ae2:charged_certus_quartz_crystal", count: 4L }
+]
+rewards: [
+{ id: "1D0D21B5086C329A", type: "item", item: "ae2:certus_quartz_crystal", count: 8 }
+{ id: "75D9559E964996FB", type: "xp", xp: 50 }
+]
+}
+{
+id: "19C5B28B18D08989"
+title: "Horta de cristal"
+x: 2.0d
+y: -2.4d
+shape: "rsquare"
+size: 0.9d
+description: [
+"Um bloco de certus que brota pode morar na sua base. O Acelerador de Crescimento encostado nele, com energia, faz os cristais nascerem bem mais rápido."
+]
+icon: "ae2:growth_accelerator"
+dependencies: ["13970853F99ECEB9"]
+optional: true
+tasks: [
+{ id: "4D704558C06C4940", type: "item", item: "ae2:growth_accelerator" }
+]
+rewards: [
+{ id: "6D5AE58F5A254E28", type: "item", item: "ae2:certus_quartz_crystal", count: 16 }
+{ id: "534596CE7270AC6A", type: "xp", xp: 120 }
+]
+}
+{
+id: "36300584FEA64A4A"
+title: "Fluix"
+x: 4.0d
+y: -1.0d
+subtitle: "Receita: jogar tudo na água"
+description: [
+"[\"\", \"Jogue juntos na água: um certus \", {\"text\": \"carregado\", \"color\": \"yellow\"}, \", um redstone e um quartzo do Nether. Espere um pouquinho e saem dois.\"]"
+""
+"Não é bancada, é uma poça mesmo."
+]
+icon: "ae2:fluix_crystal"
+dependencies: ["13970853F99ECEB9"]
+tasks: [
+{ id: "24088110150C7DA7", type: "item", item: "ae2:fluix_crystal", count: 8L }
+]
+rewards: [
+{ id: "04808ECE2A49FC15", type: "item", item: "minecraft:quartz", count: 16 }
+{ id: "7F728CE3E7211465", type: "xp", xp: 80 }
 ]
 }
 {
 id: "526AC12731077DA0"
-title: "Inscriber"
+title: "Fábrica de processador"
 x: 4.0d
-y: 2.0d
-description: ["Faz os processadores. Quatro em linha já dão conta do começo."]
+y: 1.0d
+description: [
+"[\"\", \"Primeiro imprima: prensa em cima, material no meio. Lógica usa \", {\"text\": \"ouro\", \"color\": \"yellow\"}, \", cálculo usa \", {\"text\": \"certus\", \"color\": \"yellow\"}, \", engenharia usa \", {\"text\": \"diamante\", \"color\": \"yellow\"}, \".\"]"
+"Depois junte a impressão, redstone e silício impresso."
+""
+"Quatro Inscribers em linha resolvem a vida."
+]
+icon: "ae2:inscriber"
 dependencies: ["666CCD4B4A91D9E5"]
 tasks: [
 { id: "396571A5C6AD3D24", type: "item", item: "ae2:inscriber" }
 { id: "14CDB5F088381F13", type: "item", item: "ae2:logic_processor", count: 4L }
 ]
 rewards: [
-{ id: "225E6E88BB78326D", type: "item", item: "ae2:silicon", count: 8 }
+{ id: "225E6E88BB78326D", type: "item", item: "ae2:silicon", count: 16 }
 { id: "56D69EFA79B335DF", type: "xp", xp: 100 }
 ]
 }
 {
 id: "43FBB4D1A47ECA6B"
 title: "Sua primeira rede"
-x: 6.0d
-y: 1.0d
-description: ["Energy Acceptor recebe a energia, Drive segura as células e o terminal mostra tudo.", "Sem controller, a rede funciona com até 8 canais."]
+x: 7.0d
+y: 0.0d
+subtitle: "Quatro peças e um cabo"
+description: [
+"[\"\", \"* \", {\"text\": \"Receptor\", \"color\": \"gold\"}, \": a energia entra aqui.\"]"
+"[\"\", \"* \", {\"text\": \"Unidade ME\", \"color\": \"gold\"}, \": segura as células.\"]"
+"[\"\", \"* \", {\"text\": \"Célula\", \"color\": \"gold\"}, \": o \\\"HD\\\".\"]"
+"[\"\", \"* \", {\"text\": \"Terminal\", \"color\": \"gold\"}, \": a tela, com bancada junto.\"]"
+""
+"[\"\", \"Ligue tudo com cabo de fluix. Sem controlador, a rede aguenta \", {\"text\": \"8 aparelhos\", \"color\": \"yellow\"}, \".\"]"
+]
+icon: "ae2:crafting_terminal"
 dependencies: ["36300584FEA64A4A", "526AC12731077DA0"]
 tasks: [
 { id: "210A474FDA2FB033", type: "item", item: "ae2:energy_acceptor" }
@@ -97,106 +170,88 @@ tasks: [
 { id: "07125120F43D6AEA", type: "item", item: "ae2:crafting_terminal" }
 ]
 rewards: [
-{ id: "67E7C22ECDB0F2A7", type: "item", item: "ae2:fluix_glass_cable", count: 8 }
+{ id: "67E7C22ECDB0F2A7", type: "item", item: "ae2:fluix_glass_cable", count: 16 }
 { id: "2F8AEA881AD75E82", type: "xp", xp: 250 }
 ]
 }
 {
 id: "504FF110FF504B0C"
-title: "Baús na rede"
-x: 8.0d
+title: "As gavetas entram na rede"
+x: 9.0d
 y: -1.0d
-description: ["Encoste um Storage Bus no Drawer Controller ou em um baú.", "Tudo o que está lá aparece no terminal."]
+description: [
+"[\"\", \"Encoste um Storage Bus no \", {\"text\": \"controlador de gavetas\", \"color\": \"yellow\"}, \". Tudo que está nelas aparece no terminal, sem gastar célula.\"]"
+""
+"[\"\", \"Dica de ouro: deixe pedra, ferro e carvão nas gavetas, e as mil tralhas diferentes nas células. Uma célula só aceita \", {\"text\": \"63 tipos\", \"color\": \"yellow\"}, \" de item.\"]"
+]
+icon: "ae2:storage_bus"
 dependencies: ["43FBB4D1A47ECA6B"]
 tasks: [
 { id: "7CCEBC6D5859355E", type: "item", item: "ae2:storage_bus" }
 ]
 rewards: [
-{ id: "24F666A19F6A5967", type: "xp", xp: 100 }
+{ id: "24F666A19F6A5967", type: "item", item: "storagedrawers:upgrade_template", count: 4 }
+{ id: "6B4F121E2EA7902C", type: "xp", xp: 100 }
 ]
 }
 {
 id: "409F56B2FCF0D084"
-title: "ME Controller"
-x: 8.0d
+title: "Controlador e canais"
+x: 9.0d
 y: 1.0d
-description: ["Cada face do controller dá 32 canais em cabo denso."]
+subtitle: "O assunto que assusta, em três linhas"
+description: [
+"[\"\", \"Cada aparelho gasta \", {\"text\": \"um canal\", \"color\": \"yellow\"}, \".\"]"
+"Cabo fino leva 8. Cabo denso leva 32."
+"Cada face do controlador solta 32."
+""
+"Apareceu \"sem canal\"? Puxe outro cabo de outra face. É só isso mesmo."
+]
+icon: "ae2:controller"
 dependencies: ["43FBB4D1A47ECA6B"]
 tasks: [
 { id: "6E11A1F1CD0F4A79", type: "item", item: "ae2:controller" }
 ]
 rewards: [
-{ id: "16BEA32B62A65CBE", type: "xp", xp: 200 }
-]
-}
-{
-id: "4235C7D47415E7FD"
-title: "Autocraft"
-x: 10.0d
-y: 1.0d
-description: ["Grave a receita em um Blank Pattern, coloque no Pattern Provider e encoste um Molecular Assembler.", "O Crafting Storage faz o papel de processador da rede."]
-dependencies: ["409F56B2FCF0D084"]
-tasks: [
-{ id: "731D4ADEF73877B2", type: "item", item: "ae2:pattern_provider" }
-{ id: "08736B0DE1F5B921", type: "item", item: "ae2:molecular_assembler" }
-{ id: "511184A800791457", type: "item", item: "ae2:1k_crafting_storage" }
-{ id: "411CEE616BD68C7E", type: "item", item: "ae2:pattern_encoding_terminal" }
-]
-rewards: [
-{ id: "1BE1D159D41FB8B0", type: "item", item: "ae2:blank_pattern", count: 8 }
-{ id: "35DE0BD92A75A279", type: "xp", xp: 300 }
-]
-}
-{
-id: "4B1474915BB20754"
-title: "Autocraft com máquinas"
-x: 12.0d
-y: 0.0d
-description: ["Encoste o Pattern Provider em uma máquina do Tech Reborn e use um processing pattern.", "O resultado precisa voltar para a rede. Um Import Bus resolve."]
-dependencies: ["4235C7D47415E7FD"]
-tasks: [
-{ id: "04D6C780F9635E2C", type: "checkmark", title: "Automatizei uma máquina" }
-]
-rewards: [
-{ id: "049F4BB27B020497", type: "xp", xp: 300 }
-]
-}
-{
-id: "5545F57F2606828C"
-title: "ME Requester"
-x: 12.0d
-y: 2.0d
-description: ["Mantém um estoque mínimo e manda fabricar sozinho quando falta."]
-dependencies: ["4235C7D47415E7FD"]
-tasks: [
-{ id: "09C10ED6C58FE6F1", type: "item", item: "merequester:requester" }
-]
-rewards: [
-{ id: "7D6C18CAA288D9C6", type: "xp", xp: 250 }
+{ id: "16BEA32B62A65CBE", type: "item", item: "ae2:fluix_smart_cable", count: 8 }
+{ id: "656CEA1592DEA56E", type: "xp", xp: 200 }
 ]
 }
 {
 id: "678C156FEF6E7D08"
 title: "Terminal sem fio"
-x: 10.0d
+x: 11.0d
 y: -1.0d
-description: ["Acesse a rede de qualquer lugar perto de um Wireless Access Point."]
+description: [
+"[\"\", \"Ligue ele à rede colocando no espaço do Ponto de Acesso. Abre com \", {\"keybind\": \"key.ae2.wireless_terminal\", \"color\": \"green\"}, \".\"]"
+""
+"O alcance é pequeno no começo. Os reforços vão no Ponto de Acesso."
+]
+icon: "ae2:wireless_crafting_terminal"
 dependencies: ["409F56B2FCF0D084"]
 tasks: [
 { id: "268D0C79EE72B2A9", type: "item", item: "ae2:wireless_crafting_terminal" }
 { id: "2608070B3680CE6B", type: "item", item: "ae2:wireless_access_point" }
 ]
 rewards: [
-{ id: "514C3F1769BA4F19", type: "xp", xp: 250 }
+{ id: "514C3F1769BA4F19", type: "item", item: "ae2:wireless_booster", count: 4 }
+{ id: "53ADFC4D49E88998", type: "xp", xp: 250 }
 ]
 }
 {
 id: "71CEF4C3C84E1F3E"
 title: "Célula de 64k"
-x: 10.0d
-y: 3.0d
-description: ["Espaço não é mais problema."]
+x: 11.0d
+y: 1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Espaço não é mais problema"
+description: [
+"Cabe muito mais, mas ainda são 63 tipos. Várias células menores às vezes valem mais que uma grande."
+]
+icon: "ae2:item_storage_cell_64k"
 dependencies: ["409F56B2FCF0D084"]
+optional: true
 tasks: [
 { id: "67ECE5122244A6FD", type: "item", item: "ae2:item_storage_cell_64k" }
 ]
@@ -204,6 +259,118 @@ rewards: [
 { id: "34ABB65A8C0D3355", type: "xp", xp: 400 }
 ]
 }
+{
+id: "290A62BA071B469B"
+title: "Sem limite de distância"
+x: 13.0d
+y: -1.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"Com esta carta no terminal e um anel quântico na base, ele funciona de \", {\"text\": \"qualquer lugar\", \"color\": \"yellow\"}, \", até de outra dimensão.\"]"
 ]
+icon: "ae2wtlib:quantum_bridge_card"
+dependencies: ["678C156FEF6E7D08"]
+optional: true
+tasks: [
+{ id: "3B486BD049AD4634", type: "item", item: "ae2wtlib:quantum_bridge_card" }
+]
+rewards: [
+{ id: "11D2D1A8DF629DBB", type: "item", item: "minecraft:ender_pearl", count: 8 }
+{ id: "573B3B94C6E156CC", type: "xp", xp: 500 }
+]
+}
+{
+id: "4235C7D47415E7FD"
+title: "Ensine uma receita"
+x: 4.0d
+y: 7.5d
+description: [
+"[\"\", \"* Grave a receita em um \", {\"text\": \"molde em branco\", \"color\": \"yellow\"}, \", no terminal de codificação.\"]"
+"* Coloque o molde no Pattern Provider."
+"* Encoste um Molecular Assembler nele."
+"* O Crafting Storage é o cérebro: sem ele o pedido não começa."
+""
+"Depois é só clicar no item e dizer quantos."
+]
+icon: "ae2:pattern_provider"
+dependencies: ["409F56B2FCF0D084"]
+hide_dependency_lines: true
+tasks: [
+{ id: "731D4ADEF73877B2", type: "item", item: "ae2:pattern_encoding_terminal" }
+{ id: "08736B0DE1F5B921", type: "item", item: "ae2:pattern_provider" }
+{ id: "511184A800791457", type: "item", item: "ae2:molecular_assembler" }
+{ id: "411CEE616BD68C7E", type: "advancement", advancement: "ajustes:quests/tem_d7bf1b9d78", criterion: "", title: "Um Crafting Storage", icon: "ae2:1k_crafting_storage" }
+]
+rewards: [
+{ id: "1BE1D159D41FB8B0", type: "item", item: "ae2:blank_pattern", count: 16 }
+{ id: "35DE0BD92A75A279", type: "xp", xp: 300 }
+]
+}
+{
+id: "4B1474915BB20754"
+title: "A rede usa suas máquinas"
+x: 6.0d
+y: 7.5d
+subtitle: "Tech Reborn, Create, todas"
+description: [
+"[\"\", \"Encoste o Pattern Provider na máquina e grave um molde de \", {\"text\": \"processamento\", \"color\": \"yellow\"}, \", com o que entra e o que sai.\"]"
+""
+"[\"\", \"O resultado precisa \", {\"text\": \"voltar para a rede\", \"color\": \"yellow\"}, \". Um Import Bus na saída resolve. Esquecer isso trava o pedido para sempre.\"]"
+]
+icon: "techreborn:alloy_smelter"
+dependencies: ["4235C7D47415E7FD"]
+tasks: [
+{ id: "04D6C780F9635E2C", type: "item", item: "ae2:import_bus" }
+{ id: "0C0570B5E3F4CFDF", type: "item", item: "ae2:pattern_provider", count: 2L }
+]
+rewards: [
+{ id: "049F4BB27B020497", type: "item", item: "ae2:blank_pattern", count: 16 }
+{ id: "6927C065B178547C", type: "xp", xp: 300 }
+]
+}
+{
+id: "5545F57F2606828C"
+title: "Estoque mínimo"
+x: 8.0d
+y: 6.7d
+description: [
+"Escolha o item, a quantidade que quer ter e o tamanho de cada pedido. Baixou, ele fabrica."
+""
+"Comece por processadores e cabos. Você nunca mais vai fazer um na mão."
+]
+icon: "merequester:requester"
+dependencies: ["4B1474915BB20754"]
+tasks: [
+{ id: "09C10ED6C58FE6F1", type: "item", item: "merequester:requester" }
+]
+rewards: [
+{ id: "7D6C18CAA288D9C6", type: "item", item: "ae2:engineering_processor", count: 4 }
+{ id: "76430FB6508B7190", type: "xp", xp: 250 }
+]
+}
+{
+id: "16C63C76F5E1D895"
+title: "Vários ao mesmo tempo"
+x: 8.0d
+y: 8.3d
+shape: "rsquare"
+size: 0.9d
+description: [
+"O Co-processador ao lado do Crafting Storage faz mais etapas de uma vez. E as cartas de aceleração vão dentro do Molecular Assembler."
+]
+icon: "ae2:crafting_accelerator"
+dependencies: ["4B1474915BB20754"]
+optional: true
+tasks: [
+{ id: "317C6591F1FF9424", type: "item", item: "ae2:crafting_accelerator", count: 2L }
+{ id: "22ABFFB16C42C75E", type: "item", item: "ae2:speed_card", count: 4L }
+]
+rewards: [
+{ id: "6E559FB3FD7D746F", type: "xp", xp: 250 }
+]
+}
+]
+subtitle: ["Todos os baús em uma tela. E depois a tela faz os itens"]
 title: "Applied Energistics 2"
 }

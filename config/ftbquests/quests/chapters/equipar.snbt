@@ -1,0 +1,341 @@
+{
+autofocus_id: "6FCB4AD23C649E14"
+default_quest_shape: ""
+filename: "equipar"
+group: "721C540047CF26B1"
+icon: "minecraft:netherite_chestplate"
+id: "09C78382559B3A1A"
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/raridade.png", order: -1, rotation: 0.0d, width: 6.0000d, x: 4.0d, y: -2.4d }
+{ height: 0.9d, image: "engrenagem:textures/quests/enfeites.png", order: -1, rotation: 0.0d, width: 9.9333d, x: 3.0d, y: 4.2d }
+]
+order_index: 12
+quest_links: [
+
+]
+quests: [
+{
+id: "60D3C3C496F8BD07"
+title: "Cada cor é uma raridade"
+x: 0.0d
+y: 0.0d
+shape: "gear"
+size: 1.6d
+subtitle: "Comum, incomum, raro, épico, mítico"
+description: [
+"[\"\", \"O nome colorido vem com \", {\"text\": \"bônus\", \"color\": \"yellow\"}, \": dano extra, vida roubada, mineração em área e muito mais.\"]"
+""
+"Quem dá isso: alguns mobs, baús de estrutura e chefes errantes. O Nether solta raridades melhores que a superfície, e o End melhores que o Nether."
+]
+icon: "zenith:gem_dust"
+tasks: [
+{ id: "172030A365384D16", type: "advancement", advancement: "ajustes:quests/raridade", criterion: "", title: "Tenha um item com raridade", icon: "minecraft:golden_sword" }
+]
+rewards: [
+{ id: "4FCFE1412BC6EC88", type: "item", item: "zenith:common_material", count: 4 }
+{ id: "2F49B35F9E5F534B", type: "xp", xp: 100 }
+]
+}
+{
+id: "3559308BCB4F6706"
+title: "Desmanche"
+x: 2.0d
+y: 0.0d
+subtitle: "Não venda, não jogue fora"
+description: [
+"[\"\", \"Item com raridade vira material daquela raridade. Gema vira \", {\"text\": \"pó\", \"color\": \"gold\"}, \".\"]"
+""
+"[\"\", \"Para a mesa você precisa do primeiro pó: jogue uma gema ruim no chão e deixe uma \", {\"text\": \"bigorna cair em cima\", \"color\": \"yellow\"}, \".\"]"
+""
+"Item sem raridade não entra. Ter um nome bonito, ou uma qualidade, não é raridade."
+]
+icon: "zenith:salvaging_table"
+dependencies: ["60D3C3C496F8BD07"]
+tasks: [
+{ id: "600BFDBB98081409", type: "item", item: "zenith:salvaging_table" }
+{ id: "2EED7B7BCC404578", type: "item", item: "zenith:gem_dust", count: 4L }
+]
+rewards: [
+{ id: "335D12B81E52141B", type: "item", item: "zenith:common_material", count: 8 }
+{ id: "23AD49424BB0AD36", type: "xp", xp: 150 }
+]
+}
+{
+id: "6FCB4AD23C649E14"
+title: "Lapidar gemas"
+x: 4.0d
+y: -1.0d
+subtitle: "Duas iguais viram uma melhor"
+description: [
+"[\"\", \"Duas gemas \", {\"text\": \"do mesmo tipo e do mesmo nível\", \"color\": \"yellow\"}, \", mais pó e material de raridade, dão uma do nível acima.\"]"
+""
+"[\"\", \"A ordem é: rachada, lascada, defeituosa, normal, impecável e \", {\"text\": \"perfeita\", \"color\": \"yellow\"}, \".\"]"
+"Escolha uma ou duas gemas e invista nelas. As outras viram pó."
+]
+icon: "zenith:gem_cutting_table"
+dependencies: ["3559308BCB4F6706"]
+tasks: [
+{ id: "4DF7124B53C5A7CA", type: "item", item: "zenith:gem_cutting_table" }
+]
+rewards: [
+{ id: "6CF253B23F0AC0CE", type: "item", item: "zenith:gem_dust", count: 8 }
+{ id: "60586791B1183586", type: "xp", xp: 150 }
+]
+}
+{
+id: "60D760FC925F2A3A"
+title: "Encaixar"
+x: 6.0d
+y: -1.0d
+description: [
+"Na bancada de ferraria: item na esquerda, gema na direita."
+""
+"[\"\", \"Sem espaço? O \", {\"text\": \"Sigilo\", \"color\": \"gold\"}, \" abre mais um soquete.\"]"
+"[\"\", \"Quer a gema de volta? O \", {\"text\": \"Sigilo de Retirada\", \"color\": \"gold\"}, \" tira todas sem quebrar nada.\"]"
+]
+icon: "minecraft:smithing_table"
+dependencies: ["6FCB4AD23C649E14"]
+tasks: [
+{ id: "5072BC4DB67A076F", type: "advancement", advancement: "zenith:affix/socket", criterion: "", title: "Encaixe uma gema", icon: "minecraft:smithing_table" }
+]
+rewards: [
+{ id: "1A565E08A546AF1B", type: "item", item: "zenith:gem_fused_slate", count: 4 }
+{ id: "4167CD7D97263AE3", type: "xp", xp: 150 }
+]
+}
+{
+id: "395321D539C5FF04"
+title: "Reforja"
+x: 4.0d
+y: 1.0d
+subtitle: "Pagar para ter sorte"
+description: [
+"Coloque o item, material da raridade que você quer e pó de gema. Ela mostra três resultados, e você escolhe."
+""
+"[\"\", \"Os bônus antigos \", {\"text\": \"somem\", \"color\": \"yellow\"}, \". Não reforje aquela espada boa que você achou sem pensar duas vezes.\"]"
+]
+icon: "zenith:simple_reforging_table"
+dependencies: ["3559308BCB4F6706"]
+tasks: [
+{ id: "431F7336A7247B85", type: "item", item: "zenith:simple_reforging_table" }
+]
+rewards: [
+{ id: "6502F2F9FE713984", type: "item", item: "zenith:uncommon_material", count: 4 }
+{ id: "334C607D67CF5032", type: "item", item: "zenith:gem_dust", count: 4 }
+{ id: "4EBB21438CF82818", type: "xp", xp: 200 }
+]
+}
+{
+id: "5DE8D7683F2626CE"
+title: "Reforja de verdade"
+x: 6.0d
+y: 1.0d
+subtitle: "Épico e mítico"
+description: [
+"[\"\", \"A mesa simples para no raro. Esta vai até o fim, e gasta \", {\"translate\": \"item.zenith.sigil_of_rebirth\", \"color\": \"gold\"}, \".\"]"
+""
+"[\"\", \"Pede netherite e dois \", {\"translate\": \"item.zenith.epic_material\", \"color\": \"gold\"}, \". Desmanche épicos para conseguir.\"]"
+]
+icon: "zenith:reforging_table"
+dependencies: ["395321D539C5FF04"]
+tasks: [
+{ id: "766E4AED46693AB8", type: "item", item: "zenith:reforging_table" }
+]
+rewards: [
+{ id: "5C29BC6587EF9C58", type: "item", item: "zenith:rare_material", count: 4 }
+{ id: "70D04417AA08BA00", type: "item", item: "zenith:sigil_of_rebirth", count: 4 }
+{ id: "2EA71D826F8F7A62", type: "xp", xp: 400 }
+]
+}
+{
+id: "18FD883D288AE217"
+title: "Mesa de Aprimoramento"
+x: 8.0d
+y: 1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Mexa em um bônus só"
+description: [
+"[\"\", \"Melhora ou troca \", {\"text\": \"um\", \"color\": \"yellow\"}, \" bônus e deixa os outros em paz. É o acabamento final do seu item preferido.\"]"
+]
+icon: "zenith:augmenting_table"
+dependencies: ["5DE8D7683F2626CE"]
+optional: true
+tasks: [
+{ id: "0DF5999D2D285A3C", type: "item", item: "zenith:augmenting_table" }
+]
+rewards: [
+{ id: "25C052E2F71B52EB", type: "xp", xp: 800 }
+]
+}
+{
+id: "297CCA8853E43B1C"
+title: "Mítico"
+x: 8.0d
+y: -1.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Laranja combina com você"
+description: [
+"Caia de um chefe ou saia da mesa de reforja, um item mítico é um item mítico."
+]
+icon: "zenith:mythic_material"
+dependencies: ["60D760FC925F2A3A"]
+optional: true
+tasks: [
+{ id: "2912243AC5327677", type: "advancement", advancement: "zenith:affix/mythic", criterion: "", title: "Tenha um item mítico", icon: "zenith:mythic_material" }
+]
+rewards: [
+{ id: "64C4832CD2783D6A", type: "item", item: "zenith:gem_dust", count: 16 }
+{ id: "243933E25C232352", type: "xp", xp: 800 }
+]
+}
+{
+id: "6216FA01A3966674"
+title: "Qualidade"
+x: 0.0d
+y: 6.5d
+shape: "diamond"
+size: 0.9d
+subtitle: "O outro nome estranho no item"
+description: [
+"[\"\", \"Ferramenta, arma e armadura \", {\"text\": \"feitas na bancada\", \"color\": \"yellow\"}, \" já nascem com uma qualidade, que dá atributos. Não tem nada a ver com a raridade: um item pode ter as duas.\"]"
+""
+"[\"\", \"Não gostou? Abra uma bigorna e use a aba de \", {\"text\": \"reforja\", \"color\": \"yellow\"}, \", com um \", {\"text\": \"fragmento\", \"color\": \"gold\"}, \". O item precisa estar inteiro, sem desgaste.\"]"
+"O de calcário sai de diorito no cortador de pedra. Nenhuma qualidade piora o item."
+]
+icon: "minecraft:anvil"
+optional: true
+tasks: [
+{ id: "218AA7E65A3CDD16", type: "advancement", advancement: "ajustes:quests/tem_04b7cc2c08", criterion: "", title: "Um fragmento de reforja", icon: "tiered:limestone_chunk" }
+]
+rewards: [
+{ id: "05A371FEE9A56F69", type: "item", item: "tiered:limestone_chunk", count: 4 }
+{ id: "593FB073EE873917", type: "xp", xp: 80 }
+]
+}
+{
+id: "27EF4E8EFA3DAF89"
+title: "Trims com efeito"
+x: 2.0d
+y: 5.6d
+subtitle: "O que conta é o material, não o desenho"
+description: [
+"Vale por peça, e quatro peças somam:"
+"[\"\", \"* \", {\"text\": \"Ferro:\", \"color\": \"yellow\"}, \" minera mais rápido.\"]"
+"[\"\", \"* \", {\"text\": \"Redstone:\", \"color\": \"yellow\"}, \" anda mais rápido.\"]"
+"[\"\", \"* \", {\"text\": \"Quartzo:\", \"color\": \"yellow\"}, \" mais XP.\"]"
+"[\"\", \"* \", {\"text\": \"Diamante:\", \"color\": \"yellow\"}, \" menos dano.\"]"
+"[\"\", \"* \", {\"text\": \"Esmeralda:\", \"color\": \"yellow\"}, \" desconto com aldeão.\"]"
+"[\"\", \"* \", {\"text\": \"Netherite:\", \"color\": \"yellow\"}, \" menos dano de fogo.\"]"
+"{@pagebreak}"
+"E os esquisitos, que são ótimos:"
+"[\"\", \"* \", {\"text\": \"Ouro:\", \"color\": \"yellow\"}, \" piglin ignora você, com uma peça só.\"]"
+"[\"\", \"* \", {\"text\": \"Tijolo do Nether:\", \"color\": \"yellow\"}, \" blaze ignora você. Com duas, o esqueleto Wither também.\"]"
+"[\"\", \"* \", {\"text\": \"Prismarinho:\", \"color\": \"yellow\"}, \" guardião ignora você.\"]"
+"[\"\", \"* \", {\"text\": \"Bola de slime:\", \"color\": \"yellow\"}, \" menos dano de queda, e você quica.\"]"
+"[\"\", \"* \", {\"text\": \"Couro:\", \"color\": \"yellow\"}, \" sobe bloco sem pular.\"]"
+]
+icon: "minecraft:coast_armor_trim_smithing_template"
+tasks: [
+{ id: "19C4A8E930D1CC79", type: "advancement", advancement: "minecraft:adventure/trim_with_any_armor_pattern", criterion: "", title: "Ponha um trim", icon: "minecraft:coast_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "5C2003B3E4E2B1FA", type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "18AFDFA22734B888", type: "xp", xp: 150 }
+]
+}
+{
+id: "3F54BD662B433CC6"
+title: "Costureiro das ruínas"
+x: 4.0d
+y: 5.6d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"Use todos os moldes raros, um de cada. A coleção está em \", {\"text\": \"Coleções\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"665F400EB66BAD24\"}}, \".\"]"
+]
+icon: "minecraft:silence_armor_trim_smithing_template"
+dependencies: ["27EF4E8EFA3DAF89"]
+optional: true
+tasks: [
+{ id: "0AD998B0036DDD4B", type: "advancement", advancement: "minecraft:adventure/trim_with_all_exclusive_armor_patterns", criterion: "", title: "Use todos os moldes raros", icon: "minecraft:silence_armor_trim_smithing_template" }
+]
+rewards: [
+{ id: "44401D33B96AAF18", type: "item", item: "minecraft:netherite_scrap", count: 4 }
+{ id: "3E2C2ACD59DFBD01", type: "xp", xp: 1500 }
+]
+}
+{
+id: "19C112976E81AFDC"
+title: "Artefatos"
+x: 2.0d
+y: 7.4d
+subtitle: "Pulo duplo, garra, chapéu que dá sorte"
+description: [
+"[\"\", \"Itens de \", {\"text\": \"vestir\", \"color\": \"yellow\"}, \", cada um com um poder que não acaba. Ficam em baús de estrutura e em acampamentos abandonados embaixo da terra.\"]"
+""
+"Clique com o direito para vestir, ou use os espaços do lado da armadura no inventário."
+"[\"\", {\"text\": \"Cuidado:\", \"color\": \"yellow\"}, \" alguns desses baús são mímicos. Eles mordem, e por dentro têm artefato.\"]"
+]
+icon: "artifacts:cloud_in_a_bottle"
+tasks: [
+{ id: "519434A717991841", type: "advancement", advancement: "ajustes:quests/tem_8d647d5aed", criterion: "", title: "Ache um artefato", icon: "artifacts:cloud_in_a_bottle" }
+]
+rewards: [
+{ id: "56606B22DC94A00B", type: "item", item: "minecraft:golden_apple" }
+{ id: "72D9BD92519347E6", type: "xp", xp: 200 }
+]
+}
+{
+id: "2347D1C9CFEC4960"
+title: "O baú mordeu"
+x: 4.0d
+y: 7.4d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Mate um mímico"
+description: [
+"Baú no escuro, embaixo da terra, sozinho? Desconfie. Bata antes de abrir."
+""
+"Boas combinações para o que sair:"
+"[\"\", \"* \", {\"text\": \"Mineração:\", \"color\": \"yellow\"}, \" \", {\"translate\": \"item.artifacts.digging_claws\", \"color\": \"gold\"}, \", \", {\"translate\": \"item.artifacts.lucky_scarf\", \"color\": \"gold\"}, \" e \", {\"translate\": \"item.artifacts.pickaxe_heater\", \"color\": \"gold\"}, \".\"]"
+"[\"\", \"* \", {\"text\": \"Farm de XP:\", \"color\": \"yellow\"}, \" \", {\"translate\": \"item.artifacts.golden_hook\", \"color\": \"gold\"}, \" e \", {\"translate\": \"item.artifacts.superstitious_hat\", \"color\": \"gold\"}, \".\"]"
+"[\"\", \"* \", {\"text\": \"Sobrevivência:\", \"color\": \"yellow\"}, \" \", {\"translate\": \"item.artifacts.crystal_heart\", \"color\": \"gold\"}, \" e \", {\"translate\": \"item.artifacts.cross_necklace\", \"color\": \"gold\"}, \".\"]"
+]
+icon: "minecraft:chest"
+dependencies: ["19C112976E81AFDC"]
+optional: true
+tasks: [
+{ id: "589E7BE6E2CBDE97", type: "advancement", advancement: "artifacts:chest_slayer", criterion: "", title: "Mate um mímico", icon: "minecraft:chest" }
+]
+rewards: [
+{ id: "160F6DEE031C3462", type: "item", item: "minecraft:diamond", count: 2 }
+{ id: "3489DF64580544ED", type: "xp", xp: 300 }
+]
+}
+{
+id: "40C00B8EF898CB7B"
+title: "Poção que não acaba"
+x: 6.0d
+y: 7.4d
+subtitle: "Amuletos de poção"
+description: [
+"[\"\", \"Três poções iguais e pó de blaze viram um \", {\"text\": \"amuleto\", \"color\": \"yellow\"}, \", que mantém o efeito enquanto dura.\"]"
+""
+"[\"\", \"Erro clássico: deixar no inventário. Ele só funciona \", {\"text\": \"vestido\", \"color\": \"yellow\"}, \", no espaço de amuleto. Clique com o direito para ligar.\"]"
+]
+icon: "zenith:potion_charm"
+dependencies: ["19C112976E81AFDC"]
+tasks: [
+{ id: "112F9DFA4998F498", type: "item", item: "zenith:potion_charm" }
+]
+rewards: [
+{ id: "1A84E04D3FF969A2", type: "item", item: "minecraft:blaze_powder", count: 8 }
+{ id: "396FFFB3D7EAE69C", type: "xp", xp: 200 }
+]
+}
+]
+subtitle: ["Quatro jeitos de deixar uma espada absurda, e eles se somam"]
+title: "Equipamento"
+}

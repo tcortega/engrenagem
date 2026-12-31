@@ -7,8 +7,10 @@
 	drop_book_on_death: false
 	drop_loot_crates: false
 	grid_scale: 0.5d
+	icon: "create:cogwheel"
 	pause_game: false
 	progression_mode: "flexible"
+	show_lock_icons: false
 	title: "Engrenagem"
 	version: 13
 }

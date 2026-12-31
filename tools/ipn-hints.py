@@ -15,7 +15,10 @@ SCREENS = {
     "create": ("create-fabric-", r"com/simibubi/create/content/(?:\w+/)+(?:Blueprint|Toolbox|FactoryPanelSetItem|AttributeFilter|Filter|PackageFilter|PackagePort|"
                r"RedstoneRequester|StockKeeperCategory|StockKeeperRequest|LinkedController|Schematicannon|SchematicTable|Schedule)Screen"),
     "tierify": ("Tierify-", r"elocindev/tierify/screen/client/\w+Screen"),
+    "fwaystones": ("wraith-waystones-", r"wraith/fwaystones/screen/\w+Screen"),
 }
+# telas sem inventario nenhum: nenhum botao do IPN
+SEM_INVENTARIO = ("fwaystones",)
 HINT = {"playerSideOnly": True, "buttonHints": {b: {"hide": True} for b in
         ("CONTINUOUS_CRAFTING", "MOVE_TO_CONTAINER", "MOVE_TO_PLAYER")}}
 
@@ -25,5 +28,5 @@ for name, (prefix, pattern) in SCREENS.items():
     found = sorted(m[1].replace("/", ".") for n in zipfile.ZipFile(jar).namelist()
                    if (m := re.fullmatch(f"({pattern})\\.class", n)))
     assert found, name
-    (OUT / f"{name}.json").write_text(json.dumps({c: HINT for c in found}, indent=2) + "\n")
+    (OUT / f"{name}.json").write_text(json.dumps({c: {"ignore": True} if name in SEM_INVENTARIO else HINT for c in found}, indent=2) + "\n")
     print(name, len(found), "telas")

@@ -1,0 +1,14 @@
+{
+  "wraith.fwaystones.screen.AbyssScreen": {
+    "ignore": true
+  },
+  "wraith.fwaystones.screen.PocketWormholeScreen": {
+    "ignore": true
+  },
+  "wraith.fwaystones.screen.UniversalWaystoneScreen": {
+    "ignore": true
+  },
+  "wraith.fwaystones.screen.WaystoneBlockScreen": {
+    "ignore": true
+  }
+}

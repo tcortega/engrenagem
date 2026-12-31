@@ -1,34 +1,63 @@
 {
+autofocus_id: "5EE76498698ABD66"
 default_quest_shape: ""
 filename: "create"
-group: ""
+group: "56AD0ABDFB3DE269"
 icon: "create:cogwheel"
 id: "7A8847B0C3318327"
-order_index: 3
-quest_links: [ ]
+images: [
+{ height: 0.9d, image: "engrenagem:textures/quests/giro.png", order: -1, rotation: 0.0d, width: 3.8000d, x: 4.0d, y: -3.2d }
+{ height: 0.9d, image: "engrenagem:textures/quests/latao.png", order: -1, rotation: 0.0d, width: 4.7667d, x: 4.0d, y: 4.7d }
+{ height: 0.9d, image: "engrenagem:textures/quests/trilhos.png", order: -1, rotation: 0.0d, width: 2.0333d, x: 3.0d, y: 12.6d }
+]
+order_index: 6
+quest_links: [
+
+]
 quests: [
 {
 id: "5EED8F2D75365452"
-title: "Andesite Alloy"
+title: "O mod das engrenagens"
 x: 0.0d
 y: 0.0d
-description: ["Andesito com pepita de ferro ou de zinco. É a base de tudo no Create.", "O minério de zinco só aparece em área nova do mapa, abaixo da altura 70."]
+shape: "gear"
+size: 1.6d
+subtitle: "Sem cabo, sem caixa, só movimento"
+description: [
+"[\"\", \"No Create as máquinas ficam no mundo, e você \", {\"text\": \"vê\", \"color\": \"yellow\"}, \" elas trabalharem.\"]"
+""
+"[\"\", \"O básico de tudo é a \", {\"translate\": \"item.create.andesite_alloy\", \"color\": \"gold\"}, \": andesito com pepita de ferro ou de zinco.\"]"
+"Faça muita. Muita mesmo."
+""
+"O zinco só aparece em pedaço do mapa que ninguém visitou antes. Não achou perto da base? Ande."
+]
+icon: "create:andesite_alloy"
 tasks: [
 { id: "43DDDF2C83F2FBE5", type: "item", item: "create:andesite_alloy", count: 16L }
 ]
 rewards: [
-{ id: "4F44FC2C0E05B0FF", type: "item", item: "minecraft:andesite", count: 16 }
+{ id: "4F44FC2C0E05B0FF", type: "item", item: "minecraft:andesite", count: 32 }
 { id: "3F2E94F1B8F4B662", type: "xp", xp: 50 }
 ]
 }
 {
 id: "376E5D96B3FF7553"
-title: "Não sabe usar?"
+title: "Tutorial de graça"
 x: 0.0d
-y: 2.0d
-description: ["Passe o mouse em um item do Create e segure W: abre uma animação mostrando como ele funciona."]
+y: 1.8d
+shape: "diamond"
+size: 0.9d
+subtitle: "Segure W em cima do item"
+description: [
+"[\"\", \"Passe o mouse em uma peça do Create e segure \", {\"keybind\": \"key.ponder.ponder\", \"color\": \"green\"}, \". Abre uma animação 3D ensinando a usar.\"]"
+""
+"Sério, use isto. É melhor que qualquer vídeo e que qualquer texto daqui."
+]
+icon: "minecraft:spyglass"
+dependencies: ["5EED8F2D75365452"]
+optional: true
 tasks: [
-{ id: "1307D266CB7BC20E", type: "checkmark", title: "Entendi" }
+{ id: "1307D266CB7BC20E", type: "checkmark", title: "Vi uma animação" }
 ]
 rewards: [
 { id: "582D05C249A82DD2", type: "xp", xp: 30 }
@@ -39,7 +68,13 @@ id: "28B5CD587559D12A"
 title: "Primeira rotação"
 x: 2.0d
 y: 0.0d
-description: ["O Create gira em vez de usar cabo. A roda de água gira com água corrente encostada nela.", "Shafts e cogwheels levam o giro até as máquinas."]
+description: [
+"[\"\", \"Coloque a roda e faça água \", {\"text\": \"correr\", \"color\": \"yellow\"}, \" encostada nela. Água parada não gira.\"]"
+""
+"Eixo leva o giro em linha reta. Engrenagem leva para o lado e inverte o sentido."
+"Engrenagem pequena ligada na grande muda a velocidade."
+]
+icon: "create:water_wheel"
 dependencies: ["5EED8F2D75365452"]
 tasks: [
 { id: "46FDA47F92BF578A", type: "item", item: "create:water_wheel" }
@@ -55,117 +90,465 @@ rewards: [
 id: "65B5F840547B4414"
 title: "Óculos de engenheiro"
 x: 2.0d
-y: 2.0d
-description: ["Com eles no rosto, olhe para uma máquina e veja a velocidade e quanto stress ela usa.", "Se o stress passar do limite, tudo para."]
-dependencies: ["5EED8F2D75365452"]
+y: 1.8d
+subtitle: "Por que parou? Os óculos contam"
+description: [
+"[\"\", \"Com eles no rosto, olhe para uma peça e veja velocidade e \", {\"text\": \"stress\", \"color\": \"yellow\"}, \".\"]"
+""
+"[\"\", \"Cada máquina pesa um tanto. Quando a soma passa do que a sua fonte aguenta, \", {\"text\": \"tudo para\", \"color\": \"yellow\"}, \" ao mesmo tempo.\"]"
+"Solução: mais rodas, nunca menos máquinas."
+]
+icon: "create:goggles"
+dependencies: ["28B5CD587559D12A"]
 tasks: [
 { id: "2A9F4D12375CE337", type: "item", item: "create:goggles" }
 ]
 rewards: [
-{ id: "0D469ECFAA68A9E0", type: "xp", xp: 50 }
+{ id: "0D469ECFAA68A9E0", type: "item", item: "create:wrench" }
+{ id: "6061F2DF81A9519D", type: "xp", xp: 50 }
+]
+}
+{
+id: "52C77A19DF59BABD"
+title: "Roda grande ou moinho"
+x: 2.0d
+y: -1.8d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Mais força, mesma preguiça"
+description: [
+"A roda de água grande aguenta bem mais que a pequena."
+"[\"\", \"Tem lã sobrando? O moinho de vento usa velas em volta de um \", {\"translate\": \"block.create.windmill_bearing\", \"color\": \"gold\"}, \" e não precisa de água.\"]"
+]
+icon: "create:large_water_wheel"
+dependencies: ["28B5CD587559D12A"]
+optional: true
+tasks: [
+{ id: "38CFEF1F08F5F89A", type: "advancement", advancement: "ajustes:quests/tem_345c4839d6", criterion: "", title: "Roda grande ou moinho", icon: "create:large_water_wheel" }
+]
+rewards: [
+{ id: "282B3B93EBAE176A", type: "item", item: "create:andesite_alloy", count: 12 }
+{ id: "22EAB8B590295A27", type: "xp", xp: 80 }
 ]
 }
 {
 id: "5EE76498698ABD66"
-title: "Mechanical Press"
+title: "Prensa"
 x: 4.0d
 y: 0.0d
-description: ["Transforma lingote em chapa. O item pode ficar no chão, em um Depot ou em uma esteira."]
+subtitle: "BONK"
+description: [
+"[\"\", \"Transforma lingote em chapa. Coloque o lingote em um \", {\"translate\": \"block.create.depot\", \"color\": \"gold\"}, \" embaixo dela.\"]"
+""
+"Com uma bacia embaixo, ela compacta: nove lingotes viram bloco."
+]
+icon: "create:mechanical_press"
 dependencies: ["28B5CD587559D12A"]
 tasks: [
 { id: "162DFBDA71EF71FF", type: "item", item: "create:mechanical_press" }
 { id: "628D3597119C9BA1", type: "item", item: "create:depot" }
 ]
 rewards: [
-{ id: "126486074CE61156", type: "xp", xp: 80 }
+{ id: "126486074CE61156", type: "item", item: "minecraft:iron_ingot", count: 12 }
+{ id: "2CFA6F0AE062C425", type: "xp", xp: 80 }
+]
+}
+{
+id: "3A7A3EA2B438A990"
+title: "Esteira e funil"
+x: 6.0d
+y: 0.0d
+subtitle: "Aqui começa a fábrica"
+description: [
+"Clique com a esteira em dois eixos e ela liga um no outro. Itens andam em cima dela, e você também."
+""
+"[\"\", \"O \", {\"text\": \"Funil\", \"color\": \"gold\"}, \" põe e tira coisas de baú e de máquina. Clique nele com a chave para trocar o sentido.\"]"
+]
+icon: "create:belt_connector"
+dependencies: ["5EE76498698ABD66"]
+tasks: [
+{ id: "1E36905E069CE1A9", type: "item", item: "create:belt_connector", count: 2L }
+{ id: "30805628390884B5", type: "item", item: "create:andesite_funnel", count: 2L }
+]
+rewards: [
+{ id: "53BF837615F2E640", type: "item", item: "minecraft:dried_kelp", count: 16 }
+{ id: "033789B18FD9D171", type: "xp", xp: 80 }
+]
+}
+{
+id: "7C951F6E62104639"
+title: "Ventilador faz tudo"
+x: 4.0d
+y: -1.8d
+subtitle: "Lava, água e fogo de alma"
+description: [
+"O que passa na frente do vento muda conforme o que está entre os dois:"
+"[\"\", \"* \", {\"text\": \"Lava:\", \"color\": \"yellow\"}, \" assa pilhas inteiras de graça.\"]"
+"[\"\", \"* \", {\"text\": \"Água:\", \"color\": \"yellow\"}, \" lava. Minério triturado vira pepita, e cascalho pode dar ferro.\"]"
+"[\"\", \"* \", {\"text\": \"Fogo:\", \"color\": \"yellow\"}, \" defuma comida.\"]"
+]
+icon: "create:encased_fan"
+dependencies: ["28B5CD587559D12A"]
+tasks: [
+{ id: "48AD1031FB4D23BF", type: "item", item: "create:encased_fan" }
+]
+rewards: [
+{ id: "65478150C028140C", type: "item", item: "minecraft:lava_bucket" }
+{ id: "3F2A35D1415053F7", type: "xp", xp: 80 }
+]
+}
+{
+id: "1F3FA78F91403E85"
+title: "Rodas de Trituração"
+x: 6.0d
+y: -1.8d
+subtitle: "Não coloque o dedo"
+description: [
+"[\"\", \"Duas rodas lado a lado, girando uma \", {\"text\": \"contra\", \"color\": \"yellow\"}, \" a outra. O que cai no meio sai triturado.\"]"
+""
+"Bloco de minério rende um e muitas vezes dois triturados, e ainda solta XP. Depois lave no ventilador."
+"[\"\", \"Monte com o \", {\"text\": \"Fabricador Mecânico\", \"color\": \"gold\"}, \": a receita não cabe na bancada.\"]"
+]
+icon: "create:crushing_wheel"
+dependencies: ["7C951F6E62104639", "5EE76498698ABD66"]
+tasks: [
+{ id: "52BC788D9ABB7422", type: "item", item: "create:crushing_wheel", count: 2L }
+]
+rewards: [
+{ id: "05E340FB14A64BEE", type: "item", item: "minecraft:raw_iron", count: 16 }
+{ id: "29B578687EE09012", type: "xp", xp: 150 }
 ]
 }
 {
 id: "66897E412AAC8A1B"
-title: "Mechanical Mixer"
+title: "Misturador"
 x: 4.0d
-y: 2.0d
-description: ["Mistura itens e líquidos em um Basin."]
+y: 1.8d
+description: [
+"[\"\", \"Vai em cima de uma bacia, com \", {\"text\": \"um bloco de ar entre os dois\", \"color\": \"yellow\"}, \". Mistura itens e líquidos.\"]"
+""
+"Aqui a liga de andesito sai mais fácil, e é aqui que nasce o latão."
+]
+icon: "create:mechanical_mixer"
 dependencies: ["28B5CD587559D12A"]
 tasks: [
 { id: "2E212B7047F447EE", type: "item", item: "create:mechanical_mixer" }
 { id: "4B5CF38053F26F8F", type: "item", item: "create:basin" }
 ]
 rewards: [
-{ id: "07B825509999F226", type: "xp", xp: 80 }
+{ id: "07B825509999F226", type: "item", item: "create:andesite_alloy", count: 8 }
+{ id: "3368112FE729E831", type: "xp", xp: 80 }
+]
+}
+{
+id: "70303835011DDE8E"
+title: "Serra, broca e colheitadeira"
+x: 8.0d
+y: 0.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Coloque em um carrinho. Confie"
+description: [
+"Paradas, serra corta madeira e broca quebra bloco."
+""
+"[\"\", \"O segredo é colar elas em algo que \", {\"text\": \"anda\", \"color\": \"yellow\"}, \". Com um \", {\"translate\": \"block.create.cart_assembler\", \"color\": \"gold\"}, \" ou um pistão, sai um túnel, uma fazenda ou um desmatamento.\"]"
+]
+icon: "create:mechanical_saw"
+dependencies: ["3A7A3EA2B438A990"]
+optional: true
+tasks: [
+{ id: "29D7DDC557485299", type: "advancement", advancement: "ajustes:quests/tem_0c0905724c", criterion: "", title: "Faça uma das três", icon: "create:mechanical_saw" }
+{ id: "41B23A5EB2C2F49B", type: "item", item: "create:super_glue" }
+]
+rewards: [
+{ id: "38C04B2130384534", type: "item", item: "create:andesite_alloy", count: 16 }
+{ id: "0DEB46C317FA3006", type: "xp", xp: 100 }
 ]
 }
 {
 id: "1B835A3B449AE5EE"
 title: "Giro vira energia"
-x: 4.0d
-y: -2.0d
-description: ["O Alternator transforma rotação em energia, que serve para o Powah e o resto das máquinas.", "O Electric Motor faz o contrário."]
-dependencies: ["28B5CD587559D12A"]
+x: 8.0d
+y: -1.8d
+subtitle: "A ponte para os outros mods"
+description: [
+"O Alternator transforma rotação em energia. Ela alimenta o Tech Reborn, o Powah e o AE2."
+""
+"[\"\", \"O \", {\"text\": \"Motor Elétrico\", \"color\": \"gold\"}, \" faz o contrário: gira usando energia. Com um reator do Powah, adeus roda de água.\"]"
+]
+icon: "createaddition:alternator"
+dependencies: ["1F3FA78F91403E85"]
 tasks: [
 { id: "272EADDD6561B7C8", type: "item", item: "createaddition:alternator" }
 ]
 rewards: [
-{ id: "4E342517A30551C6", type: "xp", xp: 120 }
+{ id: "4E342517A30551C6", type: "item", item: "createaddition:copper_spool", count: 2 }
+{ id: "67EE67C18A7F4996", type: "xp", xp: 150 }
 ]
 }
 {
 id: "036B1A56D005377A"
-title: "Blaze Burner"
-x: 6.0d
-y: 2.0d
-description: ["Clique com o Empty Blaze Burner em um blaze para prender ele. Com combustível, ele esquenta o Basin."]
+title: "Prenda um blaze"
+x: 0.0d
+y: 7.0d
+subtitle: "Ele até gosta"
+description: [
+"[\"\", \"Clique com o \", {\"text\": \"Queimador Vazio\", \"color\": \"gold\"}, \" em um blaze, ou em um spawner de blaze.\"]"
+""
+"Coloque ele embaixo da bacia e dê combustível: carvão, madeira, o que queimar."
+]
+icon: "create:blaze_burner"
 dependencies: ["66897E412AAC8A1B"]
+hide_dependency_lines: true
 tasks: [
 { id: "5960CEA8ECBCE2C7", type: "item", item: "create:blaze_burner" }
 ]
 rewards: [
-{ id: "6816D58789273252", type: "xp", xp: 120 }
+{ id: "6816D58789273252", type: "item", item: "minecraft:coal", count: 32 }
+{ id: "00FE9618BB2E7C93", type: "xp", xp: 120 }
 ]
 }
 {
 id: "6230C5CCAC1D71CD"
 title: "Latão"
-x: 8.0d
-y: 1.0d
-description: ["Cobre e zinco no mixer, com um Blaze Burner aceso embaixo do Basin.", "O latão do Tech Reborn também serve."]
-dependencies: ["036B1A56D005377A", "5EE76498698ABD66"]
+x: 2.0d
+y: 7.0d
+subtitle: "Metade do mod estava trancada atrás disto"
+description: [
+"Um cobre e um zinco, na bacia com misturador e queimador aceso. Saem dois."
+""
+"O latão do Tech Reborn também serve. Aqui um metal é um metal, não importa de que mod."
+]
+icon: "create:brass_ingot"
+dependencies: ["036B1A56D005377A"]
 tasks: [
 { id: "6E51EEB4BAA46EBE", type: "item", item: "create:brass_ingot", count: 8L }
 ]
 rewards: [
-{ id: "028099EB7B4BA1C1", type: "xp", xp: 120 }
+{ id: "028099EB7B4BA1C1", type: "item", item: "create:zinc_ingot", count: 8 }
+{ id: "5D102687A9DCC8FA", type: "xp", xp: 120 }
+]
+}
+{
+id: "4F1C08047D0A4190"
+title: "Fabricador e Executor"
+x: 4.0d
+y: 6.1d
+description: [
+"[\"\", \"Os Fabricadores montam receitas \", {\"text\": \"maiores que 3x3\", \"color\": \"yellow\"}, \". Encoste vários e aponte todos na mesma direção com a chave.\"]"
+""
+"[\"\", \"O \", {\"text\": \"Executor\", \"color\": \"gold\"}, \" é uma mão: coloca, usa e bate com o que você der para ele.\"]"
+]
+icon: "create:mechanical_crafter"
+dependencies: ["6230C5CCAC1D71CD"]
+tasks: [
+{ id: "541D61E70F46A83A", type: "item", item: "create:mechanical_crafter", count: 9L }
+{ id: "1C67D364D8E4EC08", type: "item", item: "create:deployer" }
+]
+rewards: [
+{ id: "58898D35A53F81D6", type: "item", item: "create:brass_ingot", count: 8 }
+{ id: "0AD566714DD797C5", type: "xp", xp: 180 }
 ]
 }
 {
 id: "73D10B6750B79E44"
-title: "Precision Mechanism"
-x: 10.0d
-y: 0.0d
-description: ["É montado em etapas, na linha de montagem. Veja a sequência no EMI."]
-dependencies: ["6230C5CCAC1D71CD"]
+title: "Mecanismo de Precisão"
+x: 6.0d
+y: 6.1d
+subtitle: "A primeira linha de montagem"
+description: [
+"[\"\", \"Uma chapa de ouro recebe engrenagem, engrenagem grande e pepita de ferro. \", {\"text\": \"Cinco voltas.\", \"color\": \"yellow\"}]"
+""
+"Faça a esteira dar a volta por três Executores. Às vezes sai errado e vira sucata, é normal."
+]
+icon: "create:precision_mechanism"
+dependencies: ["4F1C08047D0A4190"]
 tasks: [
-{ id: "1A56D035889B898E", type: "item", item: "create:precision_mechanism" }
+{ id: "1A56D035889B898E", type: "item", item: "create:precision_mechanism", count: 2L }
 ]
 rewards: [
-{ id: "5F3CA2DB752EA660", type: "xp", xp: 250 }
+{ id: "5F3CA2DB752EA660", type: "item", item: "minecraft:gold_ingot", count: 12 }
+{ id: "71B1AD8505003B0F", type: "xp", xp: 250 }
+]
+}
+{
+id: "649CB02D6614085A"
+title: "Braço Mecânico"
+x: 8.0d
+y: 6.1d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Seu primeiro funcionário"
+description: [
+"[\"\", \"Com ele \", {\"text\": \"na mão\", \"color\": \"yellow\"}, \", clique de onde ele tira e aonde ele põe. Só depois coloque no chão.\"]"
+""
+"Todo mundo coloca primeiro e fica olhando para um braço parado."
+]
+icon: "create:mechanical_arm"
+dependencies: ["73D10B6750B79E44"]
+optional: true
+tasks: [
+{ id: "04AE9F71E176A7B5", type: "item", item: "create:mechanical_arm" }
+]
+rewards: [
+{ id: "681D78D065B263C3", type: "xp", xp: 200 }
+]
+}
+{
+id: "22D305A013FEF550"
+title: "Motor a vapor"
+x: 4.0d
+y: 7.9d
+subtitle: "A maior força do Create"
+description: [
+"[\"\", \"Uma caldeira de \", {\"text\": \"tanques\", \"color\": \"gold\"}, \", queimadores embaixo e motores na lateral. Ela precisa de \", {\"text\": \"água entrando sem parar\", \"color\": \"yellow\"}, \".\"]"
+""
+"Quanto maior a caldeira, mais fogo e mais água ela pede. Os óculos mostram o que está faltando."
+]
+icon: "create:steam_engine"
+dependencies: ["6230C5CCAC1D71CD"]
+tasks: [
+{ id: "6ADC01274B6E2C7B", type: "item", item: "create:steam_engine", count: 2L }
+{ id: "322EDDC082C31011", type: "item", item: "create:fluid_tank", count: 8L }
+]
+rewards: [
+{ id: "2FFB9FDA1B01D366", type: "item", item: "minecraft:copper_block", count: 4 }
+{ id: "7A85A77BDFAC8AFB", type: "xp", xp: 250 }
+]
+}
+{
+id: "1A46222F881BB2E9"
+title: "Canhão de batata"
+x: 2.0d
+y: 8.8d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Não perguntamos o porquê"
+description: [
+"Atira batata, cenoura, melancia e até bolo. Cada munição faz uma coisa."
+""
+"É uma arma de verdade. Uma arma muito boba de verdade."
+]
+icon: "create:potato_cannon"
+dependencies: ["6230C5CCAC1D71CD"]
+optional: true
+tasks: [
+{ id: "55950D221E9309C8", type: "item", item: "create:potato_cannon" }
+]
+rewards: [
+{ id: "11FC13BCCC119B88", type: "item", item: "minecraft:potato", count: 64 }
+{ id: "16F96E83F0D2EF36", type: "xp", xp: 150 }
+]
+}
+{
+id: "7FE185A3D40AF77E"
+title: "Construção impressa"
+x: 6.0d
+y: 8.8d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"Salve uma construção em um \", {\"text\": \"esquema\", \"color\": \"gold\"}, \" e o canhão monta outra igual, usando blocos de um baú ao lado. Ele anda a pólvora.\"]"
+""
+"Ótimo para copiar aquela farm que deu certo."
+]
+icon: "create:schematicannon"
+dependencies: ["22D305A013FEF550"]
+optional: true
+tasks: [
+{ id: "6169FA83DC15F9B6", type: "item", item: "create:schematicannon" }
+]
+rewards: [
+{ id: "3FF5752367C94C63", type: "item", item: "minecraft:gunpowder", count: 16 }
+{ id: "71D28145FDF1F8FE", type: "xp", xp: 150 }
 ]
 }
 {
 id: "6CB509555C43BD3A"
-title: "Trem"
-x: 10.0d
-y: 2.0d
-description: ["Coloque trilhos e uma Train Station, e monte o trem por ela."]
-dependencies: ["6230C5CCAC1D71CD"]
+title: "Trilho e estação"
+x: 0.0d
+y: 14.0d
+description: [
+"Coloque dois trilhos e clique de um para o outro: a curva se monta sozinha."
+""
+"A estação fica ao lado do trilho e é nela que o trem é montado. Agachar enquanto coloca deixa a curva mais certinha."
+]
+icon: "create:track_station"
+dependencies: ["73D10B6750B79E44"]
+hide_dependency_lines: true
 tasks: [
 { id: "22297B3FC012BF7B", type: "item", item: "create:track", count: 32L }
 { id: "6E7864F65F8C213C", type: "item", item: "create:track_station" }
 ]
 rewards: [
-{ id: "7DBD312A275E6381", type: "xp", xp: 250 }
+{ id: "7DBD312A275E6381", type: "item", item: "create:railway_casing", count: 4 }
+{ id: "67831D6411D90122", type: "xp", xp: 250 }
+]
+}
+{
+id: "21B7147BCA313A4E"
+title: "Todos a bordo"
+x: 2.0d
+y: 14.0d
+description: [
+"[\"\", \"Na estação, modo de montagem: coloque um rodeiro no trilho, construa em cima com cola, e ponha os \", {\"text\": \"Controles\", \"color\": \"gold\"}, \" no vagão da frente.\"]"
+""
+"Clique nos controles para dirigir."
+]
+icon: "create:controls"
+dependencies: ["6CB509555C43BD3A"]
+tasks: [
+{ id: "4267B3F6DA835D2E", type: "advancement", advancement: "create:train", criterion: "", title: "Monte um trem", icon: "create:controls" }
+]
+rewards: [
+{ id: "228C4C33B42C39F5", type: "item", item: "create:track", count: 64 }
+{ id: "32B3CD58EA4AADEF", type: "xp", xp: 300 }
+]
+}
+{
+id: "3FFC03762B94C2B1"
+title: "Trem sem motorista"
+x: 4.0d
+y: 14.0d
+subtitle: "Pontual, ao contrário de você"
+description: [
+"[\"\", \"Um blaze no queimador ou um maquinista do Steam 'n' Rails segura o \", {\"text\": \"Horário\", \"color\": \"gold\"}, \" e o trem viaja sozinho.\"]"
+""
+"Escreva as estações na ordem e o tempo de espera em cada uma. Com sinais no trilho, dois trens dividem a mesma linha."
+]
+icon: "create:schedule"
+dependencies: ["21B7147BCA313A4E"]
+tasks: [
+{ id: "3284BB681769302F", type: "item", item: "create:schedule" }
+{ id: "049F916C5B4E2C71", type: "item", item: "create:track_signal", count: 2L }
+]
+rewards: [
+{ id: "49918FEAF4BF1239", type: "item", item: "create:track", count: 64 }
+{ id: "69AE3699ABF821A2", type: "xp", xp: 300 }
+]
+}
+{
+id: "2854F344706AAFBD"
+title: "Contrate um maquinista"
+x: 6.0d
+y: 14.0d
+shape: "rsquare"
+size: 0.9d
+description: [
+"[\"\", \"Coloque um boné de maquinista em cima de um \", {\"translate\": \"block.create.andesite_casing\", \"color\": \"gold\"}, \". Ele ganha pernas, olhos e carteira de trabalho.\"]"
+]
+icon: "railways:white_conductor_cap"
+dependencies: ["3FFC03762B94C2B1"]
+optional: true
+tasks: [
+{ id: "2BBB5DF2B5955C4B", type: "advancement", advancement: "ajustes:quests/tem_5d70d320fc", criterion: "", title: "Tenha um boné de maquinista", icon: "railways:white_conductor_cap" }
+]
+rewards: [
+{ id: "7025F53583A814CD", type: "item", item: "railways:conductor_whistle" }
+{ id: "6498135193A9D30D", type: "xp", xp: 150 }
 ]
 }
 ]
+subtitle: ["Tudo gira. Você também vai"]
 title: "Create"
 }

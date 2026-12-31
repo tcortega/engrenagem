@@ -1,0 +1,116 @@
+titulo = "Projetos do grupo"
+icone = "minecraft:brick"
+foco = "usina"
+sub = ["Obra grande, todo mundo carrega tijolo", "Só faz sentido em time"]
+
+[[faixa]]
+arquivo = "projetos"
+texto = "Projetos"
+pos = [5.25, -2.6]
+altura = 0.9
+
+[[quest]]
+id = "sede"
+tipo = "inicio"
+pos = [0, 0]
+titulo = "Uma casa de verdade"
+sub = "O cubo de terra já deu"
+icone = "minecraft:bricks"
+texto = """
+Nos projetos o material é **entregue**: clique na tarefa e depois em **Submit**. Ele consome o que você tem no inventário, e cada um pode entregar um pedaço.
+
+Precisa estar no mesmo time. Veja como em [[base/time|Vida fácil]].
+
+O primeiro é simples. Juntem material e façam uma base da qual vocês não tenham vergonha.
+"""
+tarefas = ["entrega:minecraft:oak_log*256", "entrega:minecraft:cobblestone*1024", "entrega:minecraft:glass*128"]
+premios = ["minecraft:lantern*16", "minecraft:painting*8", "xp:300"]
+
+[[quest]]
+id = "estoque"
+tipo = "projeto"
+pos = [3, -1.2]
+titulo = "Estoque central"
+sub = "Um lugar só, com tudo"
+icone = "storagedrawers:controller"
+texto = """
+Uma parede de gavetas com controlador, para o grupo todo usar. Combinem uma regra: ninguém guarda diamante em baú escondido.
+"""
+tarefas = ["entrega:minecraft:chest*32", "entrega:minecraft:iron_ingot*256", "entrega:minecraft:diamond*8"]
+premios = ["storagedrawers:upgrade_template*16", "xp:500"]
+depois = ["sede"]
+
+[[quest]]
+id = "biblioteca"
+tipo = "projeto"
+pos = [3, 1.2]
+titulo = "Biblioteca do grupo"
+sub = "Uma mesa boa serve para cinco"
+icone = "minecraft:bookshelf"
+texto = """
+Em vez de cinco mesas ruins, uma sala com as melhores estantes e a [zenith:library] no meio, para dividir os livros.
+"""
+tarefas = ["entrega:minecraft:book*192", "entrega:minecraft:obsidian*32", "entrega:minecraft:lapis_lazuli*128"]
+premios = ["minecraft:experience_bottle*32", "xp:500"]
+depois = ["sede"]
+
+[[quest]]
+id = "usina"
+tipo = "projeto"
+pos = [5.5, -1.2]
+titulo = "Usina"
+sub = "Uma sala que faz barulho"
+icone = "powah:reactor_starter"
+texto = """
+Reator, bateria e cabo para a base inteira. Coloque longe dos quartos.
+"""
+tarefas = ["entrega:minecraft:redstone*512", "entrega:minecraft:iron_ingot*512", "entrega:powah:uraninite*64"]
+premios = ["powah:steel_energized*32", "xp:800"]
+depois = ["estoque"]
+
+[[quest]]
+id = "ferrovia"
+tipo = "projeto"
+pos = [5.5, 1.2]
+titulo = "Ferrovia"
+sub = "Da base até a vila, com horário"
+icone = "create:track"
+texto = """
+Duas estações, um trem e um maquinista. Waystone é mais rápida, mas ninguém tira print de waystone.
+"""
+tarefas = ["entrega:create:track*256", "entrega:create:brass_ingot*64", "adv:create:train|Alguém montou um trem|create:controls"]
+premios = ["create:railway_casing*16", "xp:800"]
+depois = ["biblioteca"]
+
+[[quest]]
+id = "matadouro"
+tipo = "projeto"
+pos = [8, 0]
+titulo = "Farm do grupo"
+sub = "XP para todo mundo"
+icone = "spikyspikes:diamond_spike"
+texto = """
+Uma farm compartilhada, com fila organizada e sem furar.
+
+O plano está em [[farm|Farm de mobs]].
+"""
+tarefas = ["entrega:minecraft:bone*256", "entrega:minecraft:rotten_flesh*256", "entrega:minecraft:gunpowder*64"]
+premios = ["minecraft:experience_bottle*48", "xp:800"]
+depois = ["usina", "ferrovia"]
+qualquer = true
+
+[[quest]]
+id = "monumento"
+tipo = "projeto"
+pos = [10.5, 0]
+titulo = "Um monumento inútil"
+sub = "O mais importante de todos"
+icone = "minecraft:gold_block"
+texto = """
+Construam algo enorme que não serve para nada. Estátua, torre, um pão gigante.
+
+Daqui a um ano vocês não vão lembrar do reator. Disto aqui, vão.
+"""
+tarefas = ["entrega:minecraft:gold_block*16", "entrega:minecraft:quartz_block*256", "ok:Ficou horrível e nós amamos"]
+premios = ["minecraft:netherite_ingot*2", "xp:2000"]
+depois = ["matadouro"]
