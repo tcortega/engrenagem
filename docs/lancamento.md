@@ -26,6 +26,11 @@ Ele nunca restaura o mundo sozinho. O backup se chama `auto-antes-da-<versão>` 
 
 Não volte para uma versão antiga depois que alguém jogou na nova: blocos dos mods novos somem.
 
+## Painel da MagnoHost
+
+- A API do painel responde para as máquinas do GitHub [observed: 401 sem chave, três vezes, 31/12/2026].
+- Vagas de backup e limite de envio: [unknown] até a primeira simulação com a chave.
+
 ## Regras do deploy
 
 - Só mexe em `mods/`, `config/` e no `fabric-server.jar` que ele instalou.
@@ -37,6 +42,7 @@ Não volte para uma versão antiga depois que alguém jogou na nova: blocos dos 
 
 O repo e os logs das Actions são públicos.
 O site fica em `https://tcortega.github.io/engrenagem/` e tem só a lista de mods, as configs, o Tierify e o atualizador.
+Esse endereço redireciona para `unstripped.dev`, sempre em HTTPS, e o atualizador segue o redirecionamento [observed: curl e teste local, 31/12/2026].
 Os outros jars nunca vão para release, artifact ou site, porque vários não podem ser redistribuídos.
 Por isso a madrugada monta o zip do servidor de novo a partir da tag e compara com o `servidor.json` do que foi testado.
 `tools/so-o-pack.py` barra o lançamento se aparecer qualquer arquivo que o pack não declara.
