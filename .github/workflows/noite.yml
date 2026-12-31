@@ -79,3 +79,6 @@ jobs:
       id-token: write
     uses: ./.github/workflows/publicar.yml
     with: { versao: "${{ needs.pendente.outputs.versao }}" }
+    secrets:
+      DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+      DISCORD_CARGO: ${{ secrets.DISCORD_CARGO }}

@@ -4,7 +4,7 @@ name: versao nova
 on:
   push:
     branches: [main]
-    paths: [pack.toml, index.toml, "mods/**", "config/**", "server/**", "tools/**", ".github/**"]
+    paths: [pack.toml, index.toml, "mods/**", "config/**", "server/**", "tools/**", "novidades/**", ".github/**"]
   workflow_dispatch:
 permissions:
   contents: read
@@ -26,6 +26,11 @@ jobs:
         run: |
           v=$(python3 -c 'import tomllib;print(tomllib.load(open("pack.toml","rb"))["version"])')
           echo "versao=$v" >> "$GITHUB_OUTPUT"
+      - name: Conferir as novidades e o aviso do Discord
+        env: { V: "${{ steps.v.outputs.versao }}" }
+        run: |
+          python3 tools/avisar.py "$V" --conferir
+          python3 tools/teste/avisar.py
       - name: Conferir que so sai o que e do pack
         env:
           PROIBIR: MAGNO_ENDERECO,MAGNO_API_KEY
@@ -96,3 +101,6 @@ jobs:
       id-token: write
     uses: ./.github/workflows/publicar.yml
     with: { versao: "${{ needs.testar.outputs.versao }}" }
+    secrets:
+      DISCORD_WEBHOOK: ${{ secrets.DISCORD_WEBHOOK }}
+      DISCORD_CARGO: ${{ secrets.DISCORD_CARGO }}

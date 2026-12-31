@@ -12,7 +12,7 @@ Leia também `docs/decisoes.md` (o que entrou, o que ficou de fora e por quê), 
 - Não publique o `.mrpack`, o zip do servidor nem jar de mod, em release, artifact ou site: o When Dungeons Arise e outros são All Rights Reserved e o `.mrpack` leva os jars do FTB. O único jar que pode é o Tierify, que é MIT.
 - O site dos jogadores (GitHub Pages) só tem a lista de mods, as configs, o Tierify e o atualizador.
 - O repo é público. Só entra o que o pack declara, e `tools/so-o-pack.py` confere isso em todo lançamento.
-- Endereço do servidor, senhas e nicks não entram no repo.
+- Endereço do servidor, senhas, nicks e o webhook do Discord não entram no repo.
 - Não mexa na instância do Prism com o jogo aberto, nem nas outras instâncias.
 - Mudança de mod exige servidor e jogadores na mesma versão. Avise quando for o caso.
 - Correção de bug começa reproduzindo no jogo (`docs/testes.md`).
@@ -28,6 +28,7 @@ Leia também `docs/decisoes.md` (o que entrou, o que ficou de fora e por quê), 
 | `config/paxi/datapacks/ajustes/` | datapack próprio: kit inicial, loot, qualidades do Tierify |
 | `server/` | Docker, `server.properties` e geração de mapa |
 | `tools/` | geradores e build |
+| `novidades/` | o que mudou em cada versão, postado no Discord |
 | `dist/` | saída do build, fora do git |
 
 ## Arquivos gerados
@@ -48,7 +49,7 @@ Não edite à mão. Mude o gerador e rode `tools/build.sh`.
 O push de uma `version` nova em `pack.toml` dispara tudo. Como funciona: `docs/lancamento.md`.
 
 1. O packwiz fica em `~/modpacks/.tools/packwiz`, ou no caminho da variável `PACKWIZ`.
-2. Suba a versão em `pack.toml` e no nome do zip do servidor no `LEIAME.md`.
+2. Suba a versão em `pack.toml` e no nome do zip do servidor no `LEIAME.md`, e escreva `novidades/<versão>.md` para os jogadores.
 3. Rode `tools/build.sh`.
 4. Teste em cima de um mundo da versão anterior.
 5. Commit em português, curto e em minúsculas, com os arquivos gerados. Push na `main`.

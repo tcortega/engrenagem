@@ -5,6 +5,7 @@ push com version nova em pack.toml
   -> release.yml: monta, testa, liga um servidor de verdade e guarda como pendente
   -> noite.yml, 5h07: backup, atualiza e liga o servidor da MagnoHost
   -> publicar.yml: só se o servidor voltou bem, põe o pack no ar
+  -> avisa no Discord, marcando o cargo
   -> o Prism de cada jogador baixa o que mudou ao abrir o jogo
 ```
 
@@ -42,6 +43,15 @@ Por isso, trocar a versão do Fabric Loader exige trocar o `server.jar` à mão 
 - Só apaga backup que começa com `auto-`.
 - Servidor desligado antes de começar é erro: alguém pode ter desligado de propósito.
 
+## Aviso no Discord
+
+Cada versão precisa de um `novidades/<versão>.md`, e o lançamento falha sem ele.
+O texto é para o jogador: português informal, só o que muda no jogo, sem nome técnico nem travessão, até 1900 letras.
+O `tools/avisar.py` posta depois que o servidor e o site já estão na versão nova.
+Versão que ficou pelo caminho entra no mesmo aviso.
+O webhook não depende da conta de ninguém. Se for apagado, crie outro no canal e troque o segredo.
+Se só o aviso falhar, a versão já está no ar. Rode `tools/avisar.py <versão>` à mão, com as duas variáveis do Discord.
+
 ## O que é público
 
 O repo e os logs das Actions são públicos.
@@ -59,6 +69,8 @@ Por isso a madrugada monta o zip do servidor de novo a partir da tag e compara c
 | `MAGNO_API_KEY` | chave de API da conta, começa com `ptlc_` |
 | `MAGNO_SERVIDOR` | id curto do servidor, que aparece no endereço do painel |
 | `MAGNO_ENDERECO` | `host:porta` do jogo |
+| `DISCORD_WEBHOOK` | link do webhook do canal de novidades |
+| `DISCORD_CARGO` | id do cargo que é marcado |
 
 As cópias ficam em `~/secrets.env`.
 
@@ -78,5 +90,6 @@ As cópias ficam em `~/secrets.env`.
 
 ```sh
 python3 tools/teste/deploy.py                    # deploy contra um painel de mentira, com 19 casos de falha e acerto
+python3 tools/teste/avisar.py                    # aviso contra um Discord de mentira
 python3 tools/teste/atualizador.py <pasta nova>  # atualizador em pasta vazia; aceita .mrpack antigo no fim
 ```
