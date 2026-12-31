@@ -203,6 +203,9 @@ description: [
 ""
 "[\"\", \"Não gostou? Abra uma bigorna e use a aba de \", {\"text\": \"reforja\", \"color\": \"yellow\"}, \", com um \", {\"text\": \"fragmento\", \"color\": \"gold\"}, \". O item precisa estar inteiro, sem desgaste.\"]"
 "O de calcário sai de diorito no cortador de pedra. Nenhuma qualidade piora o item."
+"{@pagebreak}"
+"[\"\", {\"text\": \"Sorte conta.\", \"color\": \"yellow\"}, \" Com mais Luck, a bancada e a reforja dão mais raro, épico e lendário. Nos baús, ela melhora gemas e itens com afixo, e às vezes dá um a mais.\"]"
+"[\"\", \"Vale o Luck do momento: segure a espada certa \", {\"text\": \"antes\", \"color\": \"yellow\"}, \" de fabricar ou de abrir o baú.\"]"
 ]
 icon: "minecraft:anvil"
 optional: true
@@ -324,6 +327,8 @@ description: [
 "[\"\", \"Três poções iguais e pó de blaze viram um \", {\"text\": \"amuleto\", \"color\": \"yellow\"}, \", que mantém o efeito enquanto dura.\"]"
 ""
 "[\"\", \"Erro clássico: deixar no inventário. Ele só funciona \", {\"text\": \"vestido\", \"color\": \"yellow\"}, \", no espaço de amuleto. Clique com o direito para ligar.\"]"
+"{@pagebreak}"
+"[\"\", {\"text\": \"Para nunca mais gastar:\", \"color\": \"yellow\"}, \" infunda o amuleto na mesa com Eterna 50, Quanta entre 8,5 e 13,5 e Arcana entre 32,5 e 37,5. Ele fica inquebrável.\"]"
 ]
 icon: "zenith:potion_charm"
 dependencies: ["19C112976E81AFDC"]
@@ -333,6 +338,74 @@ tasks: [
 rewards: [
 { id: "1A84E04D3FF969A2", type: "item", item: "minecraft:blaze_powder", count: 8 }
 { id: "396FFFB3D7EAE69C", type: "xp", xp: 200 }
+]
+}
+{
+id: "375CB511E66453E8"
+title: "Pó que brilha"
+x: 2.0d
+y: 9.2d
+subtitle: "Things"
+description: [
+"[\"\", \"O \", {\"translate\": \"block.things.gleaming_ore\", \"color\": \"gold\"}, \" aparece perto da camada 0, só em \", {\"text\": \"área nova\", \"color\": \"yellow\"}, \" do mapa.\"]"
+""
+"[\"\", \"Quatro pós em volta de um diamante viram \", {\"translate\": \"item.things.gleaming_compound\", \"color\": \"gold\"}, \", a base dos acessórios do Things.\"]"
+]
+icon: "things:gleaming_powder"
+dependencies: ["19C112976E81AFDC"]
+tasks: [
+{ id: "7F5749486CA3A556", type: "item", item: "things:gleaming_compound" }
+]
+rewards: [
+{ id: "3CE331F44BCC6660", type: "item", item: "things:gleaming_powder", count: 4 }
+{ id: "310DDCF177A11B66", type: "xp", xp: 200 }
+]
+}
+{
+id: "59674E2AC06DA650"
+title: "Luva, colar e meia"
+x: 4.0d
+y: 9.2d
+subtitle: "Mais coisa para vestir"
+description: [
+"[\"\", \"* \", {\"translate\": \"item.things.mining_gloves\", \"color\": \"gold\"}, \": Pressa II o tempo todo.\"]"
+"[\"\", \"* \", {\"translate\": \"item.things.arm_extender\", \"color\": \"gold\"}, \": alcance maior.\"]"
+"[\"\", \"* \", {\"translate\": \"item.things.monocle\", \"color\": \"gold\"}, \": visão noturna.\"]"
+"[\"\", \"* \", {\"translate\": \"item.things.shock_absorber\", \"color\": \"gold\"}, \": menos dano de queda.\"]"
+""
+"Os melhores pedem netherite. O resto está no EMI, e vale olhar todos."
+]
+icon: "things:mining_gloves"
+dependencies: ["375CB511E66453E8"]
+tasks: [
+{ id: "077B0F2DE9A9C571", type: "advancement", advancement: "ajustes:quests/tem_a38e2ef572", criterion: "", title: "Um acessório do Things", icon: "things:mining_gloves" }
+]
+rewards: [
+{ id: "6F2EC1F0B646F9EC", type: "item", item: "things:gleaming_powder", count: 4 }
+{ id: "267EE3A1F6225FFC", type: "xp", xp: 250 }
+]
+}
+{
+id: "020970CA20B2B9C5"
+title: "Nunca mais quebra"
+x: 6.0d
+y: 9.2d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Catalisador de Endurecimento"
+description: [
+"[\"\", \"Item e \", {\"translate\": \"item.things.hardening_catalyst\", \"color\": \"gold\"}, \" na \", {\"text\": \"bigorna\", \"color\": \"yellow\"}, \", 30 níveis, e aquilo fica \", {\"text\": \"inquebrável\", \"color\": \"yellow\"}, \" para sempre.\"]"
+""
+"Ele custa uma estrela do Nether, então gaste no item com que você vai terminar o jogo. Reforje e encaixe as gemas antes, se puder."
+]
+icon: "things:hardening_catalyst"
+dependencies: ["59674E2AC06DA650"]
+tasks: [
+{ id: "40E73E24CEC7CE7A", type: "item", item: "things:hardening_catalyst" }
+]
+rewards: [
+{ id: "7DCEE86FED8B407F", type: "item", item: "minecraft:experience_bottle", count: 32 }
+{ id: "4719816CDDBCD3A6", type: "xp", xp: 800 }
 ]
 }
 ]

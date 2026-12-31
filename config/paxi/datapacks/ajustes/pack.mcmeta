@@ -2,5 +2,13 @@
   "pack": {
     "pack_format": 15,
     "description": "Ajustes do pack"
+  },
+  "filter": {
+    "block": [
+      {
+        "namespace": "supplementaries",
+        "path": "loot_tables/inject/.*"
+      }
+    ]
   }
 }

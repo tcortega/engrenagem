@@ -3,7 +3,7 @@
 ## Base
 
 - **1.20.1 Fabric**, mesmo existindo versão mais nova: é onde Tech Reborn, Powah, AE2, Zenith e Better Trims têm versão estável juntos [observed: API do Modrinth, 30/12/2026]. O custo é ficar sem o conteúdo da 1.21 em diante.
-- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 107 mods no jogo em vez de 460.
+- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 122 mods no jogo em vez de 460.
 - O mundo fica preso na 1.20.1.
 
 ## Ficaram de fora
@@ -28,10 +28,18 @@
 - **`max-tick-time` de 300000**: procurar estrutura rara passa do limite padrão de 60 s.
 - **Bumblezone**: baús com raridade do Zenith de uncommon a epic, como no Nether. Sem isso saía mythic, e a dimensão é fácil de entrar cedo.
 - **Nether novo**: BetterNether, Moog's Nether Structures e YUNG's Better Nether Fortresses, na 0.9.0. O Prominence usa os dois primeiros e o Moog's Fortress Reimagined, que não está no Modrinth para 1.20.1 [observed: API, 31/12/2026]. Só aparece em área nova.
-- **BetterNether, cipós**: o cipó pendurado derruba o FPS pela metade. Os dois biomas de cabeça para baixo estão desligados em `config/bclib/biomes.json`, e `tools/nether.py` raleia os cipós dos outros.
+- **BetterNether, cipós**: o cipó pendurado derruba o FPS pela metade. Os dois biomas de cabeça para baixo estão desligados em `config/bclib/biomes.json`, e `tools/dimensoes.py` raleia os cipós dos outros.
 - **BCLib**: a sincronização de mods e configs dele fica desligada nos dois lados, porque quem atualiza os jogadores é o packwiz. A tela de boas-vindas e o aviso de versão também.
-- **Loot do Nether**: `tools/nether.py` troca lingote de netherite por fragmento e tira a maçã dourada encantada das estruturas do Moog's, menos da arena do dragão.
-- **Olho do Nether**: a fortaleza do YUNG's quase não usa o baú `nether_bridge`, o único com esse olho. `tools/nether.py` põe ele nos baús dela e no tesouro da megafortaleza.
+- **Loot do Nether**: `tools/dimensoes.py` troca lingote de netherite por fragmento e tira a maçã dourada encantada das estruturas do Moog's, menos da arena do dragão.
+- **Olho do Nether**: a fortaleza do YUNG's quase não usa o baú `nether_bridge`, o único com esse olho. `tools/dimensoes.py` põe ele nos baús dela e no tesouro da megafortaleza.
+- **End novo**: BetterEnd e Moog's End Structures, na 0.10.0. Ninguém tinha ido ao End no servidor, então ele nasce inteiro novo [observed: a pasta DIM1 não tinha região]. A Floresta de Lanternas dava 30 FPS e está desligada em `config/bclib/biomes.json`.
+- **Loot do End**: `tools/dimensoes.py` troca o lingote de netherite do meganavio por fragmento e limita o aeternium da vila a um por sorteio.
+- **Chefes**: Bosses of Mass Destruction, com `eternalNighttime` desligado para o Lich não prender a noite do mundo [inferred: pelo nome da opção]. A versão para 1.20.1 é beta, a mesma do Prominence.
+- **Things**: a Agglomeration fica desligada, como no Prominence, porque junta vários acessórios em um espaço só. O Catalisador de Endurecimento deixa um item inquebrável por uma estrela do Nether, 2 netherites e 30 níveis.
+- **Friends & Foes, Mutant Monsters, Supplementaries, Ping Wheel e Magnum Torch**: entraram na 0.10.0 com a config do Prominence ou a padrão.
+- **EMI Loot, EMI Trades e EMI Ores**: mostram de qual mob, baú, troca ou altura de mina o item vem. As gemas e afixos do Zenith não aparecem ali, porque são sorteados fora da tabela [observed: bytecode]. O EMI Loot está preso na 0.6.6: da 0.7.0 em diante ele pede o Fzzy Config, que deixa uma thread viva e o processo do servidor nunca termina depois do `stop`, o que travaria a atualização da madrugada [observed: 0.7.7 e 0.7.4 vivas depois de 45 e 130 s; sem ele o servidor sai em uns 35 s].
+- **Supplementaries e o loot do Zenith**: ele aninha tabelas nos baús do jogo, e o Zenith perde o nome do baú. A masmorra ficava sem nenhuma gema nem afixo, e outros baús dobravam [observed: 377 tabelas, 0.9.0 contra 0.10.0]. O filtro em `ajustes/pack.mcmeta` tira essas tabelas, e as primeiras linhas de Loot Rules em `config/zenith/adventure.cfg` compensam os baús onde outro mod também aninha. O custo: semente de linho, corda, bomba, aljava e globo do Supplementaries não saem mais em baú.
+- **Luck**: pesa no craft e na reforja (`luckReforgeModifier` 0.05) e nos baús. Cada ponto dá 10% de chance de o baú sortear de novo a gema e o afixo (`ajustes/loot_modifiers/`), então 10 de Luck é um sorteio inteiro a mais. Em 120 masmorras, de 0 para 10 de Luck: gemas de 0,19 para 0,53 por baú e itens com afixo de 0,57 para 1,21 [observed: servidor de teste].
 - **Barra de vida**: config do Prominence, só aparece no mob que está na mira ou atacando. A tecla H dela fica desligada, porque é a de marcar ponto no mapa. Quem já tinha o pack precisa desligar à mão.
 - **End Remastered**: o portal pede 12 olhos diferentes entre 16, e o olho de ender comum não serve. A mansão do Dungeons and Taverns usa baús próprios, então o Magical Eye foi apontado para `illager_mansion/library_chest`. `CAN_REMOVE_EYE` fica ligado porque um portal já gerado pode ter um olho comum preso no quadro, e sem tirar ele o portal não abre.
 - **YUNG's Better End Island**: o dragão só nasce quando alguém chega perto da torre. Se alguém já visitou o End antes da 0.6.0, os pilares antigos ficam junto dos novos e são 20 cristais em vez de 10 [observed]. O mod tem o comando `/end_island reset` para isso [unknown: não testado], com backup antes.
@@ -80,11 +88,14 @@ Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 - Nether, 0.8.0 contra 0.9.0, mesmo mundo, média em cada ponto: antes de 50 a 82 FPS, agora de 44 a 99 na maioria dos biomas. Pântanos de 41 a 73 e selva de 36 a 50, contra 49 na floresta da superfície. Os biomas de cabeça para baixo davam de 22 a 33 e saíram [observed: cliente de teste desenhando pelo processador, 720p, distância 5].
 - Nether novo, memória do cliente depois do GC: de 848 para 924 MB. Gerar 256 chunks do Nether: de 4,3 para uns 6,7 s [observed].
 - Olho do Nether em 200 baús: `keep` 18%, `worship` 27%, `nether_bridge` 35%, tesouro da megafortaleza 10% [observed].
+- End novo, FPS médio na 0.10.0: de 43 a 75 na maioria dos biomas, 38 na selva de guarda-chuvas, contra 53 a 58 na superfície. A Floresta de Lanternas dava 30 e saiu [observed: cliente de teste desenhando pelo processador, 720p].
+- 0.9.0 contra 0.10.0, mesmos três pontos exatos: superfície 63 e 72 FPS antes, 62 e 66 agora; Nether 49 antes, 46 agora. Memória do cliente depois do GC, com três dimensões ou pontos visitados: de 885 para 1132 MB. Gerar 256 chunks do End: de 1,6 para 5,5 s [observed: cliente de teste].
 
 ## Em aberto
 
 - Trens, montagem grande do Create e reator do New Age não foram testados.
-
 - Não dá para pular segurando Ctrl no macOS. A causa é [unknown].
+- Uma vez, na 0.9.0, o servidor de teste travou para sempre gerando mapa (`Missing Palette entry for index 6`, na luz) [observed]. Depois disso foram 11.776 chunks na 0.9.0 e 13.568 na 0.10.0 sem repetir [observed]. A causa é [unknown].
+- A luta com a Manopla do Nether não foi jogada até o fim: ela só toma dano no olho, e comando não mata.
 - NetherPortalFix e Polymorph só foram testados até carregar e entrar no servidor.
 - Dois jogadores ao mesmo tempo, TPS com base grande e FPS no PC fraco não foram medidos.

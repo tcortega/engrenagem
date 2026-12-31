@@ -15,6 +15,12 @@ texto = "Estruturas gigantes"
 pos = [4.0, 4.6]
 altura = 0.9
 
+[[faixa]]
+arquivo = "chefes"
+texto = "Chefes"
+pos = [3.0, 10.4]
+altura = 0.9
+
 [[quest]]
 id = "bussola"
 tipo = "inicio"
@@ -229,3 +235,112 @@ tarefas = ["struct:minecraft:ancient_city|Entre na cidade|minecraft:sculk_sensor
 premios = ["minecraft:echo_shard*3", "xp:600"]
 depois = ["coliseu", "palacio"]
 qualquer = true
+
+[[quest]]
+id = "estrela"
+pos = [0, 13]
+titulo = "Cinquenta mortos-vivos depois"
+sub = "Estrela das Almas"
+icone = "bosses_of_mass_destruction:soul_star"
+texto = """
+A cada 50 mortos-vivos, cai uma [bosses_of_mass_destruction:soul_star]. Uma farm de zumbi ajuda muito.
+
+Use a estrela no ar e ela voa na direção da **torre do Lich**. Guarde quatro: o altar cobra.
+"""
+tarefas = ["bosses_of_mass_destruction:soul_star"]
+premios = ["minecraft:golden_apple*2", "xp:200"]
+
+[[quest]]
+id = "lich"
+tipo = "marco"
+pos = [2, 12]
+titulo = "Lich da Noite"
+sub = "Mora no frio e atira cometa"
+icone = "bosses_of_mass_destruction:ancient_anima"
+texto = """
+A torre fica em bioma de neve. Ponha **uma Estrela das Almas em cada um dos 4 altares** e se prepare.
+
+Ele se teleporta, chama fantasmas e joga gelo de longe. Arco ajuda mais que espada.
+"""
+tarefas = ["adv:bosses_of_mass_destruction:adventure/night_lich_defeat|Derrote o Lich da Noite|bosses_of_mass_destruction:ancient_anima"]
+premios = ["minecraft:diamond*6", "xp:800"]
+depois = ["estrela"]
+
+[[quest]]
+id = "flor"
+tipo = "marco"
+pos = [2, 14]
+titulo = "Flor do Vazio"
+sub = "Jardinagem extrema"
+icone = "bosses_of_mass_destruction:void_lily"
+texto = """
+Junte lírio-do-vale e [minecraft:amethyst_shard] e plante o [bosses_of_mass_destruction:void_lily]. O **pólen aponta o caminho**.
+
+Ela mora em uma caverna funda e já está acordada. Fique andando, porque os espinhos saem do chão.
+"""
+tarefas = ["adv:bosses_of_mass_destruction:adventure/void_blossom_defeat|Derrote a Flor do Vazio|bosses_of_mass_destruction:void_thorn"]
+premios = ["minecraft:diamond*6", "xp:800"]
+depois = ["estrela"]
+
+[[quest]]
+id = "manopla"
+tipo = "marco"
+pos = [4, 12]
+titulo = "Manopla do Nether"
+sub = "Queda de braço"
+icone = "bosses_of_mass_destruction:blazing_eye"
+texto = """
+Uma construção de pedra-negra no Nether, com blocos entalhados no meio. **Quebrou um deles, a mão acorda.**
+
+Ela só toma dano no olho, e só quando a mão está aberta. O soco explode, então nada de lutar perto da lava.
+"""
+tarefas = ["adv:bosses_of_mass_destruction:nether/gauntlet_defeat|Derrote a Manopla do Nether|bosses_of_mass_destruction:blazing_eye"]
+premios = ["minecraft:ancient_debris", "xp:1000"]
+depois = ["lich"]
+
+[[quest]]
+id = "obsidilito"
+tipo = "marco"
+pos = [4, 14]
+titulo = "Obsidilito"
+sub = "O monumento acordou"
+icone = "bosses_of_mass_destruction:obsidian_heart"
+texto = """
+Fica nas ilhas de fora do End. Ponha um [minecraft:ender_eye] no altar do meio.
+
+A cor da runa avisa o ataque que vem. Saia de cima dela e volte a bater.
+"""
+tarefas = ["adv:bosses_of_mass_destruction:end/obsidilith_defeat|Derrote o Obsidilito|bosses_of_mass_destruction:obsidian_heart"]
+premios = ["minecraft:shulker_shell*4", "xp:1200"]
+depois = ["flor"]
+
+[[quest]]
+id = "elevacao"
+tipo = "marco"
+pos = [6, 13]
+titulo = "Voar em casa"
+sub = "Mesa de Elevação"
+icone = "bosses_of_mass_destruction:levitation_block"
+texto = """
+Anima do Lich, olho da Manopla, ouro e obsidiana.
+
+No chão, ela deixa **voar como no criativo** em uma coluna de 7 por 7. Construir torre nunca mais foi o mesmo.
+"""
+tarefas = ["bosses_of_mass_destruction:levitation_block"]
+premios = ["minecraft:diamond_block", "xp:600"]
+depois = ["manopla"]
+
+[[quest]]
+id = "mutante"
+tipo = "opcional"
+pos = [6, 11]
+titulo = "Esse aí cresceu errado"
+sub = "Mutantes"
+icone = "minecraft:zombie_head"
+texto = """
+Raro, enorme e com três vezes mais vontade de te matar. Pode aparecer no lugar de um zumbi, esqueleto, creeper ou Enderman comum.
+
+O zumbi levanta de novo depois de cair. Só para de vez se você **puser fogo** nele no chão.
+"""
+tarefas = ["feito:mutante|Mate um mutante|minecraft:zombie_head"]
+premios = ["minecraft:golden_apple*3", "xp:500"]

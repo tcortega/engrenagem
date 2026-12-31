@@ -19,6 +19,12 @@ tarefas = [(q["chave"], *t.split("|")[0].partition(":")[::2], livro.qid(f"{q.get
            for a in abas.values() for q in a["quest"] for i, t in enumerate(q["tarefas"])]
 # conquistas proprias que sao lugares: chave em conquistas.toml -> estruturas
 FEITO = {"aquecimento": None, "navio": None}
+# mob que completa a quest por conquista, nossa ou do proprio mod
+# a Manopla fica de fora: so toma dano no olho, entao comando nao mata
+MORTES = {"feito:mutante": "mutantmonsters:mutant_skeleton",
+          "adv:bosses_of_mass_destruction:adventure/night_lich_defeat": "bosses_of_mass_destruction:lich",
+          "adv:bosses_of_mass_destruction:adventure/void_blossom_defeat": "bosses_of_mass_destruction:void_blossom",
+          "adv:bosses_of_mass_destruction:end/obsidilith_defeat": "bosses_of_mass_destruction:obsidilith"}
 ruins = []
 
 
@@ -39,15 +45,16 @@ def confere(lista):
 if J not in r("list"):
     raise SystemExit("o Tester nao esta no servidor")
 r(f"ftbquests change_progress {J} reset 1")
+r(f"advancement revoke {J} everything")  # conquista ja ganha marcaria sozinha
 r(f"gamemode creative {J}")
 
 if parte == "mobs":
     r("difficulty easy"), r("gamerule doMobSpawning false")
     lista = []
     for chave, tipo, resto, tid in tarefas:
-        if tipo != "mob":
+        if tipo != "mob" and f"{tipo}:{resto}" not in MORTES:
             continue
-        mob, _, n = resto.partition("*")
+        mob, _, n = MORTES.get(f"{tipo}:{resto}", resto).partition("*")
         for _ in range(int(n or 1)):
             r(f'execute at {J} run summon {mob} ~3 ~1 ~ {{Tags:["alvo"],NoAI:1b}}')
         r(f"execute as @e[tag=alvo] run damage @s 100000 minecraft:player_attack by {J}")

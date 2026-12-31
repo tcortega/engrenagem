@@ -8,6 +8,7 @@ id: "70C5ADABFB06F0B3"
 images: [
 { height: 0.9d, image: "engrenagem:textures/quests/perto.png", order: -1, rotation: 0.0d, width: 4.4000d, x: 4.0d, y: -2.4d }
 { height: 0.9d, image: "engrenagem:textures/quests/gigantes.png", order: -1, rotation: 0.0d, width: 6.9333d, x: 4.0d, y: 4.6d }
+{ height: 0.9d, image: "engrenagem:textures/quests/chefes.png", order: -1, rotation: 0.0d, width: 2.4333d, x: 3.0d, y: 10.4d }
 ]
 order_index: 13
 quest_links: [
@@ -326,6 +327,164 @@ tasks: [
 rewards: [
 { id: "4BE96E85BC8906CB", type: "item", item: "minecraft:echo_shard", count: 3 }
 { id: "5C63E28F87CA1C79", type: "xp", xp: 600 }
+]
+}
+{
+id: "46736171E3B3EA04"
+title: "Cinquenta mortos-vivos depois"
+x: 0.0d
+y: 13.0d
+subtitle: "Estrela das Almas"
+description: [
+"[\"\", \"A cada 50 mortos-vivos, cai uma \", {\"translate\": \"item.bosses_of_mass_destruction.soul_star\", \"color\": \"gold\"}, \". Uma farm de zumbi ajuda muito.\"]"
+""
+"[\"\", \"Use a estrela no ar e ela voa na direção da \", {\"text\": \"torre do Lich\", \"color\": \"yellow\"}, \". Guarde quatro: o altar cobra.\"]"
+]
+icon: "bosses_of_mass_destruction:soul_star"
+tasks: [
+{ id: "0B8534BBE4383457", type: "item", item: "bosses_of_mass_destruction:soul_star" }
+]
+rewards: [
+{ id: "2E87ED7A9B9960B2", type: "item", item: "minecraft:golden_apple", count: 2 }
+{ id: "398D96C8333AF224", type: "xp", xp: 200 }
+]
+}
+{
+id: "3FD27115C35F1738"
+title: "Lich da Noite"
+x: 2.0d
+y: 12.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Mora no frio e atira cometa"
+description: [
+"[\"\", \"A torre fica em bioma de neve. Ponha \", {\"text\": \"uma Estrela das Almas em cada um dos 4 altares\", \"color\": \"yellow\"}, \" e se prepare.\"]"
+""
+"Ele se teleporta, chama fantasmas e joga gelo de longe. Arco ajuda mais que espada."
+]
+icon: "bosses_of_mass_destruction:ancient_anima"
+dependencies: ["46736171E3B3EA04"]
+tasks: [
+{ id: "10DDFF6BC5B6CA6C", type: "advancement", advancement: "bosses_of_mass_destruction:adventure/night_lich_defeat", criterion: "", title: "Derrote o Lich da Noite", icon: "bosses_of_mass_destruction:ancient_anima" }
+]
+rewards: [
+{ id: "2E753A4790167B79", type: "item", item: "minecraft:diamond", count: 6 }
+{ id: "10ED0887AD157AD9", type: "xp", xp: 800 }
+]
+}
+{
+id: "4F84105574A57F0C"
+title: "Flor do Vazio"
+x: 2.0d
+y: 14.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Jardinagem extrema"
+description: [
+"[\"\", \"Junte lírio-do-vale e \", {\"translate\": \"item.minecraft.amethyst_shard\", \"color\": \"gold\"}, \" e plante o \", {\"translate\": \"block.bosses_of_mass_destruction.void_lily\", \"color\": \"gold\"}, \". O \", {\"text\": \"pólen aponta o caminho\", \"color\": \"yellow\"}, \".\"]"
+""
+"Ela mora em uma caverna funda e já está acordada. Fique andando, porque os espinhos saem do chão."
+]
+icon: "bosses_of_mass_destruction:void_lily"
+dependencies: ["46736171E3B3EA04"]
+tasks: [
+{ id: "1B36517B2519039D", type: "advancement", advancement: "bosses_of_mass_destruction:adventure/void_blossom_defeat", criterion: "", title: "Derrote a Flor do Vazio", icon: "bosses_of_mass_destruction:void_thorn" }
+]
+rewards: [
+{ id: "1023C9D7D656CC05", type: "item", item: "minecraft:diamond", count: 6 }
+{ id: "3D0E6E34F525A5A7", type: "xp", xp: 800 }
+]
+}
+{
+id: "6E35B1C7B8856724"
+title: "Manopla do Nether"
+x: 4.0d
+y: 12.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Queda de braço"
+description: [
+"[\"\", \"Uma construção de pedra-negra no Nether, com blocos entalhados no meio. \", {\"text\": \"Quebrou um deles, a mão acorda.\", \"color\": \"yellow\"}]"
+""
+"Ela só toma dano no olho, e só quando a mão está aberta. O soco explode, então nada de lutar perto da lava."
+]
+icon: "bosses_of_mass_destruction:blazing_eye"
+dependencies: ["3FD27115C35F1738"]
+tasks: [
+{ id: "42653B4A268DD1C7", type: "advancement", advancement: "bosses_of_mass_destruction:nether/gauntlet_defeat", criterion: "", title: "Derrote a Manopla do Nether", icon: "bosses_of_mass_destruction:blazing_eye" }
+]
+rewards: [
+{ id: "4FFB7F12A4963264", type: "item", item: "minecraft:ancient_debris" }
+{ id: "45425CE08F8D329C", type: "xp", xp: 1000 }
+]
+}
+{
+id: "74393203C0E31272"
+title: "Obsidilito"
+x: 4.0d
+y: 14.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "O monumento acordou"
+description: [
+"[\"\", \"Fica nas ilhas de fora do End. Ponha um \", {\"translate\": \"item.minecraft.ender_eye\", \"color\": \"gold\"}, \" no altar do meio.\"]"
+""
+"A cor da runa avisa o ataque que vem. Saia de cima dela e volte a bater."
+]
+icon: "bosses_of_mass_destruction:obsidian_heart"
+dependencies: ["4F84105574A57F0C"]
+tasks: [
+{ id: "2C748C45EEEDB82C", type: "advancement", advancement: "bosses_of_mass_destruction:end/obsidilith_defeat", criterion: "", title: "Derrote o Obsidilito", icon: "bosses_of_mass_destruction:obsidian_heart" }
+]
+rewards: [
+{ id: "6482E8641C6C83B4", type: "item", item: "minecraft:shulker_shell", count: 4 }
+{ id: "0D525670B2263423", type: "xp", xp: 1200 }
+]
+}
+{
+id: "3DC399F96939BF6E"
+title: "Voar em casa"
+x: 6.0d
+y: 13.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Mesa de Elevação"
+description: [
+"Anima do Lich, olho da Manopla, ouro e obsidiana."
+""
+"[\"\", \"No chão, ela deixa \", {\"text\": \"voar como no criativo\", \"color\": \"yellow\"}, \" em uma coluna de 7 por 7. Construir torre nunca mais foi o mesmo.\"]"
+]
+icon: "bosses_of_mass_destruction:levitation_block"
+dependencies: ["6E35B1C7B8856724"]
+tasks: [
+{ id: "65BEB4DB7607E9B9", type: "item", item: "bosses_of_mass_destruction:levitation_block" }
+]
+rewards: [
+{ id: "15AEF35ACE66D23C", type: "item", item: "minecraft:diamond_block" }
+{ id: "252599279AA5A105", type: "xp", xp: 600 }
+]
+}
+{
+id: "51AF24EE2F955855"
+title: "Esse aí cresceu errado"
+x: 6.0d
+y: 11.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "Mutantes"
+description: [
+"Raro, enorme e com três vezes mais vontade de te matar. Pode aparecer no lugar de um zumbi, esqueleto, creeper ou Enderman comum."
+""
+"[\"\", \"O zumbi levanta de novo depois de cair. Só para de vez se você \", {\"text\": \"puser fogo\", \"color\": \"yellow\"}, \" nele no chão.\"]"
+]
+icon: "minecraft:zombie_head"
+optional: true
+tasks: [
+{ id: "52EF46A3837F2685", type: "advancement", advancement: "ajustes:quests/mutante", criterion: "", title: "Mate um mutante", icon: "minecraft:zombie_head" }
+]
+rewards: [
+{ id: "1D2205225A53F904", type: "item", item: "minecraft:golden_apple", count: 3 }
+{ id: "7BAE2C162F900BD8", type: "xp", xp: 500 }
 ]
 }
 ]

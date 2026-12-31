@@ -1,0 +1,26 @@
+{
+ "criteria": {
+  "n1": {
+   "trigger": "minecraft:inventory_changed",
+   "conditions": {
+    "items": [
+     {
+      "items": [
+       "things:mining_gloves",
+       "things:riot_gauntlet",
+       "things:arm_extender",
+       "things:monocle",
+       "things:moss_necklace",
+       "things:hades_crystal",
+       "things:shock_absorber",
+       "things:placebo",
+       "things:rabbit_foot_charm",
+       "things:socks",
+       "things:enchanted_wax_gland"
+      ]
+     }
+    ]
+   }
+  }
+ }
+}

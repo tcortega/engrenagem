@@ -151,6 +151,9 @@ Ferramenta, arma e armadura **feitas na bancada** já nascem com uma qualidade, 
 
 Não gostou? Abra uma bigorna e use a aba de **reforja**, com um [tiered:limestone_chunk|fragmento]. O item precisa estar inteiro, sem desgaste.
 O de calcário sai de diorito no cortador de pedra. Nenhuma qualidade piora o item.
+---
+**Sorte conta.** Com mais Luck, a bancada e a reforja dão mais raro, épico e lendário. Nos baús, ela melhora gemas e itens com afixo, e às vezes dá um a mais.
+Vale o Luck do momento: segure a espada certa **antes** de fabricar ou de abrir o baú.
 """
 tarefas = ["tem:tiered:limestone_chunk,tiered:pyrite_chunk,tiered:galena_chunk|Um fragmento de reforja|tiered:limestone_chunk"]
 premios = ["tiered:limestone_chunk*4", "xp:80"]
@@ -240,7 +243,58 @@ texto = """
 Três poções iguais e pó de blaze viram um **amuleto**, que mantém o efeito enquanto dura.
 
 Erro clássico: deixar no inventário. Ele só funciona **vestido**, no espaço de amuleto. Clique com o direito para ligar.
+---
+**Para nunca mais gastar:** infunda o amuleto na mesa com Eterna 50, Quanta entre 8,5 e 13,5 e Arcana entre 32,5 e 37,5. Ele fica inquebrável.
 """
 tarefas = ["zenith:potion_charm"]
 premios = ["minecraft:blaze_powder*8", "xp:200"]
 depois = ["artefato"]
+
+[[quest]]
+id = "reluzente"
+pos = [2, 9.2]
+titulo = "Pó que brilha"
+sub = "Things"
+icone = "things:gleaming_powder"
+texto = """
+O [things:gleaming_ore] aparece perto da camada 0, só em **área nova** do mapa.
+
+Quatro pós em volta de um diamante viram [things:gleaming_compound], a base dos acessórios do Things.
+"""
+tarefas = ["things:gleaming_compound"]
+premios = ["things:gleaming_powder*4", "xp:200"]
+depois = ["artefato"]
+
+[[quest]]
+id = "acessorio"
+pos = [4, 9.2]
+titulo = "Luva, colar e meia"
+sub = "Mais coisa para vestir"
+icone = "things:mining_gloves"
+texto = """
+* [things:mining_gloves]: Pressa II o tempo todo.
+* [things:arm_extender]: alcance maior.
+* [things:monocle]: visão noturna.
+* [things:shock_absorber]: menos dano de queda.
+
+Os melhores pedem netherite. O resto está no EMI, e vale olhar todos.
+"""
+tarefas = ["tem:things:mining_gloves,things:riot_gauntlet,things:arm_extender,things:monocle,things:moss_necklace,things:hades_crystal,things:shock_absorber,things:placebo,things:rabbit_foot_charm,things:socks,things:enchanted_wax_gland|Um acessório do Things|things:mining_gloves"]
+premios = ["things:gleaming_powder*4", "xp:250"]
+depois = ["reluzente"]
+
+[[quest]]
+id = "inquebravel"
+tipo = "marco"
+pos = [6, 9.2]
+titulo = "Nunca mais quebra"
+sub = "Catalisador de Endurecimento"
+icone = "things:hardening_catalyst"
+texto = """
+Item e [things:hardening_catalyst] na **bigorna**, 30 níveis, e aquilo fica **inquebrável** para sempre.
+
+Ele custa uma estrela do Nether, então gaste no item com que você vai terminar o jogo. Reforje e encaixe as gemas antes, se puder.
+"""
+tarefas = ["things:hardening_catalyst"]
+premios = ["minecraft:experience_bottle*32", "xp:800"]
+depois = ["acessorio"]

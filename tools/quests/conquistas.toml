@@ -45,3 +45,22 @@ conditions = '{"player": {"location": {"structure": "dungeons_arise:heavenly_con
 [navio.challenger]
 trigger = "minecraft:location"
 conditions = '{"player": {"location": {"structure": "dungeons_arise:heavenly_challenger"}}}'
+
+[mutante]
+qualquer = true
+
+[mutante.zombie]
+trigger = "minecraft:player_killed_entity"
+conditions = '{"entity": {"type": "mutantmonsters:mutant_zombie"}}'
+
+[mutante.skeleton]
+trigger = "minecraft:player_killed_entity"
+conditions = '{"entity": {"type": "mutantmonsters:mutant_skeleton"}}'
+
+[mutante.creeper]
+trigger = "minecraft:player_killed_entity"
+conditions = '{"entity": {"type": "mutantmonsters:mutant_creeper"}}'
+
+[mutante.enderman]
+trigger = "minecraft:player_killed_entity"
+conditions = '{"entity": {"type": "mutantmonsters:mutant_enderman"}}'

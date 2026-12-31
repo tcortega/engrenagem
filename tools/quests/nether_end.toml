@@ -273,3 +273,95 @@ Acabou? O dragão volta com quatro cristais em volta do portal.
 tarefas = ["minecraft:dragon_breath*8"]
 premios = ["minecraft:end_crystal*2", "xp:250"]
 depois = ["cidade"]
+
+[[quest]]
+id = "end_novo"
+pos = [2, 13]
+titulo = "O End tem cor"
+sub = "Floresta, lago e montanha de cristal"
+icone = "betterend:chorus_nylium"
+texto = """
+Fora da ilha do dragão agora tem **bioma de verdade**, cada um com planta, minério e céu próprios.
+
+A [naturescompass:naturescompass] funciona aqui também. Leve blocos: entre uma ilha e outra continua não tendo nada.
+"""
+tarefas = ["bioma:#ajustes:end_novo|Entre em um bioma novo do End|betterend:chorus_nylium"]
+premios = ["minecraft:golden_carrot*16", "xp:400"]
+depois = ["portal"]
+
+[[quest]]
+id = "metal_end"
+pos = [4, 13]
+titulo = "Metal com pó de pérola"
+sub = "Terminita"
+icone = "betterend:terminite_ingot"
+texto = """
+Ache [betterend:thallasium_ingot|Thallasio] nas ilhas e faça a [betterend:end_stone_smelter|Fundição de Pedra do End].
+
+Nela, ferro ou Thallasio com [betterend:ender_dust] vira **Terminita**. A armadura fica quase no nível da de diamante, e é o degrau para o Aeternio.
+"""
+tarefas = ["betterend:end_stone_smelter", "betterend:terminite_ingot*4"]
+premios = ["betterend:terminite_ingot*4", "xp:400"]
+depois = ["end_novo"]
+
+[[quest]]
+id = "aeternio"
+tipo = "marco"
+pos = [6, 13]
+titulo = "Acima do Netherite"
+sub = "Aeternio"
+icone = "betterend:aeternium_ingot"
+texto = """
+Uma barra de Terminita e uma de [minecraft:netherite_ingot], na mesma fundição.
+
+A armadura passa a de netherite em defesa e em resistência. O **molde de chapa** que ela pede sai dos baús da [[nether_end/vila_end|vila do End]].
+"""
+tarefas = ["betterend:aeternium_ingot"]
+premios = ["betterend:terminite_ingot*8", "xp:800"]
+depois = ["metal_end"]
+
+[[quest]]
+id = "vila_end"
+pos = [4, 15]
+titulo = "Vila do End"
+sub = "Alguém morava aqui"
+icone = "betterend:infusion_pedestal"
+texto = """
+Casas no meio do vazio, com os **moldes de ferraria** do End nos baús.
+
+Vale olhar tudo: às vezes tem barra de Aeternio, e bem de vez em quando um élitro.
+"""
+tarefas = ["struct:betterend:end_village|Entre em uma vila do End|betterend:infusion_pedestal"]
+premios = ["betterend:terminite_ingot*4", "xp:500"]
+depois = ["end_novo"]
+
+[[quest]]
+id = "construcao_end"
+pos = [2, 15]
+titulo = "Vizinhança do vazio"
+sub = "Torre, jardim e cidadela"
+icone = "minecraft:end_stone_bricks"
+texto = """
+O End ganhou torres, jardins, santuários e cidadelas, várias com baú.
+
+Muita coisa flutua ou fica na beirada. Leve bloco e queda lenta.
+"""
+tarefas = ["struct:#ajustes:end_novas|Entre em uma construção nova do End|minecraft:end_stone_bricks"]
+premios = ["minecraft:ender_pearl*8", "xp:400"]
+depois = ["end_novo"]
+
+[[quest]]
+id = "meganavio"
+tipo = "opcional"
+pos = [6, 15]
+titulo = "Meganavio"
+sub = "O navio do navio"
+icone = "minecraft:dragon_head"
+texto = """
+É o tesouro mais raro do End. Alguns ainda voam, outros já caíram.
+
+Fica longe: conte com uns 5 mil blocos de viagem. Vá de élitro e com foguete sobrando.
+"""
+tarefas = ["struct:#ajustes:meganavios|Entre em um meganavio|minecraft:dragon_head"]
+premios = ["minecraft:firework_rocket*64", "xp:1000"]
+depois = ["vila_end"]

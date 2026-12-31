@@ -12,7 +12,7 @@
   // Modify the biggest weights by this modifier per smithing level
   "levelzReforgeModifier": 0.01,
   // Modify the biggest weights by this modifier per luck
-  "luckReforgeModifier": 0.02,
+  "luckReforgeModifier": 0.05,
   // Tier 1 of Reforging (Limestone)
   // Qualities here will be able to be reforged onto items while using the Tier 1 reforge material, Limestone by default. Can be changed via the item tag tiered:reforge_tier_1
   "tier_1_qualities": [

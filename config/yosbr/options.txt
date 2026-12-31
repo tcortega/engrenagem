@@ -20,3 +20,7 @@ key_gui.xaero_new_waypoint:key.keyboard.h
 key_key.travelersbackpack.cycle_tool:key.keyboard.v
 key_key.ae2.wireless_terminal:key.keyboard.k
 key_key.mobhealthbar.chooser:key.keyboard.unknown
+key_key.things.place_item:key.keyboard.unknown
+key_key.things.openenderchest:key.keyboard.i
+key_key.things.toggle_socks_jump_boost:key.keyboard.unknown
+key_supplementaries.keybind.quiver:key.keyboard.semicolon

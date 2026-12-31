@@ -11,6 +11,8 @@
       "betternether:upside_down_forest",
       "betternether:upside_down_forest_cleared"
     ],
-    "END": []
+    "END": [
+      "betterend:lantern_woods"
+    ]
   }
 }

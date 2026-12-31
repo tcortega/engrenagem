@@ -1,0 +1,18 @@
+{
+  "key.category.pingwheel.name": "Ping Wheel",
+  "key.pingwheel.ping_location": "Marcar lugar",
+  "key.pingwheel.open_settings": "Abrir ajustes",
+  "subtitles.pingwheel.ping": "Lugar marcado",
+  "settings.pingwheel.title": "Ajustes do Ping Wheel",
+  "settings.pingwheel.section.general": "Geral",
+  "settings.pingwheel.section.appearance": "Aparência",
+  "settings.pingwheel.section.correction": "Correção da marca",
+  "settings.pingwheel.ping_volume": "Volume da marca: %s",
+  "settings.pingwheel.ping_duration": "Duração da marca: %s",
+  "settings.pingwheel.ping_distance": "Distância da marca: %s",
+  "settings.pingwheel.ping_distance.tooltip": "Até onde você consegue marcar e ver marcas",
+  "settings.pingwheel.item_icon_visible": "Ícone de item",
+  "settings.pingwheel.direction_indicator_visible": "Seta de direção",
+  "settings.pingwheel.direction_indicator_visible.tooltip": "Mostra setas para as marcas fora da tela",
+  "settings.pingwheel.ping_size": "Tamanho da marca: %s"
+}

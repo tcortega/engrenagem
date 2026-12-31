@@ -1,0 +1,22 @@
+{
+  "advancements.friendsandfoes.adventure.kill_barnacle.title": "O monstro do fundo do mar",
+  "advancements.friendsandfoes.adventure.kill_barnacle.description": "Mate o Barnacle",
+  "block.friendsandfoes.penguin_egg": "Ovo de Pinguim",
+  "entity.friendsandfoes.ice_chunk": "Bloco de Gelo",
+  "entity.friendsandfoes.penguin": "Pinguim",
+  "entity.friendsandfoes.barnacle": "Barnacle",
+  "effect.friendsandfoes.glide": "Deslize",
+  "effect.friendsandfoes.glide.description": "Deixa todo bloco escorregadio como gelo.",
+  "effect.friendsandfoes.penguins_glide": "Deslize do Pinguim",
+  "effect.friendsandfoes.penguins_glide.description": "Deixa os barcos mais rápidos.",
+  "filled_map.friendsandfoes.citadel": "Mapa da Cidadela",
+  "item.friendsandfoes.barnacle_spawn_egg": "Ovo Gerador de Barnacle",
+  "item.friendsandfoes.penguin_spawn_egg": "Ovo Gerador de Pinguim",
+  "item.friendsandfoes.barnacle_tooth": "Dente de Barnacle",
+  "item.friendsandfoes.penguin_egg": "Ovo de Pinguim",
+  "item.friendsandfoes.penguin_feather": "Pena de Pinguim",
+  "item.minecraft.potion.effect.gliding": "Poção de Deslize",
+  "item.minecraft.splash_potion.effect.gliding": "Poção Arremessável de Deslize",
+  "item.minecraft.lingering_potion.effect.gliding": "Poção Prolongada de Deslize",
+  "item.minecraft.tipped_arrow.effect.gliding": "Flecha de Deslize"
+}

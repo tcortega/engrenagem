@@ -380,7 +380,7 @@ TRADUCAO = json.loads((FONTE / "nomes.json").read_text()) if (FONTE / "nomes.jso
 TECLAS = set("""key.attack key.use key.sneak key.sprint key.inventory key.drop key.pickItem key.swapOffhand key.togglePerspective
 key.advancements key.ftbquests.quests key.ae2.wireless_terminal key.ae2.guide key.techreborn.suitNightVision key.techreborn.quantumSuitSprint
 key.travelersbackpack.inventory key.travelersbackpack.cycle_tool gui.xaero_minimap_settings gui.xaero_new_waypoint gui.xaero_waypoints_key
-gui.xaero_enlarge_map gui.xaero_open_map key.zenith.toggle_radial_mining key.ponder.ponder""".split())
+gui.xaero_enlarge_map gui.xaero_open_map key.zenith.toggle_radial_mining key.ponder.ponder key.pingwheel.ping_location""".split())
 DESLIGADAS = ("zenith:spawner/", "zenith:village/")
 DADOS = PACK.parents[2]
 

@@ -1,0 +1,13 @@
+{
+  "block.magnumtorch.diamond_magnum_torch": "Tocha Magnum de Diamante",
+  "block.magnumtorch.emerald_magnum_torch": "Tocha Magnum de Esmeralda",
+  "block.magnumtorch.amethyst_magnum_torch": "Tocha Magnum de Ametista",
+  "block.magnumtorch.magnum_torch.info": "Impede mobs de nascer em uma área enorme.",
+  "block.magnumtorch.magnum_torch.info.more": "Segure %s para saber mais",
+  "block.magnumtorch.magnum_torch.info.mob_types": "Tipos de mob: %s",
+  "block.magnumtorch.magnum_torch.info.blacklist": "Bloqueados: %s",
+  "block.magnumtorch.magnum_torch.info.whitelist": "Liberados: %s",
+  "block.magnumtorch.magnum_torch.info.shape_type": "Formato: %s",
+  "block.magnumtorch.magnum_torch.info.horizontal_range": "Alcance horizontal: %s",
+  "block.magnumtorch.magnum_torch.info.vertical_range": "Alcance vertical: %s"
+}

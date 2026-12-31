@@ -452,6 +452,49 @@ rewards: [
 { id: "378AF8B8A0265D2D", type: "xp", xp: 50 }
 ]
 }
+{
+id: "1334C880DD23ECA3"
+title: "Aqui não nasce nada"
+x: 2.0d
+y: 12.0d
+subtitle: "Tocha Magnum"
+description: [
+"[\"\", \"A de \", {\"text\": \"diamante\", \"color\": \"yellow\"}, \" impede monstro de nascer a até 64 blocos dela. Uma no meio da base resolve o quintal inteiro.\"]"
+""
+"Gerador de monstro continua funcionando, então a sua farm está salva."
+]
+icon: "magnumtorch:diamond_magnum_torch"
+dependencies: ["25FC953FF434D183"]
+tasks: [
+{ id: "7EA7DCE37BBCC9BC", type: "item", item: "magnumtorch:diamond_magnum_torch" }
+]
+rewards: [
+{ id: "5DA75EC3D2D2B7BB", type: "item", item: "minecraft:gold_ingot", count: 8 }
+{ id: "46F46DB03B4AE93A", type: "xp", xp: 150 }
+]
+}
+{
+id: "6C67EE0D09BD7D9E"
+title: "Olha ali"
+x: 0.0d
+y: 12.0d
+shape: "diamond"
+size: 0.9d
+subtitle: "Marcar um lugar para os amigos"
+description: [
+"[\"\", \"Aponte para um lugar e aperte \", {\"keybind\": \"key.pingwheel.ping_location\", \"color\": \"green\"}, \". Todo mundo vê a marca, com a distância.\"]"
+""
+"Serve para bloco, mob e item no chão. Bem melhor que \"ali, do lado da árvore\"."
+]
+icon: "minecraft:spyglass"
+optional: true
+tasks: [
+{ id: "2DE21D33009BEBC8", type: "checkmark", title: "Entendi" }
+]
+rewards: [
+{ id: "28D3A0FEDE4CA83E", type: "item", item: "minecraft:spyglass" }
+]
+}
 ]
 subtitle: ["Onde enfiar tudo isso, e como parar de sofrer à toa"]
 title: "Armazenamento e conforto"

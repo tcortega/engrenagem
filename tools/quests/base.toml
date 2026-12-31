@@ -329,3 +329,33 @@ Ela pendura entre duas [comforts:rope_and_nail].
 tarefas = ["tem:#comforts:hammocks|Faça uma rede|comforts:hammock_white"]
 premios = ["xp:50"]
 depois = ["wsbase"]
+
+[[quest]]
+id = "tocha"
+pos = [2, 12]
+titulo = "Aqui não nasce nada"
+sub = "Tocha Magnum"
+icone = "magnumtorch:diamond_magnum_torch"
+texto = """
+A de **diamante** impede monstro de nascer a até 64 blocos dela. Uma no meio da base resolve o quintal inteiro.
+
+Gerador de monstro continua funcionando, então a sua farm está salva.
+"""
+tarefas = ["magnumtorch:diamond_magnum_torch"]
+premios = ["minecraft:gold_ingot*8", "xp:150"]
+depois = ["veio"]
+
+[[quest]]
+id = "ping"
+tipo = "dica"
+pos = [0, 12]
+titulo = "Olha ali"
+sub = "Marcar um lugar para os amigos"
+icone = "minecraft:spyglass"
+texto = """
+Aponte para um lugar e aperte {key.pingwheel.ping_location}. Todo mundo vê a marca, com a distância.
+
+Serve para bloco, mob e item no chão. Bem melhor que "ali, do lado da árvore".
+"""
+tarefas = ["ok:Entendi"]
+premios = ["minecraft:spyglass"]

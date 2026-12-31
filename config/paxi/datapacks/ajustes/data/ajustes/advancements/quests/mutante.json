@@ -1,0 +1,44 @@
+{
+ "criteria": {
+  "zombie": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "mutantmonsters:mutant_zombie"
+    }
+   }
+  },
+  "skeleton": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "mutantmonsters:mutant_skeleton"
+    }
+   }
+  },
+  "creeper": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "mutantmonsters:mutant_creeper"
+    }
+   }
+  },
+  "enderman": {
+   "trigger": "minecraft:player_killed_entity",
+   "conditions": {
+    "entity": {
+     "type": "mutantmonsters:mutant_enderman"
+    }
+   }
+  }
+ },
+ "requirements": [
+  [
+   "zombie",
+   "skeleton",
+   "creeper",
+   "enderman"
+  ]
+ ]
+}

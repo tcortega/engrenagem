@@ -387,6 +387,138 @@ rewards: [
 { id: "6AE5730038980EED", type: "xp", xp: 250 }
 ]
 }
+{
+id: "07885367EAF0700A"
+title: "O End tem cor"
+x: 2.0d
+y: 13.0d
+subtitle: "Floresta, lago e montanha de cristal"
+description: [
+"[\"\", \"Fora da ilha do dragão agora tem \", {\"text\": \"bioma de verdade\", \"color\": \"yellow\"}, \", cada um com planta, minério e céu próprios.\"]"
+""
+"[\"\", \"A \", {\"translate\": \"item.naturescompass.naturescompass\", \"color\": \"gold\"}, \" funciona aqui também. Leve blocos: entre uma ilha e outra continua não tendo nada.\"]"
+]
+icon: "betterend:chorus_nylium"
+dependencies: ["3545029DB824654B"]
+tasks: [
+{ id: "744CCAF07A21563F", type: "biome", biome: "#ajustes:end_novo", title: "Entre em um bioma novo do End", icon: "betterend:chorus_nylium" }
+]
+rewards: [
+{ id: "3FE38CFF0C27903F", type: "item", item: "minecraft:golden_carrot", count: 16 }
+{ id: "6EE1FBD660AD9C3A", type: "xp", xp: 400 }
+]
+}
+{
+id: "630F37B3A0B03EE3"
+title: "Metal com pó de pérola"
+x: 4.0d
+y: 13.0d
+subtitle: "Terminita"
+description: [
+"[\"\", \"Ache \", {\"text\": \"Thallasio\", \"color\": \"gold\"}, \" nas ilhas e faça a \", {\"text\": \"Fundição de Pedra do End\", \"color\": \"gold\"}, \".\"]"
+""
+"[\"\", \"Nela, ferro ou Thallasio com \", {\"translate\": \"item.betterend.ender_dust\", \"color\": \"gold\"}, \" vira \", {\"text\": \"Terminita\", \"color\": \"yellow\"}, \". A armadura fica quase no nível da de diamante, e é o degrau para o Aeternio.\"]"
+]
+icon: "betterend:terminite_ingot"
+dependencies: ["07885367EAF0700A"]
+tasks: [
+{ id: "228A7E270824BC2D", type: "item", item: "betterend:end_stone_smelter" }
+{ id: "085F6F8A69862063", type: "item", item: "betterend:terminite_ingot", count: 4L }
+]
+rewards: [
+{ id: "1E3ED1FA2A88258A", type: "item", item: "betterend:terminite_ingot", count: 4 }
+{ id: "3351585FBC8D17E0", type: "xp", xp: 400 }
+]
+}
+{
+id: "3D4193171110F319"
+title: "Acima do Netherite"
+x: 6.0d
+y: 13.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Aeternio"
+description: [
+"[\"\", \"Uma barra de Terminita e uma de \", {\"translate\": \"item.minecraft.netherite_ingot\", \"color\": \"gold\"}, \", na mesma fundição.\"]"
+""
+"[\"\", \"A armadura passa a de netherite em defesa e em resistência. O \", {\"text\": \"molde de chapa\", \"color\": \"yellow\"}, \" que ela pede sai dos baús da \", {\"text\": \"vila do End\", \"color\": \"aqua\", \"underlined\": true, \"clickEvent\": {\"action\": \"change_page\", \"value\": \"3FF7485CBCC002AF\"}}, \".\"]"
+]
+icon: "betterend:aeternium_ingot"
+dependencies: ["630F37B3A0B03EE3"]
+tasks: [
+{ id: "788725C320E56006", type: "item", item: "betterend:aeternium_ingot" }
+]
+rewards: [
+{ id: "64D1CF8AD82E22B5", type: "item", item: "betterend:terminite_ingot", count: 8 }
+{ id: "65F1FAE0C20A1F7D", type: "xp", xp: 800 }
+]
+}
+{
+id: "3FF7485CBCC002AF"
+title: "Vila do End"
+x: 4.0d
+y: 15.0d
+subtitle: "Alguém morava aqui"
+description: [
+"[\"\", \"Casas no meio do vazio, com os \", {\"text\": \"moldes de ferraria\", \"color\": \"yellow\"}, \" do End nos baús.\"]"
+""
+"Vale olhar tudo: às vezes tem barra de Aeternio, e bem de vez em quando um élitro."
+]
+icon: "betterend:infusion_pedestal"
+dependencies: ["07885367EAF0700A"]
+tasks: [
+{ id: "5F89B0CC17897143", type: "structure", structure: "betterend:end_village", title: "Entre em uma vila do End", icon: "betterend:infusion_pedestal" }
+]
+rewards: [
+{ id: "2D56EB666B624E2B", type: "item", item: "betterend:terminite_ingot", count: 4 }
+{ id: "7DF553210CAEC67D", type: "xp", xp: 500 }
+]
+}
+{
+id: "223DB08C279C8B54"
+title: "Vizinhança do vazio"
+x: 2.0d
+y: 15.0d
+subtitle: "Torre, jardim e cidadela"
+description: [
+"O End ganhou torres, jardins, santuários e cidadelas, várias com baú."
+""
+"Muita coisa flutua ou fica na beirada. Leve bloco e queda lenta."
+]
+icon: "minecraft:end_stone_bricks"
+dependencies: ["07885367EAF0700A"]
+tasks: [
+{ id: "08F41F0E16C3BC9C", type: "structure", structure: "#ajustes:end_novas", title: "Entre em uma construção nova do End", icon: "minecraft:end_stone_bricks" }
+]
+rewards: [
+{ id: "6638C4FDC231DF11", type: "item", item: "minecraft:ender_pearl", count: 8 }
+{ id: "71595DADA44FC3F6", type: "xp", xp: 400 }
+]
+}
+{
+id: "79900482D7D9C48A"
+title: "Meganavio"
+x: 6.0d
+y: 15.0d
+shape: "rsquare"
+size: 0.9d
+subtitle: "O navio do navio"
+description: [
+"É o tesouro mais raro do End. Alguns ainda voam, outros já caíram."
+""
+"Fica longe: conte com uns 5 mil blocos de viagem. Vá de élitro e com foguete sobrando."
+]
+icon: "minecraft:dragon_head"
+dependencies: ["3FF7485CBCC002AF"]
+optional: true
+tasks: [
+{ id: "2240A37C05EEA2D4", type: "structure", structure: "#ajustes:meganavios", title: "Entre em um meganavio", icon: "minecraft:dragon_head" }
+]
+rewards: [
+{ id: "07FB51DD36D2116D", type: "item", item: "minecraft:firework_rocket", count: 64 }
+{ id: "34D7C2400DE24BDB", type: "xp", xp: 1000 }
+]
+}
 ]
 subtitle: ["Quente em um, vazio no outro"]
 title: "Nether e End"

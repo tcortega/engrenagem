@@ -1,0 +1,193 @@
+{
+  "item.things.things_almanac": "Almanaque do Things",
+  "item.things.hardening_catalyst": "Catalisador de Endurecimento",
+  "item.things.recall_potion": "Poção de Retorno",
+  "item.things.container_key": "Chave de Recipiente",
+  "item.things.bater_wucket": "Água de Balde",
+  "item.things.ender_pouch": "Bolsa do Ender",
+  "item.things.monocle": "Monóculo",
+  "item.things.moss_necklace": "Colar Musgoso",
+  "item.things.placebo": "Placebo",
+  "item.things.displacement_tome": "Tomo de Deslocamento",
+  "item.things.displacement_page": "Página de Deslocamento",
+  "item.things.mining_gloves": "Luva de Mineração",
+  "item.things.riot_gauntlet": "Manopla de Choque",
+  "item.things.infernal_scepter": "Cetro Infernal",
+  "item.things.gleaming_powder": "Pó Reluzente",
+  "item.things.gleaming_compound": "Composto Reluzente",
+  "item.things.hades_crystal": "Cristal de Hades",
+  "item.things.enchanted_wax_gland": "Glândula de Cera Encantada",
+  "item.things.item_magnet": "Ímã de Itens",
+  "item.things.rabbit_foot_charm": "Amuleto de Pé de Coelho",
+  "item.things.luck_of_the_irish": "Sorte Irlandesa",
+  "item.things.socks": "Meias",
+  "item.things.arm_extender": "Extensor de Braço",
+  "item.things.shock_absorber": "Amortecedor",
+  "item.things.broken_watch": "Relógio Quebrado",
+  "item.things.agglomeration": "Aglomeração",
+  "item.things.empty_agglomeration": "Aglomeração Vazia",
+  "item.things.hardening_catalyst.tooltip": "Use na bigorna para deixar qualquer item inquebrável",
+  "item.things.container_key.tooltip": "Tranca recipientes: agache e clique para trancar ou destrancar. É preciso ter a chave para abrir",
+  "item.things.ender_pouch.tooltip": [
+    {
+      "text": "Aperte ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "white"
+    },
+    " para abrir o baú do Ender"
+  ],
+  "item.things.monocle.tooltip": "Dá Visão Noturna permanente",
+  "item.things.moss_necklace.tooltip": "Dá Regeneração II na luz",
+  "item.things.placebo.tooltip": "Equipado, dá 25%% de chance de não gastar a poção",
+  "item.things.displacement_tome.tooltip": "Serve para teletransportar. Clique com o direito em Pérolas do Ender para carregar",
+  "item.things.displacement_tome.tooltip.charges": [
+    {
+      "text": "Cargas: ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "#5800FF"
+    }
+  ],
+  "item.things.mining_gloves.tooltip": "Dá Pressa II permanente",
+  "item.things.riot_gauntlet.tooltip": "Dá Força permanente",
+  "item.things.infernal_scepter.tooltip": "Atira bolas de fogo e gasta Cargas de Fogo como munição",
+  "item.things.hades_crystal.tooltip": "Dá Resistência ao Fogo permanente. Use junto com uma §fGlândula de Cera§7 para ficar ainda melhor",
+  "item.things.enchanted_wax_gland.tooltip": "Faz você boiar na água. E, pelo jeito, bem rápido",
+  "item.things.item_magnet.tooltip": [
+    {
+      "text": "⚡ ",
+      "color": "#8000ff"
+    },
+    {
+      "text": "Carga: ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "dark_gray"
+    }
+  ],
+  "item.things.rabbit_foot_charm.tooltip": "Dá Supersalto II permanente",
+  "item.things.luck_of_the_irish.tooltip": "Meio que transforma Batata Venenosa em Maçã Dourada",
+  "item.things.socks.tooltip": [
+    "Aumenta a velocidade ao andar e pode dar Supersalto, que também sobe blocos sozinho. Aperte ",
+    {
+      "index": 0,
+      "color": "white"
+    },
+    " para ligar ou desligar o Supersalto"
+  ],
+  "item.things.socks.jumpy": "Saltitantes",
+  "item.things.socks.speed_0": "Comuns",
+  "item.things.socks.speed_1": "Velozes",
+  "item.things.socks.speed_2": "Usain Bolt",
+  "item.things.socks.speed_illegal": "Proibidas",
+  "item.things.arm_extender.tooltip": "Aumenta o seu alcance em 2 blocos",
+  "item.things.shock_absorber.tooltip": "Reduz o dano de queda em 20%%, até 8 corações, e o dano cinético em 75%%",
+  "item.things.broken_watch.tooltip": "Aumenta a duração dos efeitos em 50%%",
+  "item.things.empty_agglomeration.tooltip": "Junte com dois acessórios que usam o mesmo espaço para aglomerar os dois",
+  "item.things.consolation_cake.hint": "Você pode trocar isto por um bolo de consolação",
+  "block.things.stone_glowstone_fixture": "Luminária de Pedra",
+  "block.things.quartz_glowstone_fixture": "Luminária de Quartzo",
+  "block.things.deepslate_glowstone_fixture": "Luminária de Ardósia Profunda",
+  "block.things.gleaming_ore": "Minério Reluzente",
+  "block.things.deepslate_gleaming_ore": "Minério Reluzente de Ardósia Profunda",
+  "block.things.diamond_pressure_plate": "Placa de Pressão de Diamante",
+  "effect.things.momentum": "Embalo",
+  "enchantment.things.retribution": "Retribuição",
+  "enchantment.things.retribution.desc": "Dá força a quem bloqueia um ataque com o escudo encantado",
+  "container.enderpouch": "Bolsa do Ender",
+  "trinkets.slot.feet.charm": "Amuleto",
+  "category.things.broken_watch": "Relógio Quebrado",
+  "gui.things.displacement_tome.charges": [
+    {
+      "text": "Cargas: ",
+      "color": "gray"
+    },
+    {
+      "index": 0,
+      "color": "white"
+    }
+  ],
+  "gui.things.displacement_tome.create": "Criar",
+  "gui.things.displacement_tome.rename": "Renomear",
+  "gui.things.displacement_tome.delete": "Apagar",
+  "gui.things.displacement_tome.no_pages": [
+    "",
+    {
+      "text": "! ",
+      "color": "yellow",
+      "bold": true
+    },
+    {
+      "text": "Sem Páginas de Deslocamento",
+      "color": "gray"
+    }
+  ],
+  "text.things.tooltip_hint": [
+    {
+      "text": "Segure ",
+      "color": "gray"
+    },
+    {
+      "text": "SHIFT",
+      "color": "gold"
+    },
+    " para saber mais"
+  ],
+  "text.things.crafting_component": "Material de fabricação",
+  "key.things.openenderchest": "Abrir a Bolsa do Ender",
+  "key.things.place_item": "Colocar item no mundo",
+  "key.things.toggle_socks_jump_boost": "Ligar o Supersalto das Meias",
+  "advancement.things.root.title": "Things",
+  "advancement.things.root.description": "Úteis, provavelmente",
+  "advancement.things.gleaming_powder.title": "Tipo diamante, só que brilha menos",
+  "advancement.things.gleaming_powder.description": "Consiga Pó Reluzente",
+  "advancement.things.gleaming_compound.title": "Que mistura",
+  "advancement.things.gleaming_compound.description": "Fabrique um Composto Reluzente",
+  "advancement.things.bater_wucket.title": "Água infinita",
+  "advancement.things.bater_wucket.description": "Mas valeu a pena?",
+  "advancement.things.displacement_tome.title": "Entrelaçamento quântico",
+  "advancement.things.displacement_tome.description": "Fabrique um Tomo de Deslocamento",
+  "advancement.things.enchanted_wax_gland.title": "Um pato, só que rápido",
+  "advancement.things.enchanted_wax_gland.description": "Fabrique uma Glândula de Cera Encantada",
+  "advancement.things.ender_pouch.title": "Baú mais portátil ainda",
+  "advancement.things.ender_pouch.description": "Fabrique uma Bolsa do Ender",
+  "advancement.things.hades_crystal.title": "Curtindo o calor",
+  "advancement.things.hades_crystal.description": "Fabrique um Cristal de Hades",
+  "advancement.things.infernal_scepter.title": "Ghast, mas de bolso",
+  "advancement.things.infernal_scepter.description": "Use o Cetro Infernal com orgulho",
+  "advancement.things.item_magnet.title": "Você é bem atraente",
+  "advancement.things.item_magnet.description": "Fabrique um Ímã de Itens",
+  "advancement.things.mining_gloves.title": "De volta à mina",
+  "advancement.things.mining_gloves.description": "A picareta balança de um lado para o outro",
+  "advancement.things.monocle.title": "Visão de luxo",
+  "advancement.things.monocle.description": "Fabrique um Monóculo",
+  "advancement.things.moss_necklace.title": "Cresce em cima do machucado",
+  "advancement.things.moss_necklace.description": "Bem nojento",
+  "advancement.things.placebo.title": "Teste clínico",
+  "advancement.things.placebo.description": "Fabrique um Placebo",
+  "advancement.things.recall_potion.title": "Mãe, quero ir para casa",
+  "advancement.things.recall_potion.description": "Fabrique uma Poção de Retorno",
+  "advancement.things.rabbit_foot_charm.title": "Quem não gosta de pular?",
+  "advancement.things.rabbit_foot_charm.description": "Fabrique um Amuleto de Pé de Coelho",
+  "advancement.things.shock_absorber.title": "Reflexo de gato, versão barata",
+  "advancement.things.shock_absorber.description": "Fabrique um Amortecedor",
+  "advancement.things.arm_extender.title": "Agora alcança",
+  "advancement.things.arm_extender.description": "Fabrique um Extensor de Braço",
+  "advancement.things.broken_watch.title": "Certo duas vezes por dia",
+  "advancement.things.broken_watch.description": "Fabrique um Relógio Quebrado",
+  "advancement.things.empty_agglomeration.title": "Equilíbrio? Que equilíbrio?",
+  "advancement.things.empty_agglomeration.description": "Fabrique uma Aglomeração Vazia",
+  "advancement.things.agglomerate.title": "O dobro de acessórios, o dobro de graça",
+  "advancement.things.agglomerate.description": "Junte dois acessórios",
+  "advancement.things.agglomerate_apple.title": "Nutritivo",
+  "advancement.things.agglomerate_apple.description": "Uma ideia estranha, mas boa",
+  "advancement.things.eat_agglomerated_apple.title": "Uma vez",
+  "advancement.things.eat_agglomerated_apple.description": "Alimentou uma vez. E agora quebrou"
+}
