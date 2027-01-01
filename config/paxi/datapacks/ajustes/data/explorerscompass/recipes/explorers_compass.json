@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "equipment",
+  "pattern": [
+    "EAE",
+    "NCN",
+    "ETE"
+  ],
+  "key": {
+    "E": { "item": "minecraft:echo_shard" },
+    "A": { "item": "bosses_of_mass_destruction:ancient_anima" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "C": { "item": "minecraft:compass" },
+    "T": { "item": "bosses_of_mass_destruction:void_thorn" }
+  },
+  "result": { "item": "explorerscompass:explorerscompass" }
+}

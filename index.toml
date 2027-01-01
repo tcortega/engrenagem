@@ -38,6 +38,10 @@ file = "config/endrem.json"
 hash = "bf88ec73b0b495c2643c18a1b1afff7872bd2c78d6b35b6b5b6423658d739d54"
 
 [[files]]
+file = "config/explorerscompass.json"
+hash = "3c9c1e04c3a7455b7bb3a9656e374a81a6385503959989d3d2541d1ed1dad882"
+
+[[files]]
 file = "config/fallingtree.json"
 hash = "c193d1d87b9586363f0303293215e25783663af1ad36fdc149bc2b5e11b6ca69"
 
@@ -99,7 +103,7 @@ hash = "20254258f705d8799ee35c4a35f43b847281dcb327127b4eb5807bf7198cb41c"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/explorar.snbt"
-hash = "82559ab911a16874bf19c6ace448c86b2e077da775c5748b187f903d78eb5f11"
+hash = "57069a3c77242563cac241419487be41dae2d5626f346c5d28b72fd3b17b2339"
 
 [[files]]
 file = "config/ftbquests/quests/chapters/farm.snbt"
@@ -209,6 +213,10 @@ preserve = true
 [[files]]
 file = "config/lootr.json"
 hash = "9d907bec96d7923283bd9f78472a40c6b2f76b827dec41434f3cec70ac9bc24a"
+
+[[files]]
+file = "config/naturescompass.json"
+hash = "005d9f0fcbcd637398a1781f83de931ab49c05008e58d37af51a58312fca634c"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/ae2/loot_tables/blocks/flawless_budding_quartz.json"
@@ -505,6 +513,14 @@ hash = "914869d9df0d343d567e4631b3b8544fdc64463b539853d9f94feb2fe67e9c51"
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/dungeons_arise/loot_tables/chests/thornborn_towers/thornborn_towers_top_treasure.json"
 hash = "4073c956a88a166eb286c4cab6c1ac40e5c996ce975e79db7e2fe7d3f39020be"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/explorerscompass/recipes/explorers_compass.json"
+hash = "38a6a0aab2fbd76c4f2520ea754ec4aa213b03eb76c51b18043a98b5cc994428"
+
+[[files]]
+file = "config/paxi/datapacks/ajustes/data/explorerscompass/recipes/repair_explorers_compass.json"
+hash = "187aa86f77608b699cfb58b7401162ed4a7b5bb77905502f505dce96d2ba4c27"
 
 [[files]]
 file = "config/paxi/datapacks/ajustes/data/forge/loot_modifiers/global_loot_modifiers.json"
@@ -1451,6 +1467,10 @@ file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/tril
 hash = "6ddfe68a1c5fcf98a70fd123ecbcb5e32254f4c66490179ec0793499f446261e"
 
 [[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/explorerscompass/lang/pt_br.json"
+hash = "2fa21d8faacd3566a3883c93dca882d29d849e8f1f0f051ea3c6279efbcd278e"
+
+[[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/friendsandfoes/lang/pt_br.json"
 hash = "52cfc2bb2d3a52e638b89d4ce13bd88f2403ae3ded749dbc5d39748a92b23c89"
 
@@ -1758,6 +1778,11 @@ metafile = true
 [[files]]
 file = "mods/entityculling.pw.toml"
 hash = "32d597d46c644fdbb86057aa814a61b7a61d3652094d8eec899be9e072d2c242"
+metafile = true
+
+[[files]]
+file = "mods/explorers-compass.pw.toml"
+hash = "a2552d139e6d8ca2b0c95499503d374e5741a68d30b5db353deebe2a1e2e7e56"
 metafile = true
 
 [[files]]

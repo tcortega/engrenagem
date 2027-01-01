@@ -331,6 +331,26 @@ premios = ["minecraft:diamond_block", "xp:600"]
 depois = ["manopla"]
 
 [[quest]]
+id = "explorador"
+tipo = "marco"
+pos = [4, 16]
+titulo = "Atalho de quem já venceu"
+sub = "Bússola do Explorador"
+icone = "explorerscompass:explorerscompass"
+texto = """
+A receita leva a **anima do Lich** e o **espinho da Flor**. O EMI mostra o resto.
+
+Ela acha **qualquer estrutura** da dimensão onde você está. Cada busca custa **3 níveis**, mesmo sem achar nada.
+
+Depois de **10 achados** ela quebra. Conserte com um [minecraft:echo_shard] e um [minecraft:diamond].
+
+Só cabe uma busca por vez no servidor. Se um amigo procurar junto, a sua para.
+"""
+tarefas = ["explorerscompass:explorerscompass"]
+premios = ["minecraft:echo_shard*2", "xp:600"]
+depois = ["lich", "flor"]
+
+[[quest]]
 id = "mutante"
 tipo = "opcional"
 pos = [6, 11]

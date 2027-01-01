@@ -465,6 +465,33 @@ rewards: [
 ]
 }
 {
+id: "5109FD19CB8D0BBA"
+title: "Atalho de quem já venceu"
+x: 4.0d
+y: 16.0d
+shape: "hexagon"
+size: 1.8d
+subtitle: "Bússola do Explorador"
+description: [
+"[\"\", \"A receita leva a \", {\"text\": \"anima do Lich\", \"color\": \"yellow\"}, \" e o \", {\"text\": \"espinho da Flor\", \"color\": \"yellow\"}, \". O EMI mostra o resto.\"]"
+""
+"[\"\", \"Ela acha \", {\"text\": \"qualquer estrutura\", \"color\": \"yellow\"}, \" da dimensão onde você está. Cada busca custa \", {\"text\": \"3 níveis\", \"color\": \"yellow\"}, \", mesmo sem achar nada.\"]"
+""
+"[\"\", \"Depois de \", {\"text\": \"10 achados\", \"color\": \"yellow\"}, \" ela quebra. Conserte com um \", {\"translate\": \"item.minecraft.echo_shard\", \"color\": \"gold\"}, \" e um \", {\"translate\": \"item.minecraft.diamond\", \"color\": \"gold\"}, \".\"]"
+""
+"Só cabe uma busca por vez no servidor. Se um amigo procurar junto, a sua para."
+]
+icon: "explorerscompass:explorerscompass"
+dependencies: ["3FD27115C35F1738", "4F84105574A57F0C"]
+tasks: [
+{ id: "63530006E047FC41", type: "item", item: "explorerscompass:explorerscompass" }
+]
+rewards: [
+{ id: "426EB60BB1453FB8", type: "item", item: "minecraft:echo_shard", count: 2 }
+{ id: "5B09F4286156A252", type: "xp", xp: 600 }
+]
+}
+{
 id: "51AF24EE2F955855"
 title: "Esse aí cresceu errado"
 x: 6.0d

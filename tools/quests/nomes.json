@@ -92,6 +92,8 @@
 "fwaystones:local_void": "item.fwaystones.local_void",
 "ironchests:copper_chest_upgrade": "item.ironchests.copper_chest_upgrade",
 "minecraft:amethyst_shard": "item.minecraft.amethyst_shard",
+"minecraft:diamond": "item.minecraft.diamond",
+"minecraft:echo_shard": "item.minecraft.echo_shard",
 "minecraft:ender_eye": "item.minecraft.ender_eye",
 "minecraft:netherite_ingot": "item.minecraft.netherite_ingot",
 "minecraft:sculk_catalyst": "block.minecraft.sculk_catalyst",

@@ -1,6 +1,6 @@
 # Livro de quests
 
-O livro tem 392 quests em 20 abas, escritas em `tools/quests/`.
+O livro tem 393 quests em 20 abas, escritas em `tools/quests/`.
 `tools/quests.py` transforma isso em `config/ftbquests/quests/` e em conquistas invisíveis no datapack `ajustes`.
 
 ## Como mudar

@@ -3,12 +3,14 @@
 
 Sem isso o EMI mostra "Desconhecido". Rode a mao quando entrar ou sair mod de estrutura, depois de tools/build.sh.
 O nome das estruturas do When Dungeons Arise vem de tools/quests/colecoes.toml. As outras chaves do arquivo ficam como estao.
+Tambem da nome as estruturas na Bussola do Explorador, a partir de tools/estruturas.txt.
 """
-import json, re, sys, zipfile
+import io, json, re, sys, zipfile
 from pathlib import Path
 
 RAIZ = Path(__file__).resolve().parent.parent
 LANG = RAIZ / "config/paxi/resourcepacks/ajustes/assets/emi_loot/lang/pt_br.json"
+ESTRUTURAS = LANG.parents[2] / "explorerscompass/lang/pt_br.json"
 WDA = dict(re.findall(r"adv:dungeons_arise:find_(\w+)\|([^|\"]+)\|", (RAIZ / "tools/quests/colecoes.toml").read_text()))
 # comeco do caminho -> nome, o mais comprido ganha
 LUGARES = {
@@ -64,7 +66,41 @@ def nome(tabela):
     return f"{lugar}: {parte}" if parte else lugar
 
 
+def jars_dentro(arquivo):
+    """O jar e os que vem dentro dele: o Terralith e os do YUNG's trazem estrutura assim."""
+    with zipfile.ZipFile(arquivo) as z:
+        yield z
+        for n in z.namelist():
+            if n.startswith("META-INF/jars/") and n.endswith(".jar"):
+                yield from jars_dentro(io.BytesIO(z.read(n)))
+
+
+def estruturas(jars):
+    chave = lambda i: "structure." + i.replace(":", ".").replace("/", ".")
+    nomes, ns = {"dimension.minecraft.overworld": "Superfície", "dimension.minecraft.the_nether": "Nether", "dimension.minecraft.the_end": "End"}, ""
+    for linha in (RAIZ / "tools/estruturas.txt").read_text().splitlines():
+        if linha.startswith("["):
+            ns = linha.strip("[]")
+        elif linha and not linha.startswith("#"):
+            ids, _, texto = linha.partition("=")
+            nomes |= {chave(f"{ns}:{i}"): texto for i in ids.split(",")}
+    nomes |= {chave(f"dungeons_arise:{k}"): v for k, v in WDA.items() if "_or_" not in k and k != "monasteries"}
+    ids, prontos = set(), set()
+    for jar in jars:
+        for z in jars_dentro(jar):
+            for n in z.namelist():
+                if m := re.fullmatch(r"data/([^/]+)/worldgen/structure(?:_set)?/(.+)\.json", n):
+                    ids.add(chave(f"{m[1]}:{m[2]}"))
+                elif re.fullmatch(r"assets/[^/]+/lang/pt_br\.json", n):
+                    prontos |= {k for k in re.findall(rb'"(structure\.[^"]+)"', z.read(n))}
+    ESTRUTURAS.parent.mkdir(parents=True, exist_ok=True)
+    ESTRUTURAS.write_text(json.dumps(dict(sorted(nomes.items())), indent=2, ensure_ascii=False) + "\n")
+    print(len(nomes), "estruturas com nome, sem nome:", sorted(ids - set(nomes) - {p.decode() for p in prontos}) or "nenhuma",
+          "| que nao existem:", sorted(k for k in nomes if k.startswith("structure.") and ".minecraft." not in k and k not in ids) or "nenhuma")
+
+
 def main(jars):
+    estruturas(jars)
     textos = json.loads(LANG.read_text())
     fixas = {k for k in textos if k.startswith("emi_loot.chest.minecraft:")}
     textos = {k: v for k, v in textos.items() if not k.startswith("emi_loot.chest.") or k in fixas or ".unknown" in k}

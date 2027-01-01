@@ -1,0 +1,19 @@
+{
+  "common": {
+    "allowTeleport": false,
+    "maxNextSearches": 100,
+    "displayCoordinates": true,
+    "maxRadius": 10000,
+    "maxSamples": 100000,
+    "compassDurability": 10,
+    "defaultXpLevel": 3,
+    "perStructureXpLevels": {},
+    "structureBlacklist": []
+  },
+  "client": {
+    "displayWithChatOpen": true,
+    "translateStructureNames": true,
+    "overlayLineOffset": 1,
+    "overlaySide": "RIGHT"
+  }
+}

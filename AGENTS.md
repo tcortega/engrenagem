@@ -46,6 +46,7 @@ Não edite à mão. Mude o gerador e rode `tools/build.sh`.
 | `config/inventoryprofilesnext/integrationHints/` | `tools/ipn-hints.py` |
 | `mods/Tierify-*.jar` | `tools/tierify-nome.py` |
 | `ajustes/assets/emi_loot/lang/pt_br.json`, só os nomes de baú | `tools/baus.py`, à mão |
+| `ajustes/assets/explorerscompass/lang/pt_br.json` | `tools/baus.py`, à mão, a partir de `tools/estruturas.txt` |
 | `index.toml` | `packwiz refresh` |
 
 ## Lançar uma versão

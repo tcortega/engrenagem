@@ -3,7 +3,7 @@
 ## Base
 
 - **1.20.1 Fabric**, mesmo existindo versão mais nova: é onde Tech Reborn, Powah, AE2, Zenith e Better Trims têm versão estável juntos [observed: API do Modrinth, 30/12/2026]. O custo é ficar sem o conteúdo da 1.21 em diante.
-- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 122 mods no jogo em vez de 460.
+- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 123 mods no jogo em vez de 460.
 - O mundo fica preso na 1.20.1.
 
 ## Ficaram de fora
@@ -15,7 +15,6 @@
 - **Noisium e Structure Layout Optimizer**: não mudaram o tempo de gerar mapa [observed: 29 a 30 s para 961 chunks, com e sem eles, duas rodadas de cada].
 - **MoreCulling e Enhanced Block Entities**: sem ganho que apareça [observed: floresta igual ou pior, 561 baús de 79 para 81 FPS no melhor caso].
 - **C2ME**: ainda é alpha para esta versão.
-- **Explorer's Compass**: procura estruturas, o mesmo tipo de busca que derrubou o servidor de teste, e tira a graça de explorar. O Nature's Compass, de biomas, entrou.
 - **Farmer's Delight**: ninguém quer cozinhar.
 
 ## Ajustes próprios
@@ -23,6 +22,8 @@
 - **Zenith**: limites de encantamento do Prominence e módulo de aventura ligado (afixos, gemas e bosses), que lá é desligado.
 - **Tierify**: nenhuma qualidade piora o item e os bônus máximos foram reduzidos. Está em `tools/tiers.py`.
 - **Carry On**: não carrega spawner nem máquina.
+- **Explorer's Compass**: entrou na 0.11.0, difícil de conseguir. A receita pede a anima do Lich e o espinho da Flor do Vazio, cada busca custa 3 níveis e ela quebra depois de 10 achados. O conserto do mod, só com uma bússola comum, foi trocado por fragmento de eco e diamante. A lista de estruturas em português vem de `tools/estruturas.txt`.
+- **Texto das duas bússolas**: na direita da tela, porque na esquerda ficava em cima do minimapa.
 - **FallingTree**: limite de 300 troncos. Agachado quebra só um bloco.
 - **Mapas de tesouro**: busca limitada, porque a original pode travar o servidor. Está em `tools/maps.py`.
 - **`max-tick-time` de 300000**: procurar estrutura rara passa do limite padrão de 60 s.
@@ -72,6 +73,8 @@ Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 - 40 blazes por bloco da farm: espinho de ferro 20 varas sem XP, espinho de diamante 19 varas com XP, diamante com Looting IV 94 varas com XP, placa de dano de jogador 16 varas com XP, placa de dano comum nada [observed].
 - 100 zumbis por bloco da farm: nenhuma gema do Zenith [observed].
 - Bumblezone, 0.4.1 contra 0.5.0: memória do cliente de 445 para 478 MB depois do GC, tempo de abertura parecido, 20 TPS explorando a dimensão com um jogador [observed]. Dos 83 MB do jar, 74 são música.
+- Explorer's Compass: a busca é dividida entre os ticks, mas o servidor para enquanto monta uma estrutura gigante. Pior caso de 4,5 s na Fortaleza Kayra e 3,1 s no Palácio de Shiraz, com o servidor recém-ligado. Depois, de 0,6 a 1,5 s na pior busca de cada rodada, e quase todas sem parada [observed: servidor de teste, 1/1/2027]. Diminuir o raio não resolve, porque uma amostra só já causa a parada. O Structure Layout Optimizer não mudou isso [observed: mesma semente, 15 buscas com e 15 sem]. O Antonio aceitou essas paradas.
+- 0.10.1 contra 0.11.0: memória do cliente igual, 1,0 GB depois do GC. FPS máximo de 53 com a bússola e de 52 a 55 sem, no mesmo ponto [observed]. A máquina de teste estava ocupada e as médias variaram demais, então uma diferença pequena de FPS é [unknown].
 - Nature's Compass, pior caso (bioma que não existe na dimensão): 24.532 amostras em cerca de 1 s, a 20 TPS [observed].
 - Teleporte por comando para 2000 blocos em área nunca gerada: o servidor trava uns 10 s, com ou sem Bumblezone [observed].
 - Linhas `POI data mismatch` no log aparecem ao gerar a Bumblezone, umas 20 por sessão de teste [observed]. Parecem inofensivas [inferred].
