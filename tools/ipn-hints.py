@@ -3,6 +3,7 @@
 
 Sem isto o Inventory Profiles Next mostra os botoes de organizar por cima das maquinas
 e o clique do meio mexe nos slots delas. Nessas telas ele so organiza o inventario do jogador.
+Na mochila os botoes de mover ficavam em cima do botao de equipar e roubavam o clique.
 """
 import json, pathlib, re, sys, zipfile
 
@@ -16,9 +17,16 @@ SCREENS = {
                r"RedstoneRequester|StockKeeperCategory|StockKeeperRequest|LinkedController|Schematicannon|SchematicTable|Schedule)Screen"),
     "tierify": ("Tierify-", r"elocindev/tierify/screen/client/\w+Screen"),
     "fwaystones": ("wraith-waystones-", r"wraith/fwaystones/screen/\w+Screen"),
+    "travelersbackpack": ("travelersbackpack-", r"com/tiviacz/travelersbackpack/client/screens/\w+Screen"),
 }
 # telas sem inventario nenhum: nenhum botao do IPN
 SEM_INVENTARIO = ("fwaystones",)
+# a mochila e bau de verdade e ja tem botoes de organizar. O IPN 1.10.20 ignora o "hide" nos botoes dele,
+# so a posicao funciona: os de mover vao para a esquerda dos botoes da mochila (12 px cada, contando os 3
+# que o "..." abre) e os de organizar saem da tela. O clique do meio continua organizando.
+FORA = {"horizontalOffset": 5000}
+MOCHILA = {"buttonHints": {"MOVE_TO_CONTAINER": {"horizontalOffset": 49}, "MOVE_TO_PLAYER": {"horizontalOffset": 61},
+                           "SORT": FORA, "SORT_COLUMNS": FORA, "SORT_ROWS": FORA}}
 HINT = {"playerSideOnly": True, "buttonHints": {b: {"hide": True} for b in
         ("CONTINUOUS_CRAFTING", "MOVE_TO_CONTAINER", "MOVE_TO_PLAYER")}}
 
@@ -28,5 +36,5 @@ for name, (prefix, pattern) in SCREENS.items():
     found = sorted(m[1].replace("/", ".") for n in zipfile.ZipFile(jar).namelist()
                    if (m := re.fullmatch(f"({pattern})\\.class", n)))
     assert found, name
-    (OUT / f"{name}.json").write_text(json.dumps({c: {"ignore": True} if name in SEM_INVENTARIO else HINT for c in found}, indent=2) + "\n")
+    (OUT / f"{name}.json").write_text(json.dumps({c: {"ignore": True} if name in SEM_INVENTARIO else MOCHILA if name == "travelersbackpack" else HINT for c in found}, indent=2) + "\n")
     print(name, len(found), "telas")

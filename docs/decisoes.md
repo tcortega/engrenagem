@@ -40,7 +40,13 @@
 - **Friends & Foes, Mutant Monsters, Supplementaries, Ping Wheel e Magnum Torch**: entraram na 0.10.0 com a config do Prominence ou a padrão.
 - **EMI Loot, EMI Trades e EMI Ores**: mostram de qual mob, baú, troca ou altura de mina o item vem. As gemas e afixos do Zenith não aparecem ali, porque são sorteados fora da tabela [observed: bytecode]. O EMI Loot está preso na 0.6.6: da 0.7.0 em diante ele pede o Fzzy Config, que deixa uma thread viva e o processo do servidor nunca termina depois do `stop`, o que travaria a atualização da madrugada [observed: 0.7.7 e 0.7.4 vivas depois de 45 e 130 s; sem ele o servidor sai em uns 35 s].
 - **Supplementaries e o loot do Zenith**: ele aninha tabelas nos baús do jogo, e o Zenith perde o nome do baú. A masmorra ficava sem nenhuma gema nem afixo, e outros baús dobravam [observed: 377 tabelas, 0.9.0 contra 0.10.0]. O filtro em `ajustes/pack.mcmeta` tira essas tabelas, e as primeiras linhas de Loot Rules em `config/zenith/adventure.cfg` compensam os baús onde outro mod também aninha. O custo: semente de linho, corda, bomba, aljava e globo do Supplementaries não saem mais em baú.
-- **Luck**: pesa no craft e na reforja (`luckReforgeModifier` 0.05) e nos baús. Cada ponto dá 10% de chance de o baú sortear de novo a gema e o afixo (`ajustes/loot_modifiers/`), então 10 de Luck é um sorteio inteiro a mais. Em 120 masmorras, de 0 para 10 de Luck: gemas de 0,19 para 0,53 por baú e itens com afixo de 0,57 para 1,21 [observed: servidor de teste].
+- **Luck**: pesa no craft e na reforja (`luckReforgeModifier` 0.05) e nos baús.
+  No Tierify original a reforja ignora o Luck [observed: bytecode], e acima de 26 o craft dá erro: o item sai sem qualidade e o material não é gasto [observed: no jogo, com 27, 30, 45 e 64].
+  `tools/tierify.py` troca essas duas contas pelas de `tools/tierify/Sorte.java`, em que nenhum peso fica abaixo de 1.
+  Em 3.000 sorteios por caso, de 0 a 64 de Luck, nenhum erro, e com 0 de Luck as chances são as de antes.
+  Na galena, lendário ou mítico vai de 17% com 0 de Luck para 72% com 20, e para aí [observed: servidor de teste].
+  O máximo possível é 64,4 de Luck, com tudo mítico e gemas perfeitas [observed: jogador de teste].
+  Cada ponto dá 10% de chance de o baú sortear de novo a gema e o afixo (`ajustes/loot_modifiers/`), então 10 de Luck é um sorteio inteiro a mais. Em 120 masmorras, de 0 para 10 de Luck: gemas de 0,19 para 0,53 por baú e itens com afixo de 0,57 para 1,21 [observed: servidor de teste].
 - **Barra de vida**: config do Prominence, só aparece no mob que está na mira ou atacando. A tecla H dela fica desligada, porque é a de marcar ponto no mapa. Quem já tinha o pack precisa desligar à mão.
 - **End Remastered**: o portal pede 12 olhos diferentes entre 16, e o olho de ender comum não serve. A mansão do Dungeons and Taverns usa baús próprios, então o Magical Eye foi apontado para `illager_mansion/library_chest`. `CAN_REMOVE_EYE` fica ligado porque um portal já gerado pode ter um olho comum preso no quadro, e sem tirar ele o portal não abre.
 - **YUNG's Better End Island**: o dragão só nasce quando alguém chega perto da torre. Se alguém já visitou o End antes da 0.6.0, os pilares antigos ficam junto dos novos e são 20 cristais em vez de 10 [observed]. O mod tem o comando `/end_island reset` para isso [unknown: não testado], com backup antes.
@@ -63,7 +69,7 @@ Até a 0.4.0 o Tierify desenhava a dica por cima e escondia o Zenith, e aparecia
 A correção tem duas partes [observed: antes e depois no jogo]:
 
 1. `tieredTooltip: false` em `config/tierify-client.json5` devolve os encaixes.
-2. `tools/tierify-nome.py` altera uma constante do jar, para o Tierify não renomear item do Zenith. A licença dele é MIT.
+2. `tools/tierify.py` altera uma constante do jar, para o Tierify não renomear item do Zenith. A licença dele é MIT.
 
 Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 

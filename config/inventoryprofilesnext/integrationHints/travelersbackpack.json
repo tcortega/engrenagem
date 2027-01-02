@@ -1,0 +1,78 @@
+{
+  "com.tiviacz.travelersbackpack.client.screens.AbstractBackpackScreen": {
+    "buttonHints": {
+      "MOVE_TO_CONTAINER": {
+        "horizontalOffset": 49
+      },
+      "MOVE_TO_PLAYER": {
+        "horizontalOffset": 61
+      },
+      "SORT": {
+        "horizontalOffset": 5000
+      },
+      "SORT_COLUMNS": {
+        "horizontalOffset": 5000
+      },
+      "SORT_ROWS": {
+        "horizontalOffset": 5000
+      }
+    }
+  },
+  "com.tiviacz.travelersbackpack.client.screens.BackpackScreen": {
+    "buttonHints": {
+      "MOVE_TO_CONTAINER": {
+        "horizontalOffset": 49
+      },
+      "MOVE_TO_PLAYER": {
+        "horizontalOffset": 61
+      },
+      "SORT": {
+        "horizontalOffset": 5000
+      },
+      "SORT_COLUMNS": {
+        "horizontalOffset": 5000
+      },
+      "SORT_ROWS": {
+        "horizontalOffset": 5000
+      }
+    }
+  },
+  "com.tiviacz.travelersbackpack.client.screens.BackpackSettingsScreen": {
+    "buttonHints": {
+      "MOVE_TO_CONTAINER": {
+        "horizontalOffset": 49
+      },
+      "MOVE_TO_PLAYER": {
+        "horizontalOffset": 61
+      },
+      "SORT": {
+        "horizontalOffset": 5000
+      },
+      "SORT_COLUMNS": {
+        "horizontalOffset": 5000
+      },
+      "SORT_ROWS": {
+        "horizontalOffset": 5000
+      }
+    }
+  },
+  "com.tiviacz.travelersbackpack.client.screens.ToolsScreen": {
+    "buttonHints": {
+      "MOVE_TO_CONTAINER": {
+        "horizontalOffset": 49
+      },
+      "MOVE_TO_PLAYER": {
+        "horizontalOffset": 61
+      },
+      "SORT": {
+        "horizontalOffset": 5000
+      },
+      "SORT_COLUMNS": {
+        "horizontalOffset": 5000
+      },
+      "SORT_ROWS": {
+        "horizontalOffset": 5000
+      }
+    }
+  }
+}

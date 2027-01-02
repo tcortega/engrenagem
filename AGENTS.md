@@ -22,7 +22,7 @@ Leia também `docs/decisoes.md` (o que entrou, o que ficou de fora e por quê), 
 | Caminho | O que é |
 |---|---|
 | `pack.toml`, `index.toml`, `mods/*.pw.toml` | pack do packwiz, com versão, URL e hash de cada mod |
-| `mods/Tierify-*.jar` | único jar guardado aqui, alterado por `tools/tierify-nome.py` |
+| `mods/Tierify-*.jar` | único jar guardado aqui, alterado por `tools/tierify.py` |
 | `config/` | configs do cliente e do servidor |
 | `config/yosbr/` | opções iniciais do jogador, que não sobrescrevem as dele |
 | `config/paxi/datapacks/ajustes/` | datapack próprio: kit inicial, loot, qualidades do Tierify |
@@ -44,7 +44,7 @@ Não edite à mão. Mude o gerador e rode `tools/build.sh`.
 | loot do Nether e do End e `ajustes/data/betternether/` | `tools/dimensoes.py` |
 | `ajustes/data/ae2/` | `tools/certus.py` |
 | `config/inventoryprofilesnext/integrationHints/` | `tools/ipn-hints.py` |
-| `mods/Tierify-*.jar` | `tools/tierify-nome.py` |
+| `mods/Tierify-*.jar` | `tools/tierify.py` |
 | `ajustes/assets/emi_loot/lang/pt_br.json`, só os nomes de baú | `tools/baus.py`, à mão |
 | `ajustes/assets/explorerscompass/lang/pt_br.json` | `tools/baus.py`, à mão, a partir de `tools/estruturas.txt` |
 | `index.toml` | `packwiz refresh` |

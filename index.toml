@@ -202,6 +202,10 @@ file = "config/inventoryprofilesnext/integrationHints/tierify.json"
 hash = "bab952adc003293cc150aa7c02a82b410a01c14524e685cc726de09891f1f1c8"
 
 [[files]]
+file = "config/inventoryprofilesnext/integrationHints/travelersbackpack.json"
+hash = "4a9a3563fde84fcfaa578dfe7c8b51f691516e97650507a97a634e5cfb2da98a"
+
+[[files]]
 file = "config/inventoryprofilesnext/integrationHints/zenith.json"
 hash = "71422f855e32c66493e2abe18e9e64c7ab690bbaacdcf81e1a2a1bc714da63ce"
 
@@ -1568,7 +1572,7 @@ hash = "6121ede8fd1945b13e34f1b27e44a8c4c79509c80e16aea8b4c73b58c88a03d1"
 
 [[files]]
 file = "mods/Tierify-FABRIC-1.20.1-1.2.0.jar"
-hash = "4503cf7518c48ea5d0e856648e2ff273efc7342a5794e0d26b75ee20ea903e49"
+hash = "262b33469bdf02753c7615da47ad0486825808793b79a76904eb340953b932b1"
 
 [[files]]
 file = "mods/ae2-emi-crafting.pw.toml"
