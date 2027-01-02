@@ -1,5 +1,6 @@
 {
   "emi.category.createaddition.rolling": "Rolling Mill",
   "emi.category.createaddition.charging": "Tesla Coil Charging",
-  "emi.category.createaddition.liquid_burning": "Liquid Blaze Burner Fuel"
+  "emi.category.createaddition.liquid_burning": "Liquid Blaze Burner Fuel",
+  "emi.info.engrenagem.serra": "Put logs or planks in the Sawmill and pick what to cut. Works with wood from any mod. Its recipes only show in the Sawmill itself, not here."
 }

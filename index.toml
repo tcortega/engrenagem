@@ -194,6 +194,10 @@ file = "config/inventoryprofilesnext/integrationHints/reborncore.json"
 hash = "805650213139d19bb8d04a546f9b5aacfdfcce5ef560cd80bdbe3ff3b14962eb"
 
 [[files]]
+file = "config/inventoryprofilesnext/integrationHints/sawmill.json"
+hash = "a9a6ed776e3e8c76fee7004e18b1cd30fb3559215abefcdf730e9fe1a4ccbdd0"
+
+[[files]]
 file = "config/inventoryprofilesnext/integrationHints/techreborn.json"
 hash = "8025120a5bc7350d2152fbf4e3dce0d366c1dc7a9a8e157964e33128ac09361a"
 
@@ -1311,6 +1315,10 @@ file = "config/paxi/resourcepacks/ajustes/assets/bosses_of_mass_destruction/lang
 hash = "4982c6589c6d07432f2b9af2f6e8543b0d34c747ea63bf3928f43a9d96c07223"
 
 [[files]]
+file = "config/paxi/resourcepacks/ajustes/assets/emi/recipe/additions/serra.json"
+hash = "0bd9d2d93d7cf1b2080d3297469e1b401e04442a050510a04641af435c6a08a0"
+
+[[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/emi_loot/lang/pt_br.json"
 hash = "af270db00699c53e6f740f4bc58fbbbc28049c1f4b36ebf3d8ca50a56ab95257"
 
@@ -1324,11 +1332,11 @@ hash = "6b9dc8eac5e8bb654fd60769ee6bff1eccfa33ba5f21181e0ea15e1ab73ac714"
 
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/lang/en_us.json"
-hash = "a104134b61226233c98be459eddbc71fa58a85f43ab9ed8ae72ba340de9fe1ae"
+hash = "fab42fc25fca80bc77dcc8e38583247d9624ec465d3dc3d363c9e48bfdf24a8f"
 
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/lang/pt_br.json"
-hash = "cbacb02de3c104612af6178b89be7f7d5f5f630c0f36faef53392499e25b3ba2"
+hash = "3494892533dcdeea4a199f71defec3dbcadf34acbeae8479727b8bb404249a03"
 
 [[files]]
 file = "config/paxi/resourcepacks/ajustes/assets/engrenagem/textures/quests/artefatos.png"
@@ -2107,6 +2115,11 @@ metafile = true
 [[files]]
 file = "mods/trinkets.pw.toml"
 hash = "ffdb79f5bc29f990e5889f5d159a043c7046b8cd8d79f17f54b44d7ccc2b242a"
+metafile = true
+
+[[files]]
+file = "mods/universal-sawmill.pw.toml"
+hash = "e36e239dcc87f897220e2dbf9ece13d846ee38a10821557b354f383e06101dc1"
 metafile = true
 
 [[files]]

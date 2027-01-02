@@ -1,5 +1,6 @@
 {
   "emi.category.createaddition.rolling": "Laminação (Rolling Mill)",
   "emi.category.createaddition.charging": "Carga na Tesla Coil",
-  "emi.category.createaddition.liquid_burning": "Combustível líquido do Blaze Burner"
+  "emi.category.createaddition.liquid_burning": "Combustível líquido do Blaze Burner",
+  "emi.info.engrenagem.serra": "Coloque troncos ou tábuas na Serra e escolha o que cortar. Vale para a madeira de qualquer mod. As receitas dela só aparecem na própria Serra, não aqui."
 }

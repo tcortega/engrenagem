@@ -17,6 +17,7 @@ SCREENS = {
                r"RedstoneRequester|StockKeeperCategory|StockKeeperRequest|LinkedController|Schematicannon|SchematicTable|Schedule)Screen"),
     "tierify": ("Tierify-", r"elocindev/tierify/screen/client/\w+Screen"),
     "fwaystones": ("wraith-waystones-", r"wraith/fwaystones/screen/\w+Screen"),
+    "sawmill": ("sawmill-", r"net/mehvahdjukaar/sawmill/SawmillScreen"),
     "travelersbackpack": ("travelersbackpack-", r"com/tiviacz/travelersbackpack/client/screens/\w+Screen"),
 }
 # telas sem inventario nenhum: nenhum botao do IPN

@@ -3,7 +3,7 @@
 ## Base
 
 - **1.20.1 Fabric**, mesmo existindo versão mais nova: é onde Tech Reborn, Powah, AE2, Zenith e Better Trims têm versão estável juntos [observed: API do Modrinth, 30/12/2026]. O custo é ficar sem o conteúdo da 1.21 em diante.
-- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 123 mods no jogo em vez de 460.
+- A inspiração é o Prominence II, com as versões e parte das configs dele, mas com 124 mods no jogo em vez de 460.
 - O mundo fica preso na 1.20.1.
 
 ## Ficaram de fora
@@ -23,6 +23,12 @@
 - **Tierify**: nenhuma qualidade piora o item e os bônus máximos foram reduzidos. Está em `tools/tiers.py`.
 - **Carry On**: não carrega spawner nem máquina.
 - **Explorer's Compass**: entrou na 0.11.0, difícil de conseguir. A receita pede a anima do Lich e o espinho da Flor do Vazio, cada busca custa 3 níveis e ela quebra depois de 10 achados. O conserto do mod, só com uma bússola comum, foi trocado por fragmento de eco e diamante. A lista de estruturas em português vem de `tools/estruturas.txt`.
+- **Sawmill**: o cortador de pedra para madeira, na 0.12.0, com a config padrão.
+  Ele gera as receitas sozinho a partir das de bancada: 1.491, em uns 60 ms, incluindo BetterNether, BetterEnd, Storage Drawers, Supplementaries e Tech Reborn [observed: servidor de teste].
+  As receitas que pareciam estranhas, como o pergaminho da waystone com 5 juncos do Nether, batem com o custo na bancada [observed: receitas dos jars].
+  O mod só tem integração com o JEI, então o EMI não mostra as receitas [observed: jar e jogo]. Uma nota em `ajustes/assets/emi/recipe/additions/` avisa isso na página da Serra.
+  Os botões do Inventory Profiles Next cobriam a busca da Serra, e `tools/ipn-hints.py` tira eles de lá.
+  O Carpinteiro e as casas dele só aparecem em vila nova. Quem puser uma Serra perto de um aldeão sem profissão também consegue um [observed].
 - **Texto das duas bússolas**: na direita da tela, porque na esquerda ficava em cima do minimapa.
 - **FallingTree**: limite de 300 troncos. Agachado quebra só um bloco.
 - **Mapas de tesouro**: busca limitada, porque a original pode travar o servidor. Está em `tools/maps.py`.
@@ -81,6 +87,7 @@ Ao atualizar o Tierify, refaça os dois passos e confira no jogo.
 - Bumblezone, 0.4.1 contra 0.5.0: memória do cliente de 445 para 478 MB depois do GC, tempo de abertura parecido, 20 TPS explorando a dimensão com um jogador [observed]. Dos 83 MB do jar, 74 são música.
 - Explorer's Compass: a busca é dividida entre os ticks, mas o servidor para enquanto monta uma estrutura gigante. Pior caso de 4,5 s na Fortaleza Kayra e 3,1 s no Palácio de Shiraz, com o servidor recém-ligado. Depois, de 0,6 a 1,5 s na pior busca de cada rodada, e quase todas sem parada [observed: servidor de teste, 1/1/2027]. Diminuir o raio não resolve, porque uma amostra só já causa a parada. O Structure Layout Optimizer não mudou isso [observed: mesma semente, 15 buscas com e 15 sem]. O Antonio aceitou essas paradas.
 - 0.10.1 contra 0.11.0: memória do cliente igual, 1,0 GB depois do GC. FPS máximo de 53 com a bússola e de 52 a 55 sem, no mesmo ponto [observed]. A máquina de teste estava ocupada e as médias variaram demais, então uma diferença pequena de FPS é [unknown].
+- 0.11.1 contra 0.12.0, mesmo mundo e mesmos pontos: montanha com média de 56 e 57 FPS, vila 48 e 48. Memória do cliente depois do GC: 1.041 e 1.043 MB [observed: cliente de teste desenhando pelo processador, 720p, distância 5, 2/1/2027].
 - Nature's Compass, pior caso (bioma que não existe na dimensão): 24.532 amostras em cerca de 1 s, a 20 TPS [observed].
 - Teleporte por comando para 2000 blocos em área nunca gerada: o servidor trava uns 10 s, com ou sem Bumblezone [observed].
 - Linhas `POI data mismatch` no log aparecem ao gerar a Bumblezone, umas 20 por sessão de teste [observed]. Parecem inofensivas [inferred].
